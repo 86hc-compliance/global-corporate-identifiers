@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "UA-EDR",
+    "jurisdiction_code": "UA",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "Ukraine Unified State Register (EDR / Ministry of Justice)",
+    "registry_name_local": "ЄДР",
+    "registry_name_zh_cn": "乌克兰国家统一法人登记册（EDR）",
+    "registry_name_zh_hk": "烏克蘭國家統一法團登記冊（EDR）",
+    "governing_authority_en": "Ministry of Justice of Ukraine",
+    "governing_authority_zh_cn": "乌克兰司法部",
+    "governing_authority_zh_hk": "烏克蘭司法部",
+    "search_url": "https://usr.minjust.gov.ua",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "uk",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "free_public",
+    "pub_ubo": "free_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Law of Ukraine on State Registration",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://usr.minjust.gov.ua",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

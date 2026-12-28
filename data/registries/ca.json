@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "CA-CBR",
+    "jurisdiction_code": "CA",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "Canada's Business Registries",
+    "registry_name_local": "Canada's Business Registries",
+    "registry_name_zh_cn": "加拿大联邦及省级商业登记册查询",
+    "registry_name_zh_hk": "加拿大聯邦及省級商業登記冊查詢",
+    "governing_authority_en": "Corporations Canada & Participating Provincial Registries",
+    "governing_authority_zh_cn": "加拿大联邦公司局及参与省份登记册",
+    "governing_authority_zh_hk": "加拿大聯邦公司局及參與省份登記冊",
+    "search_url": "https://www.canadasbusinessregistries.ca/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en",
+      "fr"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Canada Business Corporations Act (R.S.C., 1985, c. C-44)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.canadasbusinessregistries.ca/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Free search aggregating federal and participating provincial registries; federal ISC (UBO) register launched 2024 with limited public fields."
+  }
+]

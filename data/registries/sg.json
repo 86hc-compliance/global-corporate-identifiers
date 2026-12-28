@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "SG-ACRA-BIZFILE",
+    "jurisdiction_code": "SG",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "ACRA BizFile+ Business Directory",
+    "registry_name_local": "BizFile+",
+    "registry_name_zh_cn": "新加坡会计与企业管制局 BizFile+",
+    "registry_name_zh_hk": "新加坡會計及企業管制局 BizFile+",
+    "governing_authority_en": "Accounting and Corporate Regulatory Authority (ACRA)",
+    "governing_authority_zh_cn": "新加坡会计与企业管制局（ACRA）",
+    "governing_authority_zh_hk": "新加坡會計及企業管制局（ACRA）",
+    "search_url": "https://www.bizfile.gov.sg",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "paid_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "paid_public",
+    "legal_basis": "Companies Act 1967 (Singapore)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.bizfile.gov.sg",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Free basic search shows entity name, UEN, status, and registered address; full BizFile Business Profile (directors, shareholders, share capital) requires a fee. Register of Registrable Controllers (RORC / UBO) is non-public."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "identifier_id": "BR-CNPJ",
+    "jurisdiction_code": "BR",
+    "identifier_category": "unified_id",
+    "status": "phased_transition",
+    "official_name_en": "CNPJ (National Registry of Legal Entities)",
+    "official_name_local": "Cadastro Nacional da Pessoa Jurídica",
+    "official_name_zh_cn": "巴西法人税务登记号（CNPJ）",
+    "official_name_zh_hk": "巴西法團稅務登記編號（CNPJ）",
+    "abbreviation": "CNPJ",
+    "issuing_authority_en": "Receita Federal do Brasil",
+    "issuing_authority_zh_cn": "巴西联邦税务局（RFB）",
+    "issuing_authority_zh_hk": "巴西聯邦稅務局（RFB）",
+    "format_description": "14 chars (legacy numeric XX.XXX.XXX/XXXX-XX; alphanumeric first 12 chars + 2 numeric mod-11 check digits from July 2026)",
+    "regex_pattern": "^[0-9A-Z]{12}\\d{2}$",
+    "input_normalization": "strip_separators_upper",
+    "length_min": 14,
+    "length_max": 14,
+    "checksum_algorithm": "br_cnpj_mod11",
+    "checksum_spec_notes": "Dual mod-11 check digits using (ASCII_code - 48) per Receita Federal IN RFB 2.229/2024; 100% backwards compatible with legacy numeric CNPJ.",
+    "synthetic_examples": [
+      "12.345.678/0001-95",
+      "12ABC3D4000110"
+    ],
+    "invalid_examples": [
+      "12345678000190",
+      "00000000000000"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": "2026-07-01",
+    "transition_notes": "Alphanumeric CNPJ rollout for new registrations beginning July 2026 while preserving all existing numeric CNPJs.",
+    "verification_registry_id": "BR-RFB",
+    "legal_basis": "IN RFB No. 2,229/2024",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.gov.br/receitafederal/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

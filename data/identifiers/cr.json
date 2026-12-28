@@ -1,0 +1,40 @@
+[
+  {
+    "identifier_id": "CR-CJ",
+    "jurisdiction_code": "CR",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Cédula Jurídica",
+    "official_name_local": "Cédula Jurídica",
+    "official_name_zh_cn": "哥斯达黎加法人编号",
+    "official_name_zh_hk": "哥斯達黎加法團編號",
+    "abbreviation": "CJ",
+    "issuing_authority_en": "Registro Nacional / Hacienda",
+    "issuing_authority_zh_cn": "哥斯达黎加国家登记处／财政部",
+    "issuing_authority_zh_hk": "哥斯達黎加國家登記處／財政部",
+    "format_description": "10 numeric digits (3-101-XXXXXX)",
+    "regex_pattern": "^3\\d{9}$",
+    "input_normalization": "digits_only",
+    "length_min": 10,
+    "length_max": 10,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "3101123456"
+    ],
+    "invalid_examples": [
+      "12345678"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "CR-RN",
+    "legal_basis": "Código de Comercio (Law No. 3284)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.rnpdigital.com",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

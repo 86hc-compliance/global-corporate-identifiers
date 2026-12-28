@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "JE-JFSC",
+    "jurisdiction_code": "JE",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "JFSC Companies Registry",
+    "registry_name_local": "JFSC",
+    "registry_name_zh_cn": "泽西岛金融服务委员会公司登记处",
+    "registry_name_zh_hk": "澤西島金融服務委員會公司登記處",
+    "governing_authority_en": "Jersey Financial Services Commission",
+    "governing_authority_zh_cn": "泽西岛金融服务委员会（JFSC）",
+    "governing_authority_zh_hk": "澤西島金融服務委員會（JFSC）",
+    "search_url": "https://www.jerseyfsc.org",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "paid_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Companies (Jersey) Law 1991",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.jerseyfsc.org",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

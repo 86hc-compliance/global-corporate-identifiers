@@ -1,0 +1,80 @@
+[
+  {
+    "identifier_id": "GG-TIN",
+    "jurisdiction_code": "GG",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "Guernsey Tax Reference Number",
+    "official_name_local": "Guernsey Tax Reference Number",
+    "official_name_zh_cn": "根西岛税务参考号",
+    "official_name_zh_hk": "根西島稅務參考編號",
+    "abbreviation": "TIN",
+    "issuing_authority_en": "Revenue Service, States of Guernsey",
+    "issuing_authority_zh_cn": "根西岛税务服务局（Revenue Service）",
+    "issuing_authority_zh_hk": "根西島稅務服務局（Revenue Service）",
+    "format_description": "6–10 alphanumeric chars",
+    "regex_pattern": "^(?:\\d[A-Z]\\d{5,6}|\\d{1,6})$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 1,
+    "length_max": 8,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "1C123456",
+      "12345"
+    ],
+    "invalid_examples": [
+      "!INVALID"
+    ],
+    "w8bene_line9b_status": "conditional_line9b_or_9c",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": null,
+    "legal_basis": "Income Tax (Guernsey) Law, 1975",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.gov.gg/tax",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "GG-CRN",
+    "jurisdiction_code": "GG",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "Guernsey Company Registration Number",
+    "official_name_local": null,
+    "official_name_zh_cn": "根西岛公司注册编号",
+    "official_name_zh_hk": "根西島公司註冊編號",
+    "abbreviation": "CRN",
+    "issuing_authority_en": "Guernsey Registry",
+    "issuing_authority_zh_cn": "根西岛公司登记处",
+    "issuing_authority_zh_hk": "根西島公司登記處",
+    "format_description": "1 to 6 digits assigned by Guernsey Registry.",
+    "regex_pattern": "^\\d{1,6}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 1,
+    "length_max": 6,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "12345"
+    ],
+    "invalid_examples": [
+      "CO123456",
+      "1234567"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": "Corporate registration number only; do not use as IRS Form W-8BEN-E Line 9b Foreign TIN unless separately designated.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "GG-REG",
+    "legal_basis": "Companies (Guernsey) Law, 2008",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.guernseyregistry.com",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

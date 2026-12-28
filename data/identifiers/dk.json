@@ -1,0 +1,79 @@
+[
+  {
+    "identifier_id": "DK-TIN",
+    "jurisdiction_code": "DK",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "CVR Number",
+    "official_name_local": "CVR-nummer",
+    "official_name_zh_cn": "丹麦中央商业登记号（CVR）",
+    "official_name_zh_hk": "丹麥中央商業登記編號（CVR）",
+    "abbreviation": "CVR",
+    "issuing_authority_en": "Danish Business Authority",
+    "issuing_authority_zh_cn": "丹麦商业局（Erhvervsstyrelsen）",
+    "issuing_authority_zh_hk": "丹麥商業局（Erhvervsstyrelsen）",
+    "format_description": "8 digits (mod-11 checksum)",
+    "regex_pattern": "^\\d{8}$",
+    "input_normalization": "digits_only",
+    "length_min": 8,
+    "length_max": 8,
+    "checksum_algorithm": "dk_cvr_mod11",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "12345674"
+    ],
+    "invalid_examples": [
+      "12345670"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "DK-CVR",
+    "legal_basis": "Central Business Register Act (CVR-loven)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://datacvr.virk.dk/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "DK-VAT",
+    "jurisdiction_code": "DK",
+    "identifier_category": "vat_gst",
+    "status": "active",
+    "official_name_en": "DK EU VAT Identification Number",
+    "official_name_local": "VAT ID",
+    "official_name_zh_cn": "丹麦欧盟增值税号（VAT）",
+    "official_name_zh_hk": "丹麥歐盟增值稅編號（VAT）",
+    "abbreviation": "VAT",
+    "issuing_authority_en": "Danish Tax Agency (Skattestyrelsen)",
+    "issuing_authority_zh_cn": "丹麦税务局（Skattestyrelsen）",
+    "issuing_authority_zh_hk": "丹麥稅務局（Skattestyrelsen）",
+    "format_description": "EU VAT format (DK)",
+    "regex_pattern": "^DK\\d{8}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 10,
+    "length_max": 10,
+    "checksum_algorithm": "dk_cvr_mod11",
+    "checksum_spec_notes": "Mod-11 checksum on 8-digit CVR core after stripping DK prefix.",
+    "synthetic_examples": [
+      "DK12345674"
+    ],
+    "invalid_examples": [
+      "DK12345675",
+      "DK1234567"
+    ],
+    "w8bene_line9b_status": "not_applicable_indirect_tax",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "EU-VIES",
+    "legal_basis": "EU VAT Directive 2006/112/EC",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://ec.europa.eu/taxation_customs/vies/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

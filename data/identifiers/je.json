@@ -1,0 +1,80 @@
+[
+  {
+    "identifier_id": "JE-TIN",
+    "jurisdiction_code": "JE",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "Revenue Jersey TIN (10 digits)",
+    "official_name_local": "Revenue Jersey TIN (10 digits)",
+    "official_name_zh_cn": "泽西岛税务识别号（TIN）",
+    "official_name_zh_hk": "澤西島稅務識別編號（TIN）",
+    "abbreviation": "TIN",
+    "issuing_authority_en": "Revenue Jersey, Government of Jersey",
+    "issuing_authority_zh_cn": "泽西岛税务局（Revenue Jersey）",
+    "issuing_authority_zh_hk": "澤西島稅務局（Revenue Jersey）",
+    "format_description": "10 numeric digits",
+    "regex_pattern": "^(?:[A-Z]{2}\\d{1,5}|\\d{10})$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 3,
+    "length_max": 10,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "CC12345",
+      "1234567890"
+    ],
+    "invalid_examples": [
+      "!INVALID"
+    ],
+    "w8bene_line9b_status": "conditional_line9b_or_9c",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": null,
+    "legal_basis": "Income Tax (Jersey) Law 1961",
+    "verification_tier": "oecd_aeoi_official",
+    "source_url": "https://www.oecd.org/en/topics/sub-issues/automatic-exchange-of-information.html",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "JE-CRN",
+    "jurisdiction_code": "JE",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "Jersey Company Registration Number",
+    "official_name_local": null,
+    "official_name_zh_cn": "泽西岛公司注册编号",
+    "official_name_zh_hk": "澤西島公司註冊編號",
+    "abbreviation": "CRN",
+    "issuing_authority_en": "Jersey Financial Services Commission (JFSC)",
+    "issuing_authority_zh_cn": "泽西岛金融服务委员会",
+    "issuing_authority_zh_hk": "澤西島金融服務委員會",
+    "format_description": "4 to 7 digits assigned by JFSC Companies Registry.",
+    "regex_pattern": "^\\d{4,7}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 4,
+    "length_max": 7,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "123456"
+    ],
+    "invalid_examples": [
+      "ABC123",
+      "12"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": "Corporate registration number only; do not use as IRS Form W-8BEN-E Line 9b Foreign TIN unless separately designated.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "JE-JFSC",
+    "legal_basis": "Companies (Jersey) Law 1991",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.jerseyfsc.org",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

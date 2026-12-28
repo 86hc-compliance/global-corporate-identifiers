@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "IT-REGISTROIMPRESE",
+    "jurisdiction_code": "IT",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "Registro Imprese (Italian Business Register)",
+    "registry_name_local": "Registro Imprese",
+    "registry_name_zh_cn": "意大利企业登记册",
+    "registry_name_zh_hk": "意大利企業登記冊",
+    "governing_authority_en": "Italian Chambers of Commerce (InfoCamere)",
+    "governing_authority_zh_cn": "意大利商会信息系统（InfoCamere）",
+    "governing_authority_zh_hk": "意大利商會資料系統（InfoCamere）",
+    "search_url": "https://www.registroimprese.it",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "it",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "paid_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "paid_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "paid_public",
+    "legal_basis": "Italian Civil Code Art. 2188",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.registroimprese.it",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

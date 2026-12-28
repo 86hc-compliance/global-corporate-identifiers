@@ -1,0 +1,40 @@
+[
+  {
+    "identifier_id": "CL-RUT",
+    "jurisdiction_code": "CL",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Rol Único Tributario (RUT)",
+    "official_name_local": "RUT",
+    "official_name_zh_cn": "智利统一税号（RUT）",
+    "official_name_zh_hk": "智利統一稅號（RUT）",
+    "abbreviation": "RUT",
+    "issuing_authority_en": "Servicio de Impuestos Internos (SII)",
+    "issuing_authority_zh_cn": "智利国内税务局（SII）",
+    "issuing_authority_zh_hk": "智利國內稅務局（SII）",
+    "format_description": "7–8 digits + '-' + mod-11 check char (0–9 or K)",
+    "regex_pattern": "^\\d{7,8}[0-9K]$",
+    "input_normalization": "strip_separators_upper",
+    "length_min": 8,
+    "length_max": 9,
+    "checksum_algorithm": "cl_rut_mod11",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "76123456-0"
+    ],
+    "invalid_examples": [
+      "76123456-1"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "CL-SII",
+    "legal_basis": "Código Tributario (D.L. 830)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.sii.cl",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "VN-MST",
+    "jurisdiction_code": "VN",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Enterprise Code / Tax Code (MST)",
+    "official_name_local": "Mã số doanh nghiệp / Mã số thuế",
+    "official_name_zh_cn": "越南企业代码／税号（MST）",
+    "official_name_zh_hk": "越南企業代碼／稅號（MST）",
+    "abbreviation": "MST",
+    "issuing_authority_en": "Ministry of Planning and Investment / GDT",
+    "issuing_authority_zh_cn": "越南计划与投资部／税务总局",
+    "issuing_authority_zh_hk": "越南計劃及投資部／稅務總局",
+    "format_description": "10 digits (13 digits with -001 suffix for branches)",
+    "regex_pattern": "^\\d{10}(?:-\\d{3})?$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 10,
+    "length_max": 14,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "0312345678",
+      "0312345678-001"
+    ],
+    "invalid_examples": [
+      "12345"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "VN-NBRP",
+    "legal_basis": "Law on Enterprises 2020 (59/2020/QH14)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://dangkykinhdoanh.gov.vn",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "TH-TAX-ID",
+    "jurisdiction_code": "TH",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "13-digit Juristic Person / Tax ID",
+    "official_name_local": "เลขประจำตัวผู้เสียภาษีอากร",
+    "official_name_zh_cn": "泰国 13 位法人与税务统一编号",
+    "official_name_zh_hk": "泰國 13 位法團及稅務統一編號",
+    "abbreviation": "Juristic ID",
+    "issuing_authority_en": "DBD / Revenue Department (Thailand)",
+    "issuing_authority_zh_cn": "泰国商业发展厅／泰国税务局",
+    "issuing_authority_zh_hk": "泰國商業發展廳／泰國稅務局",
+    "format_description": "13 numeric digits shared between DBD and Revenue Department",
+    "regex_pattern": "^\\d{13}$",
+    "input_normalization": "digits_only",
+    "length_min": 13,
+    "length_max": 13,
+    "checksum_algorithm": "th_tin_mod11",
+    "checksum_spec_notes": "Mod-11 checksum on first 12 digits with descending weights 13..2: check = (11 − (sum mod 11)) mod 10.",
+    "synthetic_examples": [
+      "0105560123454"
+    ],
+    "invalid_examples": [
+      "0105560123455",
+      "010556012345"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "TH-DBD",
+    "legal_basis": "Civil and Commercial Code (Thailand)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.dbd.go.th",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

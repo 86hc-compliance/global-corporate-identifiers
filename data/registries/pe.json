@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "PE-SUNAT",
+    "jurisdiction_code": "PE",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "SUNAT RUC Consultation (Peru)",
+    "registry_name_local": "SUNAT",
+    "registry_name_zh_cn": "秘鲁税务局（SUNAT）RUC 查询",
+    "registry_name_zh_hk": "秘魯稅務局（SUNAT）RUC 查詢",
+    "governing_authority_en": "SUNAT (Peru)",
+    "governing_authority_zh_cn": "秘鲁国家税务与海关管理局（SUNAT）",
+    "governing_authority_zh_hk": "秘魯國家稅務及海關管理局（SUNAT）",
+    "search_url": "https://www.sunat.gob.pe",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "es"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Código Tributario (Peru)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.sunat.gob.pe",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

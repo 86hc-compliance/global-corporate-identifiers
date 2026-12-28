@@ -1,0 +1,52 @@
+name: Validate, Build, and Test Corporate Identifiers Dataset
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  validate-build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Validate JSON Schemas, FKs, regexes, checksums, PII & terminology gates (A–H)
+        run: python scripts/validate.py
+
+      - name: Verify committed SHA-256 artifact checksums (pre-rebuild)
+        working-directory: dist
+        run: sha256sum -c SHA256SUMS.txt
+
+      - name: Rebuild SQLite, CSV, JSON, coverage matrix, SHA256SUMS, and datapackage.json
+        run: python scripts/build.py
+
+      - name: Ensure compiled text artifacts match committed sources deterministically
+        run: git diff --exit-code -- dist/jurisdictions.csv dist/corporate_identifiers.csv dist/official_registries.csv dist/kyb_jurisdiction_profiles.csv dist/coverage_matrix.json dist/corporate_identifiers_full.json
+
+      - name: Re-verify rebuilt SHA-256 artifact checksums
+        working-directory: dist
+        run: sha256sum -c SHA256SUMS.txt
+
+      - name: Stage self-contained Hugging Face and Kaggle release bundles
+        run: python scripts/package_release.py
+
+      - name: Run schema, checksum, statutory scenario, and JS parity unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Smoke-test zero-dependency Node.js validator
+        run: node examples/validate_identifier.mjs --jurisdiction HK --id 12345678-000

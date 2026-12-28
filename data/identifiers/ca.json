@@ -1,0 +1,43 @@
+[
+  {
+    "identifier_id": "CA-BN",
+    "jurisdiction_code": "CA",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "CRA Business Number (BN)",
+    "official_name_local": "Business Number / Numéro d'entreprise",
+    "official_name_zh_cn": "加拿大税务局商业编号（BN）",
+    "official_name_zh_hk": "加拿大稅務局商業編號（BN）",
+    "abbreviation": "BN",
+    "issuing_authority_en": "Canada Revenue Agency (CRA)",
+    "issuing_authority_zh_cn": "加拿大税务局（CRA）",
+    "issuing_authority_zh_hk": "加拿大稅務局（CRA）",
+    "format_description": "9-digit base BN (Luhn check digit), optionally + 2-letter programme code + 4-digit ref (e.g. RC0001)",
+    "regex_pattern": "^\\d{9}(?:[A-Z]{2}\\d{4})?$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 9,
+    "length_max": 15,
+    "checksum_algorithm": "ca_bn_luhn",
+    "checksum_spec_notes": "9-digit CRA base Business Number validated with Luhn mod-10.",
+    "synthetic_examples": [
+      "123456782",
+      "123456782RC0001",
+      "123456782RT0001"
+    ],
+    "invalid_examples": [
+      "123456789RC0001",
+      "12345678"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": "Enter the 9-digit CRA Business Number (or 15-character RC programme account) on IRS Form W-8BEN-E Line 9b.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "CA-CBR",
+    "legal_basis": "Income Tax Act (R.S.C., 1985, c. 1)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-returns-tax-returns/business-number-frequently-asked-questions/business-registration-with-the-cra.html",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "TW-MOEA-GCIS",
+    "jurisdiction_code": "TW",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "MOEA Commerce Industrial Services Portal (Findbiz)",
+    "registry_name_local": "經濟部商工登記公示資料查詢服務",
+    "registry_name_zh_cn": "台湾经济部门商工登记公示资料查询",
+    "registry_name_zh_hk": "經濟部商工登記公示資料查詢服務",
+    "governing_authority_en": "Administration of Commerce, Ministry of Economic Affairs (MOEA)",
+    "governing_authority_zh_cn": "经济部门商业发展署",
+    "governing_authority_zh_hk": "經濟部商業發展署",
+    "search_url": "https://findbiz.nat.gov.tw",
+    "api_docs_url": "https://gcis.nat.gov.tw",
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "zh-Hant",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "free_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Company Act; Business Registration Act",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://findbiz.nat.gov.tw",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Free public search showing legal name, 8-digit UBN, status, registration date, address, directors, and board shareholding for companies limited by shares (private shareholder register beyond directors is non-public)."
+  }
+]

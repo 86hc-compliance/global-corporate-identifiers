@@ -1,0 +1,79 @@
+[
+  {
+    "identifier_id": "BS-DIR-TIN",
+    "jurisdiction_code": "BS",
+    "identifier_category": "tax_id_tin",
+    "status": "phased_transition",
+    "official_name_en": "Bahamas DIR Tax Identification Number (TIN)",
+    "official_name_local": "Tax Identification Number (TIN)",
+    "official_name_zh_cn": "巴哈马税务局税务识别号（DIR TIN）",
+    "official_name_zh_hk": "巴哈馬稅務局稅務識別編號（DIR TIN）",
+    "abbreviation": "TIN",
+    "issuing_authority_en": "Department of Inland Revenue (DIR), The Bahamas",
+    "issuing_authority_zh_cn": "巴哈马税务局（DIR）",
+    "issuing_authority_zh_hk": "巴哈馬稅務局（DIR）",
+    "format_description": "9 to 10 digits issued by DIR for VAT, business licence, and in-scope DMTT entities.",
+    "regex_pattern": "^\\d{9,10}$",
+    "input_normalization": "digits_only",
+    "length_min": 9,
+    "length_max": 10,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "100123456"
+    ],
+    "invalid_examples": [
+      "12345",
+      "ABC123456"
+    ],
+    "w8bene_line9b_status": "conditional_line9b_or_9c",
+    "w8bene_guidance": "Provide DIR TIN if issued (VAT/business licence or in-scope MNE under DMTT Act 2024). The Bahamas is not on the IRS 5-jurisdiction automatic No-TIN list.",
+    "transition_effective_date": "2024-01-01",
+    "transition_notes": "Domestic Minimum Top-Up Tax Act 2024 enacted 2024-11-28, retroactive to 2024-01-01 for MNE groups (EUR 750M+).",
+    "verification_registry_id": null,
+    "legal_basis": "Value Added Tax Act; Domestic Minimum Top-Up Tax Act 2024 (The Bahamas)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://inlandrevenue.finance.gov.bs/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "BS-CRN",
+    "jurisdiction_code": "BS",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "Bahamas Company Registration Number",
+    "official_name_local": "Bahamas Company Registration Number",
+    "official_name_zh_cn": "巴哈马公司注册编号",
+    "official_name_zh_hk": "巴哈馬公司註冊編號",
+    "abbreviation": "Reg. No.",
+    "issuing_authority_en": "Registrar General's Department (Bahamas)",
+    "issuing_authority_zh_cn": "巴哈马总登记处",
+    "issuing_authority_zh_hk": "巴哈馬總登記處",
+    "format_description": "Bahamas Company Registration Number",
+    "regex_pattern": "^\\d{5,7}[BC]?$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 5,
+    "length_max": 8,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "123456B"
+    ],
+    "invalid_examples": [
+      "INVALID"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "BS-RGD",
+    "legal_basis": "Companies Act / International Business Companies Act (Bahamas)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.bahamas.gov.bs/rgd",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

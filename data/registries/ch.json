@@ -1,0 +1,39 @@
+[
+  {
+    "registry_id": "CH-ZEFIX",
+    "jurisdiction_code": "CH",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "Zefix — Central Business Name Index",
+    "registry_name_local": "Zefix / Zentraler Firmenindex",
+    "registry_name_zh_cn": "瑞士中央企业名录索引（Zefix）",
+    "registry_name_zh_hk": "瑞士中央企業名錄索引（Zefix）",
+    "governing_authority_en": "Federal Commercial Registry Office (EHRA)",
+    "governing_authority_zh_cn": "瑞士联邦商业登记局（EHRA）",
+    "governing_authority_zh_hk": "瑞士聯邦商業登記局（EHRA）",
+    "search_url": "https://www.zefix.ch",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "de",
+      "fr",
+      "it",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Swiss Code of Obligations (CO) Art. 927ff.; UIDG (SR 431.03)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.zefix.ch",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Free public index linking to cantonal commercial registers showing name, CHE-UID, status, domicile, and authorized signatories (directors)."
+  }
+]

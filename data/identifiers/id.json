@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "ID-NPWP",
+    "jurisdiction_code": "ID",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "NPWP (16-digit Taxpayer Identification Number)",
+    "official_name_local": "NPWP",
+    "official_name_zh_cn": "印尼税务识别号（NPWP，15/16 位过渡）",
+    "official_name_zh_hk": "印尼稅務識別編號（NPWP，15/16 位過渡）",
+    "abbreviation": "NPWP",
+    "issuing_authority_en": "Directorate General of Taxes (DJP)",
+    "issuing_authority_zh_cn": "印度尼西亚税务总局（DJP）",
+    "issuing_authority_zh_hk": "印度尼西亞稅務總局（DJP）",
+    "format_description": "15 or 16 numeric digits (16-digit NITKU/NPWP migration)",
+    "regex_pattern": "^\\d{15,16}$",
+    "input_normalization": "digits_only",
+    "length_min": 15,
+    "length_max": 16,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "0123456789012345",
+      "012345678901234"
+    ],
+    "invalid_examples": [
+      "12345678"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": "2025-01-01",
+    "transition_notes": "Phased 16-digit preparation began 2024-07-01; full CoreTax DJP cutover effective 2025-01-01 (prepending '0' to legacy 15-digit corporate NPWP).",
+    "verification_registry_id": null,
+    "legal_basis": "Law No. 7 of 2021 (HPP); PMK 112/2022 & PMK 136/2023",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.pajak.go.id/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

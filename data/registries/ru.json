@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "RU-EGRUL",
+    "jurisdiction_code": "RU",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "EGRUL Unified State Register of Legal Entities",
+    "registry_name_local": "ЕГРЮЛ (ФНС России)",
+    "registry_name_zh_cn": "俄罗斯法人国家统一登记册（EGRUL）",
+    "registry_name_zh_hk": "俄羅斯法團國家統一登記冊（EGRUL）",
+    "governing_authority_en": "Federal Tax Service of Russia (FNS)",
+    "governing_authority_zh_cn": "俄罗斯联邦税务局（FNS）",
+    "governing_authority_zh_hk": "俄羅斯聯邦稅務局（FNS）",
+    "search_url": "https://egrul.nalog.ru",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "ru"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "free_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Federal Law No. 129-FZ",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://egrul.nalog.ru",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

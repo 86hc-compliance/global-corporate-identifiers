@@ -1,0 +1,40 @@
+[
+  {
+    "identifier_id": "IL-HP",
+    "jurisdiction_code": "IL",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Company Registration / Tax Number (HP)",
+    "official_name_local": "ח.פ.",
+    "official_name_zh_cn": "以色列公司编号/税号（HP）",
+    "official_name_zh_hk": "以色列公司編號／稅號（HP）",
+    "abbreviation": "HP",
+    "issuing_authority_en": "Israel Corporations Authority / ITA",
+    "issuing_authority_zh_cn": "以色列公司局／以色列税务局",
+    "issuing_authority_zh_hk": "以色列公司局／以色列稅務局",
+    "format_description": "9 digits starting with 5",
+    "regex_pattern": "^5\\d{8}$",
+    "input_normalization": "digits_only",
+    "length_min": 9,
+    "length_max": 9,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "512345678"
+    ],
+    "invalid_examples": [
+      "12345678"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "IL-ICA",
+    "legal_basis": "Companies Law, 5759-1999 (Israel)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://ica.justice.gov.il/GenericCorporarionInfo/SearchCorporation?unit=8",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

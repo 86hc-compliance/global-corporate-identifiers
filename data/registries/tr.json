@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "TR-MERSIS",
+    "jurisdiction_code": "TR",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "MERSİS Central Trade Registry System",
+    "registry_name_local": "MERSİS",
+    "registry_name_zh_cn": "土耳其商业登记中心系统（MERSİS）",
+    "registry_name_zh_hk": "土耳其商業登記中心系統（MERSİS）",
+    "governing_authority_en": "Ministry of Trade (Türkiye)",
+    "governing_authority_zh_cn": "土耳其贸易部",
+    "governing_authority_zh_hk": "土耳其貿易部",
+    "search_url": "https://mersis.ticaret.gov.tr",
+    "api_docs_url": null,
+    "access_mode": "web_search_with_login",
+    "free_basic_search": false,
+    "requires_registration_or_local_id": true,
+    "languages_supported": [
+      "tr"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Turkish Commercial Code No. 6102",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://mersis.ticaret.gov.tr",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

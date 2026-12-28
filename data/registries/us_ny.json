@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "US-NY-SOS",
+    "jurisdiction_code": "US-NY",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "New York DOS — Corporation & Business Entity Database",
+    "registry_name_local": "New York DOS — Corporation & Business Entity Database",
+    "registry_name_zh_cn": "纽约州国务院企业与商业实体数据库",
+    "registry_name_zh_hk": "紐約州國務院企業及商業實體資料庫",
+    "governing_authority_en": "New York Department of State, Division of Corporations",
+    "governing_authority_zh_cn": "纽约州国务院企业与商业实体数据库",
+    "governing_authority_zh_hk": "紐約州國務院企業及商業實體資料庫",
+    "search_url": "https://apps.dos.ny.gov/publicInquiry/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "non_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "NY Business Corporation Law / LLC Law",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://apps.dos.ny.gov/publicInquiry/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Free public search showing legal name, DOS ID, status, initial filing date, and service-of-process address; shareholders and most directors/members are non-public."
+  }
+]

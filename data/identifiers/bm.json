@@ -1,0 +1,79 @@
+[
+  {
+    "identifier_id": "BM-TIN-CONDITIONAL",
+    "jurisdiction_code": "BM",
+    "identifier_category": "tax_id_tin",
+    "status": "phased_transition",
+    "official_name_en": "Bermuda Corporate Income Tax TIN (MNE scope only, eff. 2025-01-01)",
+    "official_name_local": null,
+    "official_name_zh_cn": "百慕大企业所得税税号（仅限符合门槛跨国集团）",
+    "official_name_zh_hk": "百慕達企業所得稅稅號（僅限符合門檻跨國集團）",
+    "abbreviation": "CITA TIN",
+    "issuing_authority_en": "Corporate Income Tax Agency (Bermuda)",
+    "issuing_authority_zh_cn": "百慕大企业所得税局（CITA）",
+    "issuing_authority_zh_hk": "百慕達企業所得稅局（CITA）",
+    "format_description": "Issued only to Bermuda constituent entities of MNE groups with annual global revenue >= EUR 750M",
+    "regex_pattern": "^\\d{6,12}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 6,
+    "length_max": 12,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "12345678"
+    ],
+    "invalid_examples": [
+      "AB"
+    ],
+    "w8bene_line9b_status": "conditional_line9b_or_9c",
+    "w8bene_guidance": "Confirm whether the Bermuda entity is in scope of the 2025 Corporate Income Tax Act (MNE EUR 750M+ threshold). Out-of-scope entities tick W-8BEN-E Line 9c.",
+    "transition_effective_date": "2025-01-01",
+    "transition_notes": null,
+    "verification_registry_id": null,
+    "legal_basis": "Corporate Income Tax Act 2023 (Bermuda)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.cita.bm",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "BM-ROC-NO",
+    "jurisdiction_code": "BM",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "Bermuda ROC Registration Number",
+    "official_name_local": "ROC No.",
+    "official_name_zh_cn": "百慕大公司注册编号",
+    "official_name_zh_hk": "百慕達公司註冊編號",
+    "abbreviation": "ROC No.",
+    "issuing_authority_en": "Registrar of Companies (Bermuda)",
+    "issuing_authority_zh_cn": "百慕大公司注册处",
+    "issuing_authority_zh_hk": "百慕達公司註冊處",
+    "format_description": "Numeric sequence (5–7 digits)",
+    "regex_pattern": "^(?:[A-Z]{2})?\\d{4,7}$",
+    "input_normalization": "digits_only",
+    "length_min": 4,
+    "length_max": 9,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "12345",
+      "EC12345"
+    ],
+    "invalid_examples": [
+      "BM12"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "BM-ROC",
+    "legal_basis": "Companies Act 1981",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.registrarofcompanies.gov.bm",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

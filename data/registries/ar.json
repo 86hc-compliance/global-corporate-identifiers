@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "AR-ARCA",
+    "jurisdiction_code": "AR",
+    "registry_scope": "tax_tin_verification",
+    "registry_name_en": "ARCA (formerly AFIP) CUIT Verification Portal",
+    "registry_name_local": "ARCA / ex-AFIP",
+    "registry_name_zh_cn": "阿根廷联邦税务局（ARCA）CUIT 查询",
+    "registry_name_zh_hk": "阿根廷聯邦稅務局（ARCA）CUIT 查詢",
+    "governing_authority_en": "Agencia de Recaudación y Control Aduanero (ARCA)",
+    "governing_authority_zh_cn": "阿根廷联邦税务与海关局（ARCA）",
+    "governing_authority_zh_hk": "阿根廷聯邦稅務及海關局（ARCA）",
+    "search_url": "https://www.argentina.gob.ar/arca",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "es"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "non_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Law 11.683; Decree 953/2024 (AFIP -> ARCA)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.argentina.gob.ar/arca",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "ARCA replaced AFIP in October 2024."
+  }
+]

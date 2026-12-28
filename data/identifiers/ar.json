@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "AR-CUIT",
+    "jurisdiction_code": "AR",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "CUIT (Unique Tax Identification Key)",
+    "official_name_local": "CUIT",
+    "official_name_zh_cn": "阿根廷统一税务识别码（CUIT）",
+    "official_name_zh_hk": "阿根廷統一稅務識別碼（CUIT）",
+    "abbreviation": "CUIT",
+    "issuing_authority_en": "ARCA",
+    "issuing_authority_zh_cn": "阿根廷联邦税务与海关局（ARCA）",
+    "issuing_authority_zh_hk": "阿根廷聯邦稅務及海關局（ARCA）",
+    "format_description": "11 numeric digits (30/33/34-XXXXXXXX-X for legal entities; mod-11 checksum)",
+    "regex_pattern": "^3[034]\\d{9}$",
+    "input_normalization": "digits_only",
+    "length_min": 11,
+    "length_max": 11,
+    "checksum_algorithm": "ar_cuit_mod11",
+    "checksum_spec_notes": "Weights [5,4,3,2,7,6,5,4,3,2] mod-11 on first 10 digits.",
+    "synthetic_examples": [
+      "30-12345678-1"
+    ],
+    "invalid_examples": [
+      "30123456780",
+      "20123456789"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "AR-ARCA",
+    "legal_basis": "RG AFIP 10/1997 / Decree 953/2024",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.argentina.gob.ar/arca",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

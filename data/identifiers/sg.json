@@ -1,0 +1,44 @@
+[
+  {
+    "identifier_id": "SG-UEN",
+    "jurisdiction_code": "SG",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Unique Entity Number (UEN)",
+    "official_name_local": "UEN",
+    "official_name_zh_cn": "新加坡唯一实体编号（UEN）",
+    "official_name_zh_hk": "新加坡唯一實體編號（UEN）",
+    "abbreviation": "UEN",
+    "issuing_authority_en": "ACRA / IRAS / UEN Issuance Agencies",
+    "issuing_authority_zh_cn": "新加坡会计与企业管制局／税务局／UEN 签发机构",
+    "issuing_authority_zh_hk": "新加坡會計及企業管制局／稅務局／UEN 簽發機構",
+    "format_description": "9 or 10 alphanumeric characters ending in check letter (YYYYNNNNNX, NNNNNNNNX, or TYYPQNNNNX)",
+    "regex_pattern": "^(?:\\d{8}[A-Z]|\\d{9}[A-Z]|[RST]\\d{2}[A-Z]{2}\\d{4}[A-Z])$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 9,
+    "length_max": 10,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "201234567A",
+      "12345678B",
+      "T24LL1234C",
+      "S05LL1234D"
+    ],
+    "invalid_examples": [
+      "201234567",
+      "12345678901"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": "Enter the ACRA-issued UEN on IRS Form W-8BEN-E Line 9b (serves as IRAS corporate tax reference).",
+    "transition_effective_date": "2009-01-01",
+    "transition_notes": "Replaced legacy Registry of Companies and Businesses numbers as Singapore's unified corporate and tax identifier.",
+    "verification_registry_id": "SG-ACRA-BIZFILE",
+    "legal_basis": "Accounting and Corporate Regulatory Authority Act 2004 / UEN framework",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.bizfile.gov.sg",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

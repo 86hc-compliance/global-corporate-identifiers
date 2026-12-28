@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "NZ-CO",
+    "jurisdiction_code": "NZ",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "New Zealand Companies Register",
+    "registry_name_local": "Companies Office",
+    "registry_name_zh_cn": "新西兰公司注册处",
+    "registry_name_zh_hk": "新西蘭公司註冊處",
+    "governing_authority_en": "Ministry of Business, Innovation and Employment (MBIE)",
+    "governing_authority_zh_cn": "新西兰商业、创新与就业部（MBIE）",
+    "governing_authority_zh_hk": "新西蘭商業、創新及就業部（MBIE）",
+    "search_url": "https://companies-register.companiesoffice.govt.nz/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "free_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Companies Act 1993 (NZ)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://companies-register.companiesoffice.govt.nz/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Free public register disclosing legal name, NZBN, status, incorporation date, registered office, directors, and shareholders (large/overseas companies also file financial statements)."
+  }
+]

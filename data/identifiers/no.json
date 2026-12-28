@@ -1,0 +1,40 @@
+[
+  {
+    "identifier_id": "NO-ORGNR",
+    "jurisdiction_code": "NO",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Organisasjonsnummer",
+    "official_name_local": "Organisasjonsnummer",
+    "official_name_zh_cn": "挪威组织编号",
+    "official_name_zh_hk": "挪威組織編號",
+    "abbreviation": "Org.nr",
+    "issuing_authority_en": "Brønnøysund Register Centre",
+    "issuing_authority_zh_cn": "挪威布伦讷于松登记中心",
+    "issuing_authority_zh_hk": "挪威布倫訥于松登記中心",
+    "format_description": "9 numeric digits (mod-11 checksum)",
+    "regex_pattern": "^\\d{9}$",
+    "input_normalization": "digits_only",
+    "length_min": 9,
+    "length_max": 9,
+    "checksum_algorithm": "no_orgnr_mod11",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "912345688"
+    ],
+    "invalid_examples": [
+      "912345680"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "NO-BRREG",
+    "legal_basis": "Central Coordinating Register Act (LOV-1994-06-03-15)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.brreg.no",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

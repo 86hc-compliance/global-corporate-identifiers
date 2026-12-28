@@ -1,0 +1,78 @@
+[
+  {
+    "identifier_id": "LT-TIN",
+    "jurisdiction_code": "LT",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Legal Entity Code (Juridinio asmens kodas)",
+    "official_name_local": "Juridinio asmens kodas",
+    "official_name_zh_cn": "立陶宛法人代码",
+    "official_name_zh_hk": "立陶宛法團代碼",
+    "abbreviation": "JAR Code",
+    "issuing_authority_en": "Centre of Registers",
+    "issuing_authority_zh_cn": "立陶宛登记中心",
+    "issuing_authority_zh_hk": "立陶宛登記中心",
+    "format_description": "9 numeric digits",
+    "regex_pattern": "^\\d{9}$",
+    "input_normalization": "digits_only",
+    "length_min": 9,
+    "length_max": 9,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "123456789"
+    ],
+    "invalid_examples": [
+      "123456"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "LT-RC",
+    "legal_basis": "Civil Code / Law on Register of Legal Entities",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.registrucentras.lt",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "LT-VAT",
+    "jurisdiction_code": "LT",
+    "identifier_category": "vat_gst",
+    "status": "active",
+    "official_name_en": "LT EU VAT Identification Number",
+    "official_name_local": "VAT ID",
+    "official_name_zh_cn": "立陶宛欧盟增值税号（VAT）",
+    "official_name_zh_hk": "立陶宛歐盟增值稅編號（VAT）",
+    "abbreviation": "VAT",
+    "issuing_authority_en": "State Tax Inspectorate (VMI, Lithuania)",
+    "issuing_authority_zh_cn": "立陶宛国家税务监察局（VMI）",
+    "issuing_authority_zh_hk": "立陶宛國家稅務監察局（VMI）",
+    "format_description": "EU VAT format (LT)",
+    "regex_pattern": "^LT(?:\\d{9}|\\d{12})$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 11,
+    "length_max": 14,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "LT123456789"
+    ],
+    "invalid_examples": [
+      "INVALID123"
+    ],
+    "w8bene_line9b_status": "not_applicable_indirect_tax",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "EU-VIES",
+    "legal_basis": "EU VAT Directive 2006/112/EC",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://ec.europa.eu/taxation_customs/vies/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

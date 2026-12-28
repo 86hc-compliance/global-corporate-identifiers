@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "US-DE-FILE-NO",
+    "jurisdiction_code": "US-DE",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "US-DE State Entity / File Number",
+    "official_name_local": "State Filing ID",
+    "official_name_zh_cn": "美国特拉华州企业注册档案号",
+    "official_name_zh_hk": "美國特拉華州企業註冊檔案編號",
+    "abbreviation": "File No.",
+    "issuing_authority_en": "Delaware Secretary of State, Division of Corporations",
+    "issuing_authority_zh_cn": "美国特拉华州州务卿公司部",
+    "issuing_authority_zh_hk": "美國特拉華州州務卿公司部",
+    "format_description": "7 digits (state file number)",
+    "regex_pattern": "^\\d{6,8}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 6,
+    "length_max": 8,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "1234567"
+    ],
+    "invalid_examples": [
+      "12345",
+      "AB12345"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": "State filing numbers are NOT federal TINs. US domestic entities use federal EIN on IRS Form W-9.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "US-DE-SOS",
+    "legal_basis": "8 Del. C. (DGCL); 6 Del. C. Ch. 18",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

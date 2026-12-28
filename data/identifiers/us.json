@@ -1,0 +1,43 @@
+[
+  {
+    "identifier_id": "US-EIN",
+    "jurisdiction_code": "US",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "Employer Identification Number (EIN)",
+    "official_name_local": "EIN",
+    "official_name_zh_cn": "联邦雇主识别号（EIN）",
+    "official_name_zh_hk": "聯邦僱主識別號碼（EIN）",
+    "abbreviation": "EIN",
+    "issuing_authority_en": "Internal Revenue Service (IRS)",
+    "issuing_authority_zh_cn": "美国联邦国税局（IRS）",
+    "issuing_authority_zh_hk": "美國聯邦國稅局（IRS）",
+    "format_description": "9 digits formatted as XX-XXXXXXX",
+    "regex_pattern": "^(?!00|07|08|09|17|18|19|28|29|49|69|70|78|79|89|96|97)\\d{2}-?\\d{7}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 9,
+    "length_max": 10,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "20-1234567",
+      "45-1234567"
+    ],
+    "invalid_examples": [
+      "00-1234567",
+      "07-1234567",
+      "12345678"
+    ],
+    "w8bene_line9b_status": "not_applicable_us_w9",
+    "w8bene_guidance": "US domestic entities submit IRS Form W-9 with EIN, NOT Form W-8BEN-E.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "US-IRS-EIN",
+    "legal_basis": "26 U.S.C. § 6109",
+    "verification_tier": "primary_statute_official",
+    "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/employer-id-numbers",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

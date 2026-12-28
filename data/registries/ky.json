@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "KY-CIGR",
+    "jurisdiction_code": "KY",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Cayman Islands General Registry (CAP / Search)",
+    "registry_name_local": "General Registry",
+    "registry_name_zh_cn": "开曼群岛总登记处",
+    "registry_name_zh_hk": "開曼群島總登記處",
+    "governing_authority_en": "General Registry, Cayman Islands",
+    "governing_authority_zh_cn": "开曼群岛总登记处",
+    "governing_authority_zh_hk": "開曼群島總登記處",
+    "search_url": "https://www.ciregistry.ky/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "paid_public",
+    "pub_registered_address": "paid_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Companies Act (2025 Revision, Cayman Islands)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.ciregistry.ky/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Basic name/status lookup free via Cayman Islands General Registry; director list/historical details via paid CORIS search. Beneficial Ownership Transparency Act 2023 (eff. 2024-07-31) introduced Legitimate Interest Access Regulations rolled out through 2025."
+  }
+]

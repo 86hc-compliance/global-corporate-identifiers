@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "LT-RC",
+    "jurisdiction_code": "LT",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "Register of Legal Entities (Registrų Centras)",
+    "registry_name_local": "Juridinių asmenų registras",
+    "registry_name_zh_cn": "立陶宛法人登记册",
+    "registry_name_zh_hk": "立陶宛法團登記冊",
+    "governing_authority_en": "State Enterprise Centre of Registers",
+    "governing_authority_zh_cn": "立陶宛国家登记中心",
+    "governing_authority_zh_hk": "立陶宛國家登記中心",
+    "search_url": "https://www.registrucentras.lt",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "lt",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "paid_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "paid_public",
+    "legal_basis": "Civil Code / Law on Register of Legal Entities",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.registrucentras.lt",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

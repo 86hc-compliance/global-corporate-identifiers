@@ -1,0 +1,40 @@
+[
+  {
+    "identifier_id": "MX-RFC",
+    "jurisdiction_code": "MX",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "RFC (Persona Moral)",
+    "official_name_local": "Registro Federal de Contribuyentes",
+    "official_name_zh_cn": "墨西哥法人税号（RFC）",
+    "official_name_zh_hk": "墨西哥法團稅號（RFC）",
+    "abbreviation": "RFC",
+    "issuing_authority_en": "Servicio de Administración Tributaria (SAT)",
+    "issuing_authority_zh_cn": "墨西哥税务总局（SAT）",
+    "issuing_authority_zh_hk": "墨西哥稅務總局（SAT）",
+    "format_description": "12 alphanumeric chars (3 letters + YYMMDD + 3-char homoclave)",
+    "regex_pattern": "^[A-Z&Ñ]{3}\\d{6}[A-Z0-9]{3}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 12,
+    "length_max": 12,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "ABC120315XY1"
+    ],
+    "invalid_examples": [
+      "123456789012"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "MX-SAT",
+    "legal_basis": "Código Fiscal de la Federación Art. 27 (Mexico)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.sat.gob.mx/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

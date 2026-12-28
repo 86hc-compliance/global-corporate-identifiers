@@ -1,0 +1,78 @@
+[
+  {
+    "identifier_id": "LV-TIN",
+    "jurisdiction_code": "LV",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Registration / Taxpayer Number",
+    "official_name_local": "Reģistrācijas numurs",
+    "official_name_zh_cn": "拉脱维亚统一注册及税务编号",
+    "official_name_zh_hk": "拉脫維亞統一註冊及稅務編號",
+    "abbreviation": "Reg. No.",
+    "issuing_authority_en": "Enterprise Register of Latvia",
+    "issuing_authority_zh_cn": "拉脱维亚企业登记处",
+    "issuing_authority_zh_hk": "拉脫維亞企業登記處",
+    "format_description": "11 numeric digits",
+    "regex_pattern": "^\\d{11}$",
+    "input_normalization": "digits_only",
+    "length_min": 11,
+    "length_max": 11,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "40003123456"
+    ],
+    "invalid_examples": [
+      "12345"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "LV-UR",
+    "legal_basis": "Law on the Enterprise Register of Latvia",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://registrs.ur.gov.lv",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "LV-VAT",
+    "jurisdiction_code": "LV",
+    "identifier_category": "vat_gst",
+    "status": "active",
+    "official_name_en": "LV EU VAT Identification Number",
+    "official_name_local": "VAT ID",
+    "official_name_zh_cn": "拉脱维亚欧盟增值税号（VAT）",
+    "official_name_zh_hk": "拉脫維亞歐盟增值稅編號（VAT）",
+    "abbreviation": "VAT",
+    "issuing_authority_en": "State Revenue Service (VID, Latvia)",
+    "issuing_authority_zh_cn": "拉脱维亚国家税务局（VID）",
+    "issuing_authority_zh_hk": "拉脫維亞國家稅務局（VID）",
+    "format_description": "EU VAT format (LV)",
+    "regex_pattern": "^LV\\d{11}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 13,
+    "length_max": 13,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "LV40003123456"
+    ],
+    "invalid_examples": [
+      "INVALID123"
+    ],
+    "w8bene_line9b_status": "not_applicable_indirect_tax",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "EU-VIES",
+    "legal_basis": "EU VAT Directive 2006/112/EC",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://ec.europa.eu/taxation_customs/vies/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "QA-MOCI",
+    "jurisdiction_code": "QA",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Qatar Ministry of Commerce and Industry (MOCI)",
+    "registry_name_local": "MOCI Qatar",
+    "registry_name_zh_cn": "卡塔尔工贸部商业登记门户",
+    "registry_name_zh_hk": "卡塔爾工貿部商業登記門戶",
+    "governing_authority_en": "Ministry of Commerce and Industry (Qatar)",
+    "governing_authority_zh_cn": "卡塔尔商业与工业部",
+    "governing_authority_zh_hk": "卡塔爾商業及工業部",
+    "search_url": "https://www.moci.gov.qa/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "ar",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "non_public",
+    "pub_directors": "non_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Commercial Companies Law No. 11 of 2015",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.moci.gov.qa/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

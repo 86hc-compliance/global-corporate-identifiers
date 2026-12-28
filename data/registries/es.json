@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "ES-REGISTRADORES",
+    "jurisdiction_code": "ES",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "Registro Mercantil / Registradores de España",
+    "registry_name_local": "Registro Mercantil",
+    "registry_name_zh_cn": "西班牙商业登记处门户",
+    "registry_name_zh_hk": "西班牙商業登記處門戶",
+    "governing_authority_en": "Colegio de Registradores de España",
+    "governing_authority_zh_cn": "西班牙登记官公会（商业登记册）",
+    "governing_authority_zh_hk": "西班牙登記官公會（商業登記冊）",
+    "search_url": "https://www.registradores.org",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "es",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "paid_public",
+    "pub_registered_address": "paid_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "paid_public",
+    "legal_basis": "Código de Comercio; Royal Decree 1065/2007",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.registradores.org",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

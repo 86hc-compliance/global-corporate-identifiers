@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "US-CA-SOS",
+    "jurisdiction_code": "US-CA",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "California Secretary of State — bizfile Online",
+    "registry_name_local": "California Secretary of State — bizfile Online",
+    "registry_name_zh_cn": "加利福尼亚州州务卿 bizfile 在线查册",
+    "registry_name_zh_hk": "加利福尼亞州州務卿 bizfile 網上查冊",
+    "governing_authority_en": "California Secretary of State, Business Programs Division",
+    "governing_authority_zh_cn": "加利福尼亚州州务卿 bizfile 在线查册",
+    "governing_authority_zh_hk": "加利福尼亞州州務卿 bizfile 網上查冊",
+    "search_url": "https://bizfileonline.sos.ca.gov/search/business",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "California Corporations Code",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://bizfileonline.sos.ca.gov/search/business",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Free public search and Statements of Information PDFs (often listing officers/managers and principal address); corporate shareholder lists are non-public."
+  }
+]

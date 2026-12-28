@@ -1,0 +1,42 @@
+[
+  {
+    "identifier_id": "CH-UID",
+    "jurisdiction_code": "CH",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Enterprise Identification Number (UID / IDE)",
+    "official_name_local": "Unternehmens-Identifikationsnummer (UID)",
+    "official_name_zh_cn": "瑞士企业识别号（UID/IDE）",
+    "official_name_zh_hk": "瑞士企業識別編號（UID/IDE）",
+    "abbreviation": "UID",
+    "issuing_authority_en": "Federal Statistical Office (FSO)",
+    "issuing_authority_zh_cn": "瑞士联邦统计局（FSO）",
+    "issuing_authority_zh_hk": "瑞士聯邦統計局（FSO）",
+    "format_description": "CHE-XXX.XXX.XXX (CHE + 9 digits; eCH-0097 mod-11 checksum)",
+    "regex_pattern": "^CHE\\d{9}$",
+    "input_normalization": "strip_separators_upper",
+    "length_min": 12,
+    "length_max": 12,
+    "checksum_algorithm": "ch_uid_mod11",
+    "checksum_spec_notes": "Weights [5,4,3,2,7,6,5,4]; check = 11 - (sum % 11) (11->0, 10 invalid).",
+    "synthetic_examples": [
+      "CHE-100.000.012",
+      "CHE123456788"
+    ],
+    "invalid_examples": [
+      "CHE-100.000.013",
+      "CHE12345678"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": "Enter the CHE-UID (optionally with MWST/TVA suffix omitted) on IRS Form W-8BEN-E Line 9b.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "CH-ZEFIX",
+    "legal_basis": "Federal Act on the Business Identification Number (UIDG, SR 431.03)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.zefix.ch",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

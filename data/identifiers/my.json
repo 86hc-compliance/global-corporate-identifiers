@@ -1,0 +1,80 @@
+[
+  {
+    "identifier_id": "MY-LHDN-TIN",
+    "jurisdiction_code": "MY",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "LHDN Corporate Tax Identification Number (TIN)",
+    "official_name_local": "Nombor Pengenalan Cukai (TIN)",
+    "official_name_zh_cn": "马来西亚内陆税收局公司税号（TIN）",
+    "official_name_zh_hk": "馬來西亞內陸稅收局公司稅號（TIN）",
+    "abbreviation": "TIN",
+    "issuing_authority_en": "Inland Revenue Board of Malaysia (LHDN / HASiL)",
+    "issuing_authority_zh_cn": "马来西亚内陆税收局（LHDN／HASiL）",
+    "issuing_authority_zh_hk": "馬來西亞內陸稅收局（LHDN／HASiL）",
+    "format_description": "C + 10 or 11 numeric digits (distinct from SSM 12-digit reg no.)",
+    "regex_pattern": "^(?:C|D|CS|E|F|PT)\\d{9,11}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 10,
+    "length_max": 13,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "C1234567890",
+      "C12345678900"
+    ],
+    "invalid_examples": [
+      "1234567890",
+      "X1234567890"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": "SSM introduced 12-digit registration numbers (YYYY01XXXXXX) in 2019; LHDN TIN remains separate with 'C' prefix for companies.",
+    "verification_registry_id": null,
+    "legal_basis": "Income Tax Act 1967 (Act 53, Malaysia)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.hasil.gov.my/en/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "MY-SSM-CRN",
+    "jurisdiction_code": "MY",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "SSM 12-digit New Registration Number",
+    "official_name_local": "No. Pendaftaran",
+    "official_name_zh_cn": "马来西亚 SSM 12 位公司注册号",
+    "official_name_zh_hk": "馬來西亞 SSM 12 位公司註冊編號",
+    "abbreviation": "SSM No.",
+    "issuing_authority_en": "Companies Commission of Malaysia (SSM)",
+    "issuing_authority_zh_cn": "马来西亚公司委员会（SSM）",
+    "issuing_authority_zh_hk": "馬來西亞公司委員會（SSM）",
+    "format_description": "12 numeric digits (YYYY + 2-digit type code + 6-digit serial)",
+    "regex_pattern": "^\\d{12}$",
+    "input_normalization": "digits_only",
+    "length_min": 12,
+    "length_max": 12,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "202001012345"
+    ],
+    "invalid_examples": [
+      "C1234567890"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": null,
+    "transition_effective_date": "2019-10-11",
+    "transition_notes": null,
+    "verification_registry_id": "MY-SSM",
+    "legal_basis": "Companies Act 2016",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.ssm.com.my",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

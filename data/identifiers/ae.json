@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "AE-FTA-TRN",
+    "jurisdiction_code": "AE",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "Federal Tax Authority Tax Registration Number (TRN)",
+    "official_name_local": "رقم التسجيل الضريبي",
+    "official_name_zh_cn": "阿联酋联邦税务局税务登记号（TRN）",
+    "official_name_zh_hk": "阿聯酋聯邦稅務局稅務登記編號（TRN）",
+    "abbreviation": "TRN",
+    "issuing_authority_en": "Federal Tax Authority (FTA)",
+    "issuing_authority_zh_cn": "阿联酋联邦税务局（FTA）",
+    "issuing_authority_zh_hk": "阿聯酋聯邦稅務局（FTA）",
+    "format_description": "15 numeric digits starting with 1",
+    "regex_pattern": "^1\\d{14}$",
+    "input_normalization": "digits_only",
+    "length_min": 15,
+    "length_max": 15,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "100123456789012"
+    ],
+    "invalid_examples": [
+      "200123456789012",
+      "10012345678901"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": "Enter the 15-digit UAE FTA Corporate Tax TRN on IRS Form W-8BEN-E Line 9b (Federal Corporate Tax effective from financial years starting on/after 2023-06-01).",
+    "transition_effective_date": "2023-06-01",
+    "transition_notes": null,
+    "verification_registry_id": "AE-FTA",
+    "legal_basis": "Federal Decree-Law No. 47 of 2022 on Taxation of Corporations and Businesses",
+    "verification_tier": "primary_statute_official",
+    "source_url": "https://tax.gov.ae",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

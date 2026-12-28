@@ -1,0 +1,257 @@
+code,alpha3,numeric_code,name_en,name_zh_cn,name_zh_hk,parent_code,jurisdiction_type,is_subdivision,region,blocs_json,tax_transparency_regime,is_offshore_ftin_exempt,w8bene_default_treatment,crs_oecd_tin_portal_url,notes
+AD,AND,020,Andorra,安道尔,安道爾,,sovereign_state,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+AE,ARE,784,United Arab Emirates,阿拉伯联合酋长国,阿拉伯聯合酋長國,,sovereign_state,0,MENA,"[""GCC"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+AE-ADGM,,,Abu Dhabi Global Market (ADGM),阿布扎比全球市场（ADGM）,阿布扎比環球市場（ADGM）,AE,financial_free_zone,1,MENA,"[""GCC"", ""CRS_PARTICIPATING""]",financial_free_zone_regime,0,line_9b_required,,Independent common-law financial free zone in Abu Dhabi with its own Registration Authority Public Register; entities register with UAE FTA for federal corporate tax TRN.
+AE-DIFC,,,Dubai International Financial Centre (DIFC),迪拜国际金融中心（DIFC）,杜拜國際金融中心（DIFC）,AE,financial_free_zone,1,MENA,"[""GCC"", ""CRS_PARTICIPATING""]",financial_free_zone_regime,0,line_9b_required,,Independent common-law financial free zone in Dubai maintaining its own Registrar of Companies and Public Register; entities are still subject to UAE Federal Corporate Tax registration (FTA TRN).
+AF,AFG,004,Afghanistan,阿富汗,阿富汗,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+AG,ATG,028,Antigua and Barbuda,安提瓜和巴布达,安提瓜及巴布達,,sovereign_state,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+AI,AIA,660,Anguilla,安圭拉,安圭拉,GB,dependent_territory,0,Caribbean & Offshore,"[""CRS_PARTICIPATING""]",no_cit_offshore,1,line_9c_not_legally_required,,Standard corporate entities typically are not issued a corporate income tax TIN; consult IRS Form W-8BEN-E Line 9c instructions.
+AL,ALB,008,Albania,阿尔巴尼亚,阿爾巴尼亞,,sovereign_state,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+AM,ARM,051,Armenia,亚美尼亚,亞美尼亞,,sovereign_state,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+AO,AGO,024,Angola,安哥拉,安哥拉,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+AQ,ATA,010,Antarctica,南极洲,南極洲,,sovereign_state,0,Antarctica,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+AR,ARG,032,Argentina,阿根廷,阿根廷,,sovereign_state,0,Americas,"[""G20"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+AS,ASM,016,American Samoa,美属萨摩亚,美屬薩摩亞,US,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+AT,AUT,040,Austria,奥地利,奧地利,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+AU,AUS,036,Australia,澳大利亚,澳洲,,sovereign_state,0,APAC,"[""G20"", ""OECD"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+AW,ABW,533,Aruba,阿鲁巴,阿魯巴,NL,dependent_territory,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+AX,ALA,248,Åland Islands,奥兰群岛,奧蘭群島,FI,dependent_territory,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+AZ,AZE,031,Azerbaijan,阿塞拜疆,阿塞拜疆,,sovereign_state,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+BA,BIH,070,Bosnia and Herzegovina,波斯尼亚和黑塞哥维那,波斯尼亞和黑塞哥維那,,sovereign_state,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+BB,BRB,052,Barbados,巴巴多斯,巴巴多斯,,sovereign_state,0,Caribbean & Offshore,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+BD,BGD,050,Bangladesh,孟加拉国,孟加拉國,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+BE,BEL,056,Belgium,比利时,比利時,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+BF,BFA,854,Burkina Faso,布基纳法索,布基納法索,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+BG,BGR,100,Bulgaria,保加利亚,保加利亞,,sovereign_state,0,Europe,"[""EU27"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+BH,BHR,048,Bahrain,巴林,巴林,,sovereign_state,0,MENA,"[""GCC"", ""CRS_PARTICIPATING""]",mne_pillar2_cit_only,1,line_9b_or_9c_conditional,,Decree-Law No. 11 of 2024 introduces a 15% Domestic Minimum Top-up Tax (DMTT) effective 2025-01-01 for MNE groups (EUR 750M+ consolidated revenue); administered by NBR.
+BI,BDI,108,Burundi,布隆迪,布隆迪,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+BJ,BEN,204,Benin,贝宁,貝寧,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+BL,BLM,652,Saint Barthélemy,圣巴泰勒米,聖巴泰勒米,FR,dependent_territory,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+BM,BMU,060,Bermuda,百慕大,百慕達,GB,dependent_territory,0,Caribbean & Offshore,"[""CRS_PARTICIPATING""]",mne_pillar2_cit_only,1,line_9b_or_9c_conditional,,"Listed on the official IRS 5-jurisdiction 'List of Jurisdictions That Do Not Issue Foreign TINs'; however, Bermuda Corporate Income Tax Act 2023 applies from 2025-01-01 to in-scope MNE groups (EUR 750M+), which must register with CITA."
+BN,BRN,096,Brunei Darussalam,文莱,文萊,,sovereign_state,0,APAC,"[""ASEAN"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+BO,BOL,068,Bolivia,玻利维亚,玻利維亞,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+BQ,BES,535,Caribbean Netherlands,荷兰加勒比区,荷蘭加勒比區,NL,dependent_territory,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+BR,BRA,076,Brazil,巴西,巴西,,sovereign_state,0,Americas,"[""G20"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+BS,BHS,044,Bahamas,巴哈马,巴哈馬,,sovereign_state,0,Caribbean & Offshore,"[""CRS_PARTICIPATING""]",mne_pillar2_cit_only,1,line_9b_or_9c_conditional,,Domestic Minimum Top-Up Tax Act 2024 (eff. 2024-01-01) applies to MNE groups (EUR 750M+); Department of Inland Revenue (DIR) issues TINs for VAT/tax-registered entities. The Bahamas is not on the IRS 5-jurisdiction automatic No-TIN list.
+BT,BTN,064,Bhutan,不丹,不丹,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+BV,BVT,074,Bouvet Island,布韦岛,布韋島,NO,dependent_territory,0,Antarctica,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+BW,BWA,072,Botswana,博茨瓦纳,博茨瓦納,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+BY,BLR,112,Belarus,白俄罗斯,白俄羅斯,,sovereign_state,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+BZ,BLZ,084,Belize,伯利兹,伯利茲,,sovereign_state,0,Caribbean & Offshore,"[""CRS_PARTICIPATING""]",territorial_tax,0,line_9b_or_9c_conditional,,"Belize Tax Service (BTS) issues unified TINs for business tax, GST, and registered entities; not on the IRS 5-jurisdiction automatic No-TIN list. Verify entity-level tax obligations."
+CA,CAN,124,Canada,加拿大,加拿大,,sovereign_state,0,Americas,"[""G20"", ""OECD"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+CC,CCK,166,Cocos (Keeling) Islands,科科斯（基林）群岛,科科斯（基林）群島,AU,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+CD,COD,180,Democratic Republic of the Congo,刚果民主共和国,剛果民主共和國,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+CF,CAF,140,Central African Republic,中非共和国,中非共和國,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+CG,COG,178,Republic of the Congo,刚果共和国,剛果共和國,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+CH,CHE,756,Switzerland,瑞士,瑞士,,sovereign_state,0,Europe,"[""OECD"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+CI,CIV,384,Côte d'Ivoire,科特迪瓦,科特迪瓦,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+CK,COK,184,Cook Islands,库克群岛,庫克群島,NZ,dependent_territory,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+CL,CHL,152,Chile,智利,智利,,sovereign_state,0,Americas,"[""OECD"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+CM,CMR,120,Cameroon,喀麦隆,喀麥隆,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+CN,CHN,156,China,中国,中國,,sovereign_state,0,APAC,"[""G20"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+CO,COL,170,Colombia,哥伦比亚,哥倫比亞,,sovereign_state,0,Americas,"[""OECD"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+CR,CRI,188,Costa Rica,哥斯达黎加,哥斯達黎加,,sovereign_state,0,Americas,"[""OECD"", ""CRS_PARTICIPATING""]",territorial_tax,0,line_9b_required,,
+CU,CUB,192,Cuba,古巴,古巴,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+CV,CPV,132,Cabo Verde,佛得角,佛得角,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+CW,CUW,531,Curaçao,库拉索,庫拉索,NL,dependent_territory,0,Caribbean & Offshore,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+CX,CXR,162,Christmas Island,圣诞岛,聖誕島,AU,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+CY,CYP,196,Cyprus,塞浦路斯,塞浦路斯,,sovereign_state,0,Europe,"[""EU27"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+CZ,CZE,203,Czechia,捷克,捷克,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+DE,DEU,276,Germany,德国,德國,,sovereign_state,0,Europe,"[""G20"", ""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+DJ,DJI,262,Djibouti,吉布提,吉布提,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+DK,DNK,208,Denmark,丹麦,丹麥,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+DM,DMA,212,Dominica,多米尼克,多米尼克,,sovereign_state,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+DO,DOM,214,Dominican Republic,多米尼加共和国,多明尼加共和國,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+DZ,DZA,012,Algeria,阿尔及利亚,阿爾及利亞,,sovereign_state,0,MENA,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+EC,ECU,218,Ecuador,厄瓜多尔,厄瓜多爾,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+EE,EST,233,Estonia,爱沙尼亚,愛沙尼亞,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+EG,EGY,818,Egypt,埃及,埃及,,sovereign_state,0,MENA,[],standard_cit,0,line_9b_required,,
+EH,ESH,732,Western Sahara,西撒哈拉,西撒哈拉,,sovereign_state,0,MENA,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+ER,ERI,232,Eritrea,厄立特里亚,厄立特里亞,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+ES,ESP,724,Spain,西班牙,西班牙,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+ET,ETH,231,Ethiopia,埃塞俄比亚,埃塞俄比亞,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+EU,,,European Union,欧盟,歐盟,,supranational_union,1,Europe,"[""G20"", ""EU27"", ""EEA""]",not_applicable,0,not_assessed,,"Supranational layer hosting EU-VIES (cross-border VAT validation), EU-BRIS (Business Registers Interconnection System), EUID, and EORI."
+FI,FIN,246,Finland,芬兰,芬蘭,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+FJ,FJI,242,Fiji,斐济,斐濟,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+FK,FLK,238,Falkland Islands (Malvinas),福克兰群岛（马尔维纳斯）,福克蘭群島（馬爾維納斯）,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+FM,FSM,583,Micronesia,密克罗尼西亚,密克羅尼西亞,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+FO,FRO,234,Faroe Islands,法罗群岛,法羅群島,DK,dependent_territory,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+FR,FRA,250,France,法国,法國,,sovereign_state,0,Europe,"[""G20"", ""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+GA,GAB,266,Gabon,加蓬,加蓬,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GB,GBR,826,United Kingdom,英国,英國,,sovereign_state,0,Europe,"[""G20"", ""OECD"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+GD,GRD,308,Grenada,格林纳达,格林納達,,sovereign_state,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GE,GEO,268,Georgia,格鲁吉亚,格魯吉亞,,sovereign_state,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GF,GUF,254,French Guiana,法属圭亚那,法屬圭亞那,FR,dependent_territory,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GG,GGY,831,Guernsey,根西岛,根西島,GB,dependent_territory,0,Europe,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_or_9c_conditional,,"Check entity-level tax registration scope (e.g., Bahrain 2025 DMTT for MNEs or Crown Dependency / Gibraltar tax registration rules)."
+GH,GHA,288,Ghana,加纳,加納,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GI,GIB,292,Gibraltar,直布罗陀,直布羅陀,GB,dependent_territory,0,Europe,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_or_9c_conditional,,"Check entity-level tax registration scope (e.g., Bahrain 2025 DMTT for MNEs or Crown Dependency / Gibraltar tax registration rules)."
+GL,GRL,304,Greenland,格陵兰,格陵蘭,DK,dependent_territory,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GM,GMB,270,Gambia,冈比亚,岡比亞,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GN,GIN,324,Guinea,几内亚,畿內亞,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GP,GLP,312,Guadeloupe,瓜德罗普,瓜德羅普,FR,dependent_territory,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GQ,GNQ,226,Equatorial Guinea,赤道几内亚,赤道畿內亞,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GR,GRC,300,Greece,希腊,希臘,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+GS,SGS,239,South Georgia and the South Sandwich Islands,南乔治亚和南桑威奇群岛,南喬治亞和南桑威奇群島,GB,dependent_territory,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GT,GTM,320,Guatemala,危地马拉,危地馬拉,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GU,GUM,316,Guam,关岛,關島,US,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GW,GNB,624,Guinea-Bissau,几内亚比绍,畿內亞比紹,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+GY,GUY,328,Guyana,圭亚那,圭亞那,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+HK,HKG,344,"Hong Kong SAR, China",中国香港特别行政区,中國香港特別行政區,CN,special_administrative_region,0,APAC,"[""CRS_PARTICIPATING""]",territorial_tax,0,line_9b_required,,
+HM,HMD,334,Heard Island and McDonald Islands,赫德岛和麦克唐纳群岛,赫德島和麥克唐納群島,AU,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+HN,HND,340,Honduras,洪都拉斯,洪都拉斯,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+HR,HRV,191,Croatia,克罗地亚,克羅地亞,,sovereign_state,0,Europe,"[""EU27"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+HT,HTI,332,Haiti,海地,海地,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+HU,HUN,348,Hungary,匈牙利,匈牙利,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+ID,IDN,360,Indonesia,印度尼西亚,印度尼西亞,,sovereign_state,0,APAC,"[""G20"", ""ASEAN"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+IE,IRL,372,Ireland,爱尔兰,愛爾蘭,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+IL,ISR,376,Israel,以色列,以色列,,sovereign_state,0,MENA,"[""OECD"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+IM,IMN,833,Isle of Man,马恩岛,馬恩島,GB,dependent_territory,0,Europe,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_or_9c_conditional,,"Check entity-level tax registration scope (e.g., Bahrain 2025 DMTT for MNEs or Crown Dependency / Gibraltar tax registration rules)."
+IN,IND,356,India,印度,印度,,sovereign_state,0,APAC,"[""G20"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+IO,IOT,086,British Indian Ocean Territory,英属印度洋领地,英屬印度洋領地,GB,dependent_territory,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+IQ,IRQ,368,Iraq,伊拉克,伊拉克,,sovereign_state,0,MENA,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+IR,IRN,364,Iran,伊朗,伊朗,,sovereign_state,0,MENA,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+IS,ISL,352,Iceland,冰岛,冰島,,sovereign_state,0,Europe,"[""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+IT,ITA,380,Italy,意大利,意大利,,sovereign_state,0,Europe,"[""G20"", ""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+JE,JEY,832,Jersey,泽西岛,澤西島,GB,dependent_territory,0,Europe,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_or_9c_conditional,,"Check entity-level tax registration scope (e.g., Bahrain 2025 DMTT for MNEs or Crown Dependency / Gibraltar tax registration rules)."
+JM,JAM,388,Jamaica,牙买加,牙買加,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+JO,JOR,400,Jordan,约旦,約旦,,sovereign_state,0,MENA,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+JP,JPN,392,Japan,日本,日本,,sovereign_state,0,APAC,"[""G20"", ""OECD"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+KE,KEN,404,Kenya,肯尼亚,肯尼亞,,sovereign_state,0,Sub-Saharan Africa,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+KG,KGZ,417,Kyrgyzstan,吉尔吉斯斯坦,吉爾吉斯斯坦,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+KH,KHM,116,Cambodia,柬埔寨,柬埔寨,,sovereign_state,0,APAC,"[""ASEAN""]",standard_cit,0,line_9b_required,,
+KI,KIR,296,Kiribati,基里巴斯,基里巴斯,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+KM,COM,174,Comoros,科摩罗,科摩羅,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+KN,KNA,659,Saint Kitts and Nevis,圣基茨和尼维斯,聖基茨和尼維斯,,sovereign_state,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+KP,PRK,408,North Korea,朝鲜,朝鮮,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+KR,KOR,410,South Korea,韩国,韓國,,sovereign_state,0,APAC,"[""G20"", ""OECD"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+KW,KWT,414,Kuwait,科威特,科威特,,sovereign_state,0,MENA,"[""GCC"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+KY,CYM,136,Cayman Islands,开曼群岛,開曼群島,GB,dependent_territory,0,Caribbean & Offshore,"[""CRS_PARTICIPATING""]",no_cit_offshore,1,line_9c_not_legally_required,,Listed on the official IRS 5-jurisdiction 'List of Jurisdictions That Do Not Issue Foreign TINs'; standard exempted entities generally check Form W-8BEN-E Line 9c.
+KZ,KAZ,398,Kazakhstan,哈萨克斯坦,哈薩克斯坦,,sovereign_state,0,APAC,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+LA,LAO,418,Laos,老挝,老撾,,sovereign_state,0,APAC,"[""ASEAN""]",standard_cit,0,line_9b_required,,
+LB,LBN,422,Lebanon,黎巴嫩,黎巴嫩,,sovereign_state,0,MENA,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+LC,LCA,662,Saint Lucia,圣卢西亚,聖盧西亞,,sovereign_state,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+LI,LIE,438,Liechtenstein,列支敦士登,列支敦士登,,sovereign_state,0,Europe,"[""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+LK,LKA,144,Sri Lanka,斯里兰卡,斯里蘭卡,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+LR,LBR,430,Liberia,利比里亚,利比里亞,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+LS,LSO,426,Lesotho,莱索托,萊索托,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+LT,LTU,440,Lithuania,立陶宛,立陶宛,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+LU,LUX,442,Luxembourg,卢森堡,盧森堡,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+LV,LVA,428,Latvia,拉脱维亚,拉脫維亞,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+LY,LBY,434,Libya,利比亚,利比亞,,sovereign_state,0,MENA,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+MA,MAR,504,Morocco,摩洛哥,摩洛哥,,sovereign_state,0,MENA,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+MC,MCO,492,Monaco,摩纳哥,摩納哥,,sovereign_state,0,Europe,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_or_9c_conditional,,Monaco does not issue a standalone domestic corporate income tax TIN; commercial entities use their RCI registration number and an FR-prefixed DSF VAT number where VAT-registered.
+MD,MDA,498,Moldova,摩尔多瓦,摩爾多瓦,,sovereign_state,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+ME,MNE,499,Montenegro,黑山,黑山,,sovereign_state,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+MF,MAF,663,Saint Martin,法属圣马丁,法屬聖馬丁,FR,dependent_territory,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+MG,MDG,450,Madagascar,马达加斯加,馬達加斯加,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+MH,MHL,584,Marshall Islands,马绍尔群岛,馬紹爾群島,,sovereign_state,0,Caribbean & Offshore,"[""CRS_PARTICIPATING""]",no_cit_offshore,1,line_9c_not_legally_required,,Standard corporate entities typically are not issued a corporate income tax TIN; consult IRS Form W-8BEN-E Line 9c instructions.
+MK,MKD,807,North Macedonia,北马其顿,北馬其頓,,sovereign_state,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+ML,MLI,466,Mali,马里,馬里,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+MM,MMR,104,Myanmar,缅甸,緬甸,,sovereign_state,0,APAC,"[""ASEAN""]",standard_cit,0,line_9b_required,,
+MN,MNG,496,Mongolia,蒙古,蒙古,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+MO,MAC,446,"Macao SAR, China",中国澳门特别行政区,中國澳門特別行政區,CN,special_administrative_region,0,APAC,"[""CRS_PARTICIPATING""]",territorial_tax,0,line_9b_required,,
+MP,MNP,580,Northern Mariana Islands,北马里亚纳群岛,北馬里亞納群島,US,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+MQ,MTQ,474,Martinique,马提尼克,馬提尼克,FR,dependent_territory,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+MR,MRT,478,Mauritania,毛里塔尼亚,毛里塔尼亞,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+MS,MSR,500,Montserrat,蒙特塞拉特,蒙特塞拉特,GB,dependent_territory,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+MT,MLT,470,Malta,马耳他,馬耳他,,sovereign_state,0,Europe,"[""EU27"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+MU,MUS,480,Mauritius,毛里求斯,毛里裘斯,,sovereign_state,0,Sub-Saharan Africa,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+MV,MDV,462,Maldives,马尔代夫,馬爾代夫,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+MW,MWI,454,Malawi,马拉维,馬拉維,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+MX,MEX,484,Mexico,墨西哥,墨西哥,,sovereign_state,0,Americas,"[""G20"", ""OECD"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+MY,MYS,458,Malaysia,马来西亚,馬來西亞,,sovereign_state,0,APAC,"[""ASEAN"", ""CRS_PARTICIPATING""]",territorial_tax,0,line_9b_required,,
+MZ,MOZ,508,Mozambique,莫桑比克,莫桑比克,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+NA,NAM,516,Namibia,纳米比亚,納米比亞,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+NC,NCL,540,New Caledonia,新喀里多尼亚,新喀里多尼亞,FR,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+NE,NER,562,Niger,尼日尔,尼日爾,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+NF,NFK,574,Norfolk Island,诺福克岛,諾福克島,AU,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+NG,NGA,566,Nigeria,尼日利亚,尼日利亞,,sovereign_state,0,Sub-Saharan Africa,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+NI,NIC,558,Nicaragua,尼加拉瓜,尼加拉瓜,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+NL,NLD,528,Netherlands,荷兰,荷蘭,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+NO,NOR,578,Norway,挪威,挪威,,sovereign_state,0,Europe,"[""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+NP,NPL,524,Nepal,尼泊尔,尼泊爾,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+NR,NRU,520,Nauru,瑙鲁,瑙魯,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+NU,NIU,570,Niue,纽埃,紐埃,NZ,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+NZ,NZL,554,New Zealand,新西兰,新西蘭,,sovereign_state,0,APAC,"[""OECD"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+OM,OMN,512,Oman,阿曼,阿曼,,sovereign_state,0,MENA,"[""GCC"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+PA,PAN,591,Panama,巴拿马,巴拿馬,,sovereign_state,0,Caribbean & Offshore,"[""CRS_PARTICIPATING""]",territorial_tax,0,line_9b_required,,
+PE,PER,604,Peru,秘鲁,秘魯,,sovereign_state,0,Americas,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+PF,PYF,258,French Polynesia,法属波利尼西亚,法屬波利尼西亞,FR,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+PG,PNG,598,Papua New Guinea,巴布亚新几内亚,巴布亞新畿內亞,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+PH,PHL,608,Philippines,菲律宾,菲律賓,,sovereign_state,0,APAC,"[""ASEAN""]",standard_cit,0,line_9b_required,,
+PK,PAK,586,Pakistan,巴基斯坦,巴基斯坦,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+PL,POL,616,Poland,波兰,波蘭,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+PM,SPM,666,Saint Pierre and Miquelon,圣皮埃尔和密克隆群岛,聖皮埃爾和密克隆群島,FR,dependent_territory,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+PN,PCN,612,Pitcairn,皮特凯恩群岛,皮特凱恩群島,GB,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+PR,PRI,630,Puerto Rico,波多黎各,波多黎各,US,dependent_territory,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+PS,PSE,275,"Palestine, State of",巴勒斯坦,巴勒斯坦,,sovereign_state,0,MENA,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+PT,PRT,620,Portugal,葡萄牙,葡萄牙,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+PW,PLW,585,Palau,帕劳,帕勞,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+PY,PRY,600,Paraguay,巴拉圭,巴拉圭,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+QA,QAT,634,Qatar,卡塔尔,卡塔爾,,sovereign_state,0,MENA,"[""GCC"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+RE,REU,638,Réunion,留尼汪,留尼汪,FR,dependent_territory,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+RO,ROU,642,Romania,罗马尼亚,羅馬尼亞,,sovereign_state,0,Europe,"[""EU27"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+RS,SRB,688,Serbia,塞尔维亚,塞爾維亞,,sovereign_state,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+RU,RUS,643,Russia,俄罗斯,俄羅斯,,sovereign_state,0,Europe,"[""G20"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+RW,RWA,646,Rwanda,卢旺达,盧旺達,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SA,SAU,682,Saudi Arabia,沙特阿拉伯,沙特阿拉伯,,sovereign_state,0,MENA,"[""G20"", ""GCC"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+SB,SLB,090,Solomon Islands,所罗门群岛,所羅門群島,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SC,SYC,690,Seychelles,塞舌尔,塞舌爾,,sovereign_state,0,Sub-Saharan Africa,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+SD,SDN,729,Sudan,苏丹,蘇丹,,sovereign_state,0,MENA,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SE,SWE,752,Sweden,瑞典,瑞典,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+SG,SGP,702,Singapore,新加坡,新加坡,,sovereign_state,0,APAC,"[""ASEAN"", ""CRS_PARTICIPATING""]",territorial_tax,0,line_9b_required,,
+SH,SHN,654,"Saint Helena, Ascension and Tristan da Cunha",圣赫勒拿,聖赫勒拿,GB,dependent_territory,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SI,SVN,705,Slovenia,斯洛文尼亚,斯洛文尼亞,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+SJ,SJM,744,Svalbard and Jan Mayen,斯瓦尔巴和扬马延,斯瓦爾巴和揚馬延,NO,dependent_territory,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SK,SVK,703,Slovakia,斯洛伐克,斯洛伐克,,sovereign_state,0,Europe,"[""EU27"", ""OECD"", ""EEA"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+SL,SLE,694,Sierra Leone,塞拉利昂,塞拉利昂,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SM,SMR,674,San Marino,圣马力诺,聖馬力諾,,sovereign_state,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SN,SEN,686,Senegal,塞内加尔,塞內加爾,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SO,SOM,706,Somalia,索马里,索馬里,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SR,SUR,740,Suriname,苏里南,蘇里南,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SS,SSD,728,South Sudan,南苏丹,南蘇丹,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+ST,STP,678,Sao Tome and Principe,圣多美和普林西比,聖多美和普林西比,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SV,SLV,222,El Salvador,萨尔瓦多,薩爾瓦多,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SX,SXM,534,Sint Maarten,荷属圣马丁,荷屬聖馬丁,NL,dependent_territory,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SY,SYR,760,Syria,叙利亚,敘利亞,,sovereign_state,0,MENA,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+SZ,SWZ,748,Eswatini,斯威士兰,斯威士蘭,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+TC,TCA,796,Turks and Caicos Islands,特克斯和凯科斯群岛,特克斯和凱科斯群島,GB,dependent_territory,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+TD,TCD,148,Chad,乍得,乍得,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+TF,ATF,260,French Southern Territories,法属南部领地,法屬南部領地,FR,dependent_territory,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+TG,TGO,768,Togo,多哥,多哥,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+TH,THA,764,Thailand,泰国,泰國,,sovereign_state,0,APAC,"[""ASEAN"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+TJ,TJK,762,Tajikistan,塔吉克斯坦,塔吉克斯坦,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+TK,TKL,772,Tokelau,托克劳,托克勞,NZ,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+TL,TLS,626,Timor-Leste,东帝汶,東帝汶,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+TM,TKM,795,Turkmenistan,土库曼斯坦,土庫曼斯坦,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+TN,TUN,788,Tunisia,突尼斯,突尼斯,,sovereign_state,0,MENA,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+TO,TON,776,Tonga,汤加,湯加,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+TR,TUR,792,Türkiye,土耳其,土耳其,,sovereign_state,0,MENA,"[""G20"", ""OECD"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+TT,TTO,780,Trinidad and Tobago,特立尼达和多巴哥,千里達和多巴哥,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+TV,TUV,798,Tuvalu,图瓦卢,圖瓦盧,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+TW,TWN,158,"Taiwan, Province of China",中国台湾,中國台灣,CN,dependent_territory,0,APAC,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+TZ,TZA,834,Tanzania,坦桑尼亚,坦桑尼亞,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+UA,UKR,804,Ukraine,乌克兰,烏克蘭,,sovereign_state,0,Europe,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+UG,UGA,800,Uganda,乌干达,烏干達,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+UM,UMI,581,United States Minor Outlying Islands,美国本土外小岛屿,美國本土外小島嶼,US,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+US,USA,840,United States,美国,美國,,sovereign_state,0,Americas,"[""G20"", ""OECD""]",standard_cit,0,form_w9_us_entity,,US domestic entities submit IRS Form W-9 with federal EIN rather than Form W-8BEN-E.
+US-CA,,,"California, United States",美国加利福尼亚州,美國加利福尼亞州,US,subnational_state,1,Americas,"[""G20"", ""OECD""]",standard_cit,0,form_w9_us_entity,,State incorporation jurisdiction; federal EIN applies via IRS Form W-9.
+US-DE,,,"Delaware, United States",美国特拉华州,美國特拉華州,US,subnational_state,1,Americas,"[""G20"", ""OECD""]",standard_cit,0,form_w9_us_entity,,State incorporation jurisdiction. Federal tax ID (EIN) is issued by the IRS; domestic entities use Form W-9.
+US-NY,,,"New York, United States",美国纽约州,美國紐約州,US,subnational_state,1,Americas,"[""G20"", ""OECD""]",standard_cit,0,form_w9_us_entity,,State incorporation jurisdiction; federal EIN applies via IRS Form W-9.
+US-WY,,,"Wyoming, United States",美国怀俄明州,美國懷俄明州,US,subnational_state,1,Americas,"[""G20"", ""OECD""]",standard_cit,0,form_w9_us_entity,,State incorporation jurisdiction with no state corporate income tax; federal EIN still applies via IRS Form W-9.
+UY,URY,858,Uruguay,乌拉圭,烏拉圭,,sovereign_state,0,Americas,"[""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+UZ,UZB,860,Uzbekistan,乌兹别克斯坦,烏茲別克斯坦,,sovereign_state,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+VA,VAT,336,Vatican City,梵蒂冈,梵蒂岡,,sovereign_state,0,Europe,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+VC,VCT,670,Saint Vincent and the Grenadines,圣文森特和格林纳丁斯,聖文森特和格林納丁斯,,sovereign_state,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+VE,VEN,862,Venezuela,委内瑞拉,委內瑞拉,,sovereign_state,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+VG,VGB,092,British Virgin Islands,英属维尔京群岛,英屬處女群島,GB,dependent_territory,0,Caribbean & Offshore,"[""CRS_PARTICIPATING""]",no_cit_offshore,1,line_9c_not_legally_required,,Listed on the official IRS 5-jurisdiction 'List of Jurisdictions That Do Not Issue Foreign TINs'; standard BVI business companies generally check Form W-8BEN-E Line 9c.
+VI,VIR,850,U.S. Virgin Islands,美属维尔京群岛,美屬處女群島,US,dependent_territory,0,Americas,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+VN,VNM,704,Vietnam,越南,越南,,sovereign_state,0,APAC,"[""ASEAN""]",standard_cit,0,line_9b_required,,
+VU,VUT,548,Vanuatu,瓦努阿图,瓦努阿圖,,sovereign_state,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+WF,WLF,876,Wallis and Futuna,瓦利斯和富图纳,瓦利斯和富圖納,FR,dependent_territory,0,APAC,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+WS,WSM,882,Samoa,萨摩亚,薩摩亞,,sovereign_state,0,Caribbean & Offshore,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+YE,YEM,887,Yemen,也门,也門,,sovereign_state,0,MENA,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+YT,MYT,175,Mayotte,马约特,馬約特,FR,dependent_territory,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+ZA,ZAF,710,South Africa,南非,南非,,sovereign_state,0,Sub-Saharan Africa,"[""G20"", ""CRS_PARTICIPATING""]",standard_cit,0,line_9b_required,,
+ZM,ZMB,894,Zambia,赞比亚,贊比亞,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).
+ZW,ZWE,716,Zimbabwe,津巴布韦,津巴布韋,,sovereign_state,0,Sub-Saharan Africa,[],not_applicable,0,not_assessed,,Listed in ISO 3166-1 master table; identifier and registry research pending (v1.x).

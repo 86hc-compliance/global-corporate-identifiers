@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "BM-ROC",
+    "jurisdiction_code": "BM",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Bermuda Registrar of Companies",
+    "registry_name_local": "Registrar of Companies",
+    "registry_name_zh_cn": "百慕大公司注册处",
+    "registry_name_zh_hk": "百慕達公司註冊處",
+    "governing_authority_en": "Registrar of Companies (Bermuda)",
+    "governing_authority_zh_cn": "百慕大公司注册处",
+    "governing_authority_zh_hk": "百慕達公司註冊處",
+    "search_url": "https://www.registrarofcompanies.gov.bm",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "non_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Companies Act 1981; Corporate Income Tax Act 2023",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.registrarofcompanies.gov.bm",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Public access to basic entity record via Bermuda Registrar of Companies (registrarofcompanies.gov.bm) and regulated entities via BMA (bma.bm); Corporate Income Tax Agency (cita.bm) administers 2025 MNE CIT. Beneficial ownership register is non-public."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "identifier_id": "BE-TIN",
+    "jurisdiction_code": "BE",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Enterprise Number (KBO/BCE)",
+    "official_name_local": "Ondernemingsnummer",
+    "official_name_zh_cn": "比利时企业编号（KBO/BCE）",
+    "official_name_zh_hk": "比利時企業編號（KBO/BCE）",
+    "abbreviation": "KBO/BCE",
+    "issuing_authority_en": "FPS Economy",
+    "issuing_authority_zh_cn": "比利时联邦经济公共服务部",
+    "issuing_authority_zh_hk": "比利時聯邦經濟公共服務部",
+    "format_description": "10 digits starting with 0 or 1 (mod-97)",
+    "regex_pattern": "^[01]\\d{9}$",
+    "input_normalization": "digits_only",
+    "length_min": 10,
+    "length_max": 10,
+    "checksum_algorithm": "be_cbe_mod97",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "0123456749",
+      "1000000120"
+    ],
+    "invalid_examples": [
+      "0123456748",
+      "123456789"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "BE-KBO",
+    "legal_basis": "Code of Economic Law (Book III)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://kbopub.economie.fgov.be/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "BE-VAT",
+    "jurisdiction_code": "BE",
+    "identifier_category": "vat_gst",
+    "status": "active",
+    "official_name_en": "BE EU VAT Identification Number",
+    "official_name_local": "VAT ID",
+    "official_name_zh_cn": "比利时欧盟增值税号（VAT）",
+    "official_name_zh_hk": "比利時歐盟增值稅編號（VAT）",
+    "abbreviation": "VAT",
+    "issuing_authority_en": "Federal Public Service Finance (SPF Finances / FOD Financiën)",
+    "issuing_authority_zh_cn": "比利时联邦财政部",
+    "issuing_authority_zh_hk": "比利時聯邦財政部",
+    "format_description": "EU VAT format (BE)",
+    "regex_pattern": "^BE[01]\\d{9}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 12,
+    "length_max": 12,
+    "checksum_algorithm": "be_cbe_mod97",
+    "checksum_spec_notes": "Mod-97 checksum on 10-digit Belgian CBE/KBO core after stripping BE prefix.",
+    "synthetic_examples": [
+      "BE0123456749",
+      "BE1000000120"
+    ],
+    "invalid_examples": [
+      "BE0123456748",
+      "BE123456789"
+    ],
+    "w8bene_line9b_status": "not_applicable_indirect_tax",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "EU-VIES",
+    "legal_basis": "EU VAT Directive 2006/112/EC",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://ec.europa.eu/taxation_customs/vies/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "AE-DIFC-PR",
+    "jurisdiction_code": "AE-DIFC",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "DIFC Public Register",
+    "registry_name_local": "DIFC Public Register",
+    "registry_name_zh_cn": "迪拜国际金融中心（DIFC）公开登记册",
+    "registry_name_zh_hk": "杜拜國際金融中心（DIFC）公開登記冊",
+    "governing_authority_en": "DIFC Registrar of Companies",
+    "governing_authority_zh_cn": "迪拜国际金融中心（DIFC）公司注册处",
+    "governing_authority_zh_hk": "杜拜國際金融中心（DIFC）公司註冊處",
+    "search_url": "https://www.difc.com/public-register",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "free_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "DIFC Companies Law (Law No. 5 of 2018)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.difc.com/public-register",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Free public register disclosing legal name, registration number, status, incorporation date, registered office, directors, and shareholders; UBO data is confidential to Registrar."
+  }
+]

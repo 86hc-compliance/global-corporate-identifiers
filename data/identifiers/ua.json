@@ -1,0 +1,40 @@
+[
+  {
+    "identifier_id": "UA-EDRPOU",
+    "jurisdiction_code": "UA",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "EDRPOU Code (8 digits)",
+    "official_name_local": "EDRPOU Code (8 digits)",
+    "official_name_zh_cn": "乌克兰国家统一法人代码（EDRPOU）",
+    "official_name_zh_hk": "烏克蘭國家統一法團代碼（EDRPOU）",
+    "abbreviation": "EDRPOU",
+    "issuing_authority_en": "Ministry of Justice of Ukraine",
+    "issuing_authority_zh_cn": "乌克兰司法部",
+    "issuing_authority_zh_hk": "烏克蘭司法部",
+    "format_description": "8 numeric digits",
+    "regex_pattern": "^\\d{8}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 8,
+    "length_max": 8,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "12345678"
+    ],
+    "invalid_examples": [
+      "INVALID"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "UA-EDR",
+    "legal_basis": "Law of Ukraine on State Registration",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://usr.minjust.gov.ua",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

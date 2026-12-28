@@ -1,0 +1,29 @@
+{
+  "title": "Global Corporate Identifiers, TINs & Free Registries (ISO 3166 × KYB)",
+  "subtitle": "100 major jurisdictions (100% G20/EU27/OECD/ASEAN/GCC), 37 checksums & 8-field transparency matrix",
+  "id": "hc2026/global-corporate-identifiers-iso-3166-kyb",
+  "description": "Independently compiled, relationally normalized open dataset of company registration numbers, corporate TINs (W-8BEN-E FTIN), VAT/GST IDs, unified identifiers, 37 verified mathematical checksum algorithms, and official government registry portals with an 8-field 5-value public transparency matrix across 100 global commercial, financial, and offshore jurisdictions (256 ISO 3166 master rows; 156 honestly labelled pending_research). Zero natural-person PII (PDPO, Cap. 486). Dual-licensed: CC-BY-4.0 (data/docs) and MIT (code/scripts).",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "finance",
+    "law",
+    "compliance",
+    "business",
+    "government"
+  ],
+  "collaborators": [],
+  "resources": [
+    { "path": "dist/jurisdictions.csv", "description": "Master table of 249 ISO 3166-1 jurisdictions + 7 sub-jurisdictions/EU layer (256 rows)." },
+    { "path": "dist/corporate_identifiers.csv", "description": "Compiled identifier formats, regexes, checksum IDs, synthetic examples, transitions, and W-8BEN-E guidance." },
+    { "path": "dist/official_registries.csv", "description": "Official registry search deep links, API docs, access modes, and 8-field 5-value public transparency matrix." },
+    { "path": "dist/kyb_jurisdiction_profiles.csv", "description": "One-row-per-covered-jurisdiction KYB quick-reference table (100 rows)." },
+    { "path": "dist/corporate_identifiers.sqlite", "description": "Normalized SQLite database (3 tables, 4 views, FK + CHECK constraints)." },
+    { "path": "dist/coverage_matrix.json", "description": "Coverage status and provenance summary across all 256 jurisdictions." },
+    { "path": "dist/corporate_identifiers_full.json", "description": "Merged JSON bundle of all 3 tables." },
+    { "path": "dist/SHA256SUMS.txt", "description": "SHA-256 checksums for all 7 compiled artifacts." }
+  ]
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "US-WY-FILE-NO",
+    "jurisdiction_code": "US-WY",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "US-WY State Entity / File Number",
+    "official_name_local": "State Filing ID",
+    "official_name_zh_cn": "美国怀俄明州企业注册档案号",
+    "official_name_zh_hk": "美國懷俄明州企業註冊檔案編號",
+    "abbreviation": "File No.",
+    "issuing_authority_en": "Wyoming Secretary of State, Business Division",
+    "issuing_authority_zh_cn": "美国怀俄明州州务卿商业处",
+    "issuing_authority_zh_hk": "美國懷俄明州州務卿商業處",
+    "format_description": "YYYY-XXXXXXXXX filing ID (e.g. 2024-001234567)",
+    "regex_pattern": "^(?:\\d{4}-\\d{9}|\\d{13})$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 13,
+    "length_max": 14,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "2024-001234567"
+    ],
+    "invalid_examples": [
+      "12345",
+      "WY12345"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": "State filing numbers are NOT federal TINs. US domestic entities use federal EIN on IRS Form W-9.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "US-WY-SOS",
+    "legal_basis": "W.S. Title 17 (Corporations & LLCs)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://wyobiz.wyo.gov/Business/FilingSearch.aspx",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

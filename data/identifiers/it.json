@@ -1,0 +1,80 @@
+[
+  {
+    "identifier_id": "IT-TIN",
+    "jurisdiction_code": "IT",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Codice Fiscale / Partita IVA",
+    "official_name_local": "Partita IVA / Codice Fiscale",
+    "official_name_zh_cn": "意大利税号与增值税号（P.IVA）",
+    "official_name_zh_hk": "意大利稅號及增值稅編號（P.IVA）",
+    "abbreviation": "P.IVA",
+    "issuing_authority_en": "Agenzia delle Entrate",
+    "issuing_authority_zh_cn": "意大利税务局（Agenzia delle Entrate）",
+    "issuing_authority_zh_hk": "意大利稅務局（Agenzia delle Entrate）",
+    "format_description": "11 numeric digits (Luhn mod-10)",
+    "regex_pattern": "^\\d{11}$",
+    "input_normalization": "digits_only",
+    "length_min": 11,
+    "length_max": 11,
+    "checksum_algorithm": "it_piva_luhn",
+    "checksum_spec_notes": "Luhn on 11 digits with non-zero matricola (digits 1–7) and valid provincial/special office code (digits 8–10: 001–100, 120, 121, 888, or 999).",
+    "synthetic_examples": [
+      "01234560587"
+    ],
+    "invalid_examples": [
+      "01234567897",
+      "01234560588"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "IT-REGISTROIMPRESE",
+    "legal_basis": "Italian Civil Code Art. 2188",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.registroimprese.it",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "IT-VAT",
+    "jurisdiction_code": "IT",
+    "identifier_category": "vat_gst",
+    "status": "active",
+    "official_name_en": "IT EU VAT Identification Number",
+    "official_name_local": "VAT ID",
+    "official_name_zh_cn": "意大利欧盟增值税号（VAT）",
+    "official_name_zh_hk": "意大利歐盟增值稅編號（VAT）",
+    "abbreviation": "VAT",
+    "issuing_authority_en": "Agenzia delle Entrate",
+    "issuing_authority_zh_cn": "意大利税务局（Agenzia delle Entrate）",
+    "issuing_authority_zh_hk": "意大利稅務局（Agenzia delle Entrate）",
+    "format_description": "EU VAT format (IT)",
+    "regex_pattern": "^IT\\d{11}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 13,
+    "length_max": 13,
+    "checksum_algorithm": "it_piva_luhn",
+    "checksum_spec_notes": "Italian Partita IVA Luhn + valid provincial office code check after stripping IT prefix.",
+    "synthetic_examples": [
+      "IT01234560587"
+    ],
+    "invalid_examples": [
+      "IT01234567897",
+      "IT01234560588"
+    ],
+    "w8bene_line9b_status": "not_applicable_indirect_tax",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "EU-VIES",
+    "legal_basis": "EU VAT Directive 2006/112/EC",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://ec.europa.eu/taxation_customs/vies/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

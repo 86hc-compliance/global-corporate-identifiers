@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "LA-MOIC",
+    "jurisdiction_code": "LA",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Laos National Enterprise Database (MOIC)",
+    "registry_name_local": "ກະຊວງອຸດສາຫະກຳ ແລະ ການຄ້າ",
+    "registry_name_zh_cn": "老挝工贸部企业注册系统",
+    "registry_name_zh_hk": "老撾工貿部企業註冊系統",
+    "governing_authority_en": "Ministry of Industry and Commerce (Laos)",
+    "governing_authority_zh_cn": "老挝工业与贸易部",
+    "governing_authority_zh_hk": "老撾工業及貿易部",
+    "search_url": "https://moic.gov.la",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "lo",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "non_public",
+    "pub_registered_address": "non_public",
+    "pub_directors": "non_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Law on Enterprises (Lao PDR)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://moic.gov.la",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

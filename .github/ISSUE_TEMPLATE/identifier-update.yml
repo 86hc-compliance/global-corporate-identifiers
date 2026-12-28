@@ -1,0 +1,40 @@
+name: Identifier or Registry Update
+description: Report a statutory identifier format change, new transition date, checksum update, or registry URL change.
+title: "[UPDATE] "
+labels: ["data-update"]
+body:
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: Jurisdiction code (ISO 3166-1 / subdivision)
+      placeholder: "HK, DE, AE-DIFC, US-DE"
+    validations:
+      required: true
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Affected layer
+      options:
+        - "corporate_identifiers (format / checksum / W-8BEN-E)"
+        - "official_registries (URL / API / public transparency)"
+        - "jurisdictions (tax regime / bloc / OECD TIN portal)"
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official primary source URL (deep link)
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: effective_date
+    attributes:
+      label: Effective date (YYYY-MM-DD, if applicable)
+      placeholder: "2026-07-01"
+  - type: textarea
+    id: details
+    attributes:
+      label: Change details and official legal/technical citation
+    validations:
+      required: true

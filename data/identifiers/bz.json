@@ -1,0 +1,80 @@
+[
+  {
+    "identifier_id": "BZ-BTS-TIN",
+    "jurisdiction_code": "BZ",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "Belize Tax Service (BTS) TIN",
+    "official_name_local": "Tax Identification Number (TIN)",
+    "official_name_zh_cn": "伯利兹税务局税号（BTS TIN）",
+    "official_name_zh_hk": "伯利茲稅務局稅號（BTS TIN）",
+    "abbreviation": "TIN",
+    "issuing_authority_en": "Belize Tax Service Department (BTS)",
+    "issuing_authority_zh_cn": "伯利兹税务局（BTS）",
+    "issuing_authority_zh_hk": "伯利茲稅務局（BTS）",
+    "format_description": "6-digit base (or 7 digits including check digit) assigned via IRIS Belize.",
+    "regex_pattern": "^\\d{6,7}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 6,
+    "length_max": 7,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "123456",
+      "1234567"
+    ],
+    "invalid_examples": [
+      "12345",
+      "BZ123456"
+    ],
+    "w8bene_line9b_status": "conditional_line9b_or_9c",
+    "w8bene_guidance": "Provide BTS TIN if issued; Belize is not on the IRS 5-jurisdiction automatic No-TIN list.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": null,
+    "legal_basis": "Tax Administration and Procedure Act (Belize)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.bts.gov.bz/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "BZ-CRN",
+    "jurisdiction_code": "BZ",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "Belize Company Registration Number",
+    "official_name_local": "Belize Company Registration Number",
+    "official_name_zh_cn": "伯利兹公司注册编号",
+    "official_name_zh_hk": "伯利茲公司註冊編號",
+    "abbreviation": "Reg. No.",
+    "issuing_authority_en": "BCCAR (Belize)",
+    "issuing_authority_zh_cn": "伯利兹公司与企业事务登记处（BCCAR）",
+    "issuing_authority_zh_hk": "伯利茲公司及企業事務登記處（BCCAR）",
+    "format_description": "Belize Company Registration Number",
+    "regex_pattern": "^\\d{5,7}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 5,
+    "length_max": 7,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "123456"
+    ],
+    "invalid_examples": [
+      "INVALID"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "BZ-BCCAR",
+    "legal_basis": "Belize Companies Act, 2022",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://bccar.bz/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

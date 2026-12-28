@@ -1,0 +1,60 @@
+name: Archive Official Source Snapshots
+
+on:
+  schedule:
+    - cron: "0 7 1 1,4,7,10 *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Snapshot scope: non_ok_only (TLS/timeout/WAF) or all unarchived URLs"
+        required: false
+        default: "non_ok_only"
+        type: choice
+        options:
+          - non_ok_only
+          - all
+
+jobs:
+  archive-snapshots:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Audit HTTP reachability of cited URLs
+        run: python scripts/audit_urls.py --workers 12 --timeout 15 --retries 1 --json-out dist/url_audit_report.json
+
+      - name: Backfill verified Wayback Machine HTTP 200 snapshots
+        run: |
+          if [ "${{ inputs.mode }}" = "all" ]; then
+            python scripts/archive_urls.py --all --write
+          else
+            python scripts/archive_urls.py --urls-from-audit dist/url_audit_report.json --write
+          fi
+
+      - name: Validate, rebuild, and run unit tests
+        run: |
+          python scripts/validate.py
+          python scripts/build.py
+          python -m unittest discover -s tests -v
+
+      - name: Capture updated JSON diff
+        if: always()
+        run: git diff data/ > dist/archive_backfill.patch || true
+
+      - name: Upload audit report and archive backfill patch
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: archive-snapshots-artifacts
+          path: |
+            dist/url_audit_report.json
+            dist/archive_backfill.patch

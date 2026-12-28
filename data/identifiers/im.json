@@ -1,0 +1,81 @@
+[
+  {
+    "identifier_id": "IM-TIN",
+    "jurisdiction_code": "IM",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "IOM Tax Reference Number",
+    "official_name_local": "IOM Tax Reference Number",
+    "official_name_zh_cn": "马恩岛税务参考号",
+    "official_name_zh_hk": "馬恩島稅務參考編號",
+    "abbreviation": "TIN",
+    "issuing_authority_en": "Income Tax Division, Isle of Man Treasury",
+    "issuing_authority_zh_cn": "马恩岛财政部所得税司",
+    "issuing_authority_zh_hk": "馬恩島財政部所得稅司",
+    "format_description": "CXXXXXX-XX",
+    "regex_pattern": "^C\\d{6}(?:-\\d{2})?$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 7,
+    "length_max": 10,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "C123456",
+      "C123456-01"
+    ],
+    "invalid_examples": [
+      "!INVALID"
+    ],
+    "w8bene_line9b_status": "conditional_line9b_or_9c",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": null,
+    "legal_basis": "Income Tax Act 1970 (Isle of Man)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.gov.im/categories/tax-vat-and-your-money/income-tax-and-national-insurance/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "IM-CRN",
+    "jurisdiction_code": "IM",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "Isle of Man Company Registration Number",
+    "official_name_local": null,
+    "official_name_zh_cn": "马恩岛公司注册编号",
+    "official_name_zh_hk": "馬恩島公司註冊編號",
+    "abbreviation": "CRN",
+    "issuing_authority_en": "Isle of Man Companies Registry",
+    "issuing_authority_zh_cn": "马恩岛公司登记处",
+    "issuing_authority_zh_hk": "馬恩島公司登記處",
+    "format_description": "6 digits optionally followed by entity suffix letter (C, V, L, F).",
+    "regex_pattern": "^\\d{6}[CVLF]?$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 6,
+    "length_max": 7,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "012345V",
+      "123456"
+    ],
+    "invalid_examples": [
+      "12345",
+      "AB1234"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": "Corporate registration number only; do not use as IRS Form W-8BEN-E Line 9b Foreign TIN unless separately designated.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "IM-CR",
+    "legal_basis": "Companies Act 2006 (Isle of Man)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://services.gov.im/companies-registry",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

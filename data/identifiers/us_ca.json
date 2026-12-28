@@ -1,0 +1,42 @@
+[
+  {
+    "identifier_id": "US-CA-FILE-NO",
+    "jurisdiction_code": "US-CA",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "US-CA State Entity / File Number",
+    "official_name_local": "State Filing ID",
+    "official_name_zh_cn": "美国加利福尼亚州企业注册档案号",
+    "official_name_zh_hk": "美國加利福尼亞州企業註冊檔案編號",
+    "abbreviation": "File No.",
+    "issuing_authority_en": "California Secretary of State, Business Programs Division",
+    "issuing_authority_zh_cn": "美国加利福尼亚州州务卿商业项目处",
+    "issuing_authority_zh_hk": "美國加利福尼亞州州務卿商業項目處",
+    "format_description": "Entity number (7–12 digits or C+7 digits legacy)",
+    "regex_pattern": "^(?:C\\d{7}|\\d{7,12})$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 7,
+    "length_max": 12,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "C1234567",
+      "202412345678"
+    ],
+    "invalid_examples": [
+      "12345",
+      "CA1234"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": "State filing numbers are NOT federal TINs. US domestic entities use federal EIN on IRS Form W-9.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "US-CA-SOS",
+    "legal_basis": "California Corporations Code",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://bizfileonline.sos.ca.gov/search/business",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

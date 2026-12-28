@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "VN-NBRP",
+    "jurisdiction_code": "VN",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "Vietnam National Business Registration Portal",
+    "registry_name_local": "Cổng thông tin quốc gia về đăng ký doanh nghiệp",
+    "registry_name_zh_cn": "越南国家企业注册门户",
+    "registry_name_zh_hk": "越南國家企業註冊門戶",
+    "governing_authority_en": "Agency for Business Registration (MPI)",
+    "governing_authority_zh_cn": "越南企业注册局（计划与投资部）",
+    "governing_authority_zh_hk": "越南企業註冊局（計劃及投資部）",
+    "search_url": "https://dangkykinhdoanh.gov.vn",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "vi",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Law on Enterprises 2020 (59/2020/QH14)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://dangkykinhdoanh.gov.vn",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

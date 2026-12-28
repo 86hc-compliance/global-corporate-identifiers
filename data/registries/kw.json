@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "KW-MOCI",
+    "jurisdiction_code": "KW",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Kuwait Ministry of Commerce and Industry (MOCI)",
+    "registry_name_local": "MOCI Kuwait",
+    "registry_name_zh_cn": "科威特工贸部商业登记门户",
+    "registry_name_zh_hk": "科威特工貿部商業登記門戶",
+    "governing_authority_en": "Ministry of Commerce and Industry (Kuwait)",
+    "governing_authority_zh_cn": "科威特商业与工业部",
+    "governing_authority_zh_hk": "科威特商業及工業部",
+    "search_url": "https://www.moci.gov.kw/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "ar",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "non_public",
+    "pub_directors": "non_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Companies Law No. 1 of 2016 (Kuwait)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.moci.gov.kw/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

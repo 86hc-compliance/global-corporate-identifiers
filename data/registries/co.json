@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "CO-RUES",
+    "jurisdiction_code": "CO",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "RUES — Single Business and Social Registry",
+    "registry_name_local": "RUES",
+    "registry_name_zh_cn": "哥伦比亚统一商业与社会登记册（RUES）",
+    "registry_name_zh_hk": "哥倫比亞統一商業及社會登記冊（RUES）",
+    "governing_authority_en": "Confecámaras / Chambers of Commerce",
+    "governing_authority_zh_cn": "哥伦比亚商会联合会（Confecámaras）",
+    "governing_authority_zh_hk": "哥倫比亞商會聯合會（Confecámaras）",
+    "search_url": "https://www.rues.org.co",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "es"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "paid_public",
+    "legal_basis": "Código de Comercio (Decreto 410 de 1971)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.rues.org.co",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

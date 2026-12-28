@@ -1,0 +1,42 @@
+[
+  {
+    "identifier_id": "JP-HOUJIN-BANGO",
+    "jurisdiction_code": "JP",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Corporate Number (Houjin Bango)",
+    "official_name_local": "法人番号",
+    "official_name_zh_cn": "法人编号（13 位）",
+    "official_name_zh_hk": "法人編號（13 位）",
+    "abbreviation": "Corporate No.",
+    "issuing_authority_en": "National Tax Agency (NTA)",
+    "issuing_authority_zh_cn": "日本国税厅（NTA）",
+    "issuing_authority_zh_hk": "日本國稅廳（NTA）",
+    "format_description": "13 numeric digits: 1 leading check digit + 12-digit company registration number",
+    "regex_pattern": "^[1-9]\\d{12}$",
+    "input_normalization": "digits_only",
+    "length_min": 13,
+    "length_max": 13,
+    "checksum_algorithm": "jp_houjin_mod9",
+    "checksum_spec_notes": "National Tax Agency Ordinance (2014 Ministry of Finance Ordinance No. 70): check digit = 9 − (weighted_sum mod 9), strictly in range 1–9.",
+    "synthetic_examples": [
+      "5000001234567",
+      "6012345678901"
+    ],
+    "invalid_examples": [
+      "0123456789012",
+      "4000001234567"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": "Enter the 13-digit NTA Corporate Number on IRS Form W-8BEN-E Line 9b.",
+    "transition_effective_date": "2015-10-05",
+    "transition_notes": null,
+    "verification_registry_id": "JP-NTA-HOUJIN",
+    "legal_basis": "Act No. 27 of 2013 (My Number / Corporate Number Act)",
+    "verification_tier": "primary_statute_official",
+    "source_url": "https://www.houjin-bangou.nta.go.jp",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

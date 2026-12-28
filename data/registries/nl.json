@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "NL-KVK",
+    "jurisdiction_code": "NL",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "KVK Handelsregister (Netherlands Chamber of Commerce)",
+    "registry_name_local": "KVK Handelsregister",
+    "registry_name_zh_cn": "荷兰商会商业登记册（KVK）",
+    "registry_name_zh_hk": "荷蘭商會商業登記冊（KVK）",
+    "governing_authority_en": "Kamer van Koophandel (KVK)",
+    "governing_authority_zh_cn": "荷兰商会（KVK）",
+    "governing_authority_zh_hk": "荷蘭商會（KVK）",
+    "search_url": "https://www.kvk.nl",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "nl",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "paid_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "paid_public",
+    "legal_basis": "Handelsregisterwet 2007",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.kvk.nl",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Basic name, KVK number, and establishment address free; official extracts and annual accounts require small KVK fee; UBO register access restricted after CJEU C-37/20."
+  }
+]

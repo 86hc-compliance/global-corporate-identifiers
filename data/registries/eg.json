@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "EG-GAFI",
+    "jurisdiction_code": "EG",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Egypt GAFI Investment & Commercial Portal",
+    "registry_name_local": "GAFI / Invest in Egypt",
+    "registry_name_zh_cn": "埃及投资与自由区总局（GAFI）",
+    "registry_name_zh_hk": "埃及投資及自由區總局（GAFI）",
+    "governing_authority_en": "General Authority for Investment and Free Zones (GAFI)",
+    "governing_authority_zh_cn": "埃及投资与自由区总局（GAFI）",
+    "governing_authority_zh_hk": "埃及投資及自由區總局（GAFI）",
+    "search_url": "https://www.investinegypt.gov.eg",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "ar",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "non_public",
+    "pub_directors": "non_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Companies Law No. 159 of 1981",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.investinegypt.gov.eg",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

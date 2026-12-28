@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "SK-ORSR",
+    "jurisdiction_code": "SK",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Slovak Business Register (ORSR)",
+    "registry_name_local": "Obchodný register (ORSR)",
+    "registry_name_zh_cn": "斯洛伐克商业登记册（ORSR）",
+    "registry_name_zh_hk": "斯洛伐克商業登記冊（ORSR）",
+    "governing_authority_en": "Ministry of Justice (Slovakia)",
+    "governing_authority_zh_cn": "斯洛伐克司法部",
+    "governing_authority_zh_hk": "斯洛伐克司法部",
+    "search_url": "https://www.orsr.sk",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "sk",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "free_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "free_public",
+    "legal_basis": "Act No. 530/2003 Coll.",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.orsr.sk",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "ORSR publicly displays corporate filings, directors, and shareholders; UBO data is held in the separate Register of Legal Entities (RPO) and subject to EU AMLD6 legitimate-interest restrictions."
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "identifier_id": "CW-CRIB",
+    "jurisdiction_code": "CW",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "CRIB Number (Tax Identification No.)",
+    "official_name_local": "CRIB Number (Tax Identification No.)",
+    "official_name_zh_cn": "库拉索税务识别号（CRIB）",
+    "official_name_zh_hk": "庫拉索稅務識別編號（CRIB）",
+    "abbreviation": "CRIB",
+    "issuing_authority_en": "Inspectie der Belastingen (Tax Inspectorate of Curaçao)",
+    "issuing_authority_zh_cn": "库拉索税务监察局",
+    "issuing_authority_zh_hk": "庫拉索稅務監察局",
+    "format_description": "9 numeric digits",
+    "regex_pattern": "^\\d{9}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 9,
+    "length_max": 9,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "123456789"
+    ],
+    "invalid_examples": [
+      "!INVALID"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": null,
+    "legal_basis": "Algemene landsverordening landsbelastingen (ALL, Curaçao)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.belastingdienst.cw/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

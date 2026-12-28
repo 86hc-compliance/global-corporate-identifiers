@@ -1,0 +1,24 @@
+name: Peer Review Attestation
+description: Attest to the accuracy of corporate identifier formats, checksum specs, and public registry transparency for a jurisdiction.
+title: "[REVIEW] "
+labels: ["peer-review"]
+body:
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: Reviewed jurisdiction code(s)
+      placeholder: "HK, SG, DE"
+    validations:
+      required: true
+  - type: input
+    id: reviewer
+    attributes:
+      label: Reviewer attribution (name, affiliation, ORCID, or GitHub handle)
+    validations:
+      required: true
+  - type: textarea
+    id: verification_notes
+    attributes:
+      label: Findings / confirmations (zero personal data)
+    validations:
+      required: true

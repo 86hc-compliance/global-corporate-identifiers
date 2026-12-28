@@ -1,0 +1,82 @@
+[
+  {
+    "identifier_id": "EU-EUID",
+    "jurisdiction_code": "EU",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "European Unique Identifier (EUID)",
+    "official_name_local": "EUID",
+    "official_name_zh_cn": "欧洲唯一识别码（EUID）",
+    "official_name_zh_hk": "歐洲唯一識別碼（EUID）",
+    "abbreviation": "EUID",
+    "issuing_authority_en": "National Business Registers via BRIS",
+    "issuing_authority_zh_cn": "各成员国商业登记机构（经 BRIS 互联）",
+    "issuing_authority_zh_hk": "各成員國商業登記機構（經 BRIS 互聯）",
+    "format_description": "Member State country code + register code + registration number (e.g. DEK1101R.HRB123456)",
+    "regex_pattern": "^[A-Z]{2}[A-Z0-9]{1,20}\\.[A-Z0-9._-]{1,40}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 5,
+    "length_max": 63,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "DEK1101R.HRB123456",
+      "FR7501.123456789"
+    ],
+    "invalid_examples": [
+      "DEHRB123456",
+      "INVALID"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": "EUID is a cross-border company registry routing identifier, not a national corporate TIN.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "EU-BRIS",
+    "legal_basis": "Commission Implementing Regulation (EU) 2021/1042",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://e-justice.europa.eu/topics/registers-business-insolvency-land/business-registers-search-company-eu_en",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "EU-EORI",
+    "jurisdiction_code": "EU",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "Economic Operators Registration and Identification Number",
+    "official_name_local": "EORI",
+    "official_name_zh_cn": "欧盟经营者注册和识别号（EORI）",
+    "official_name_zh_hk": "歐盟經營者註冊及識別號碼（EORI）",
+    "abbreviation": "EORI",
+    "issuing_authority_en": "EU Member State Customs Authorities",
+    "issuing_authority_zh_cn": "欧盟成员国海关当局",
+    "issuing_authority_zh_hk": "歐盟成員國海關當局",
+    "format_description": "2-letter EU country code + up to 15 alphanumeric characters",
+    "regex_pattern": "^[A-Z]{2}[A-Z0-9]{1,15}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 3,
+    "length_max": 17,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "DE123456789012345",
+      "FR12345678900014"
+    ],
+    "invalid_examples": [
+      "123456789",
+      "DEU1234567890123456"
+    ],
+    "w8bene_line9b_status": "not_applicable_indirect_tax",
+    "w8bene_guidance": "EORI is a customs identifier; use the entity's national corporate income tax TIN for Form W-8BEN-E Line 9b.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "EU-EOS",
+    "legal_basis": "Regulation (EU) No 952/2013 (Union Customs Code)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://taxation-customs.ec.europa.eu/customs/customs-procedures-import-and-export/customs-operations/economic-operators-registration-and-identification-number-eori_en",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

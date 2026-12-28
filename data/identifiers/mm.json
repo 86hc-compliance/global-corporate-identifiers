@@ -1,0 +1,40 @@
+[
+  {
+    "identifier_id": "MM-IRD-TIN",
+    "jurisdiction_code": "MM",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "IRD Taxpayer Identification Number (TIN)",
+    "official_name_local": "TIN",
+    "official_name_zh_cn": "缅甸国税局税号（TIN）",
+    "official_name_zh_hk": "緬甸國稅局稅號（TIN）",
+    "abbreviation": "TIN",
+    "issuing_authority_en": "Internal Revenue Department (Myanmar)",
+    "issuing_authority_zh_cn": "缅甸国税局（IRD）",
+    "issuing_authority_zh_hk": "緬甸國稅局（IRD）",
+    "format_description": "9 numeric digits",
+    "regex_pattern": "^\\d{9}$",
+    "input_normalization": "digits_only",
+    "length_min": 9,
+    "length_max": 9,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "123456789"
+    ],
+    "invalid_examples": [
+      "12345"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": null,
+    "legal_basis": "Tax Administration Law 2019 (Myanmar)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.ird.gov.mm/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

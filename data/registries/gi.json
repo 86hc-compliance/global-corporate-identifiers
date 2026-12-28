@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "GI-CH",
+    "jurisdiction_code": "GI",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Companies House Gibraltar",
+    "registry_name_local": "Companies House Gibraltar",
+    "registry_name_zh_cn": "直布罗陀公司注册处",
+    "registry_name_zh_hk": "直布羅陀公司註冊處",
+    "governing_authority_en": "Companies House Gibraltar",
+    "governing_authority_zh_cn": "直布罗陀公司注册处",
+    "governing_authority_zh_hk": "直布羅陀公司註冊處",
+    "search_url": "https://www.companieshouse.gi/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "paid_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "paid_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "paid_public",
+    "legal_basis": "Companies Act 2014 (Gibraltar)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.companieshouse.gi/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

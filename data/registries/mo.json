@@ -1,0 +1,38 @@
+[
+  {
+    "registry_id": "MO-DSAJ-CRCBM",
+    "jurisdiction_code": "MO",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Macao SAR Government Business Registration Portal",
+    "registry_name_local": "澳門特別行政區政府商業登記服務",
+    "registry_name_zh_cn": "澳门特别行政区政府商业及动产登记服务",
+    "registry_name_zh_hk": "澳門特別行政區政府商業及動產登記服務",
+    "governing_authority_en": "Legal Affairs Bureau (DSAJ) & DSEDT, Macao SAR",
+    "governing_authority_zh_cn": "澳门法务局／经济及科技发展局",
+    "governing_authority_zh_hk": "澳門法務局／經濟及科技發展局",
+    "search_url": "https://www.gov.mo/en/services/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "zh-HK",
+      "pt",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "paid_public",
+    "pub_registered_address": "paid_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "paid_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Macao Commercial Code (Decree-Law No. 40/99/M)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.dsedt.gov.mo",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Basic commercial information lookup via gov.mo / DSEDT; official commercial registration extracts require statutory fee."
+  }
+]

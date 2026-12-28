@@ -1,0 +1,81 @@
+[
+  {
+    "identifier_id": "MO-CR-NO",
+    "jurisdiction_code": "MO",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "Macao Commercial Registration Number (SO)",
+    "official_name_local": "商業登記編號",
+    "official_name_zh_cn": "澳门商业登记编号（SO）",
+    "official_name_zh_hk": "澳門商業登記編號（SO）",
+    "abbreviation": "CR No. (SO)",
+    "issuing_authority_en": "Commercial and Movable Property Registry (CRCBM)",
+    "issuing_authority_zh_cn": "澳门商业及动产登记局",
+    "issuing_authority_zh_hk": "澳門商業及動產登記局",
+    "format_description": "Numeric sequence (typically 5–7 digits, often accompanied by suffix SO)",
+    "regex_pattern": "^\\d{5,7}(?:SO)?$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 5,
+    "length_max": 9,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "12345SO",
+      "123456"
+    ],
+    "invalid_examples": [
+      "123",
+      "AB12345"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": "Commercial registration number identifies corporate filing; obtain the 8-digit Financial Services Bureau (DSF) taxpayer number for tax reporting.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "MO-DSAJ-CRCBM",
+    "legal_basis": "Macao Commercial Registration Code (Decree-Law No. 56/99/M)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.dsedt.gov.mo",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "MO-DSF-TIN",
+    "jurisdiction_code": "MO",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "Macao Taxpayer Identification Number (DSF)",
+    "official_name_local": "納稅人編號",
+    "official_name_zh_cn": "澳门纳税人编号",
+    "official_name_zh_hk": "澳門納稅人編號",
+    "abbreviation": "TIN (DSF)",
+    "issuing_authority_en": "Financial Services Bureau (DSF), Macao SAR",
+    "issuing_authority_zh_cn": "澳门财政局",
+    "issuing_authority_zh_hk": "澳門財政局",
+    "format_description": "8 numeric digits assigned by DSF for Complementary Income Tax (Imposto Complementar)",
+    "regex_pattern": "^8\\d{7}$",
+    "input_normalization": "digits_only",
+    "length_min": 8,
+    "length_max": 8,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "80012345"
+    ],
+    "invalid_examples": [
+      "70012345",
+      "8001234"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": "Use the 8-digit DSF Taxpayer Number on IRS Form W-8BEN-E Line 9b.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": null,
+    "legal_basis": "Complementary Income Tax Regulation (Law No. 21/78/M, Macao SAR)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.dsf.gov.mo/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

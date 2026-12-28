@@ -1,0 +1,79 @@
+[
+  {
+    "identifier_id": "NZ-IRD",
+    "jurisdiction_code": "NZ",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "Inland Revenue Department (IRD) Number",
+    "official_name_local": "IRD Number",
+    "official_name_zh_cn": "新西兰税务局编号（IRD）",
+    "official_name_zh_hk": "新西蘭稅務局編號（IRD）",
+    "abbreviation": "IRD",
+    "issuing_authority_en": "Inland Revenue Department (Te Tari Taake)",
+    "issuing_authority_zh_cn": "新西兰税务局（IRD）",
+    "issuing_authority_zh_hk": "新西蘭稅務局（IRD）",
+    "format_description": "8 or 9 numeric digits (range 10,000,000–200,000,000; IRD mod-11 primary/secondary weights)",
+    "regex_pattern": "^\\d{8,9}$",
+    "input_normalization": "digits_only",
+    "length_min": 8,
+    "length_max": 9,
+    "checksum_algorithm": "nz_ird_mod11",
+    "checksum_spec_notes": "Primary weights [3,2,7,6,5,4,3,2]; fallback [7,4,3,2,5,2,7,6] if primary gives 10.",
+    "synthetic_examples": [
+      "049123450"
+    ],
+    "invalid_examples": [
+      "00000001",
+      "1234567"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": "Enter the 8- or 9-digit IRD Number on IRS Form W-8BEN-E Line 9b.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": null,
+    "legal_basis": "Tax Administration Act 1994 (New Zealand)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.ird.govt.nz/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "NZ-NZBN",
+    "jurisdiction_code": "NZ",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "New Zealand Business Number (NZBN)",
+    "official_name_local": "NZBN",
+    "official_name_zh_cn": "新西兰商业编号（NZBN）",
+    "official_name_zh_hk": "新西蘭商業編號（NZBN）",
+    "abbreviation": "NZBN",
+    "issuing_authority_en": "MBIE / Companies Office",
+    "issuing_authority_zh_cn": "新西兰商业、创新与就业部／公司注册处",
+    "issuing_authority_zh_hk": "新西蘭商業、創新及就業部／公司註冊處",
+    "format_description": "13 numeric digits (GS1 Global Location Number format, typically starting with 9429)",
+    "regex_pattern": "^9429\\d{9}$",
+    "input_normalization": "digits_only",
+    "length_min": 13,
+    "length_max": 13,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "9429012345678"
+    ],
+    "invalid_examples": [
+      "1234567890123"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": "Use the IRD Number rather than the 13-digit NZBN for IRS Form W-8BEN-E Line 9b.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "NZ-CO",
+    "legal_basis": "New Zealand Business Number Act 2016",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://companies-register.companiesoffice.govt.nz/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

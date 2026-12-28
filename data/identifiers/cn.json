@@ -1,0 +1,42 @@
+[
+  {
+    "identifier_id": "CN-USCC",
+    "jurisdiction_code": "CN",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Unified Social Credit Code",
+    "official_name_local": "统一社会信用代码",
+    "official_name_zh_cn": "统一社会信用代码",
+    "official_name_zh_hk": "統一社會信用代碼",
+    "abbreviation": "USCC",
+    "issuing_authority_en": "State Administration for Market Regulation (SAMR) & State Taxation Administration",
+    "issuing_authority_zh_cn": "国家市场监督管理总局／国家税务总局",
+    "issuing_authority_zh_hk": "國家市場監督管理總局／國家稅務總局",
+    "format_description": "18 alphanumeric characters (excluding I, O, Z, S, V); mod-31 weighted check character",
+    "regex_pattern": "^[0-9A-HJ-NPQRTUWXY]{18}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 18,
+    "length_max": 18,
+    "checksum_algorithm": "cn_uscc_mod31",
+    "checksum_spec_notes": "GB 32100-2015 weighted mod-31 check character over 31-symbol alphabet.",
+    "synthetic_examples": [
+      "91110000000000001H",
+      "91310000100000002D"
+    ],
+    "invalid_examples": [
+      "911100000000000010",
+      "91110000000000001O"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": "Enter the 18-character Unified Social Credit Code (USCC) on IRS Form W-8BEN-E Line 9b.",
+    "transition_effective_date": "2015-10-01",
+    "transition_notes": "Replaced legacy 15-digit Business Licence Registration Number, Organization Code, and Tax Registration Certificate No. under the 'Three-in-One' reform.",
+    "verification_registry_id": "CN-SAMR-GSXT",
+    "legal_basis": "GB 32100-2015 (Coding Rule for Unified Social Credit Code)",
+    "verification_tier": "primary_statute_official",
+    "source_url": "https://openstd.samr.gov.cn/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

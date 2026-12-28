@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "US-DE-SOS",
+    "jurisdiction_code": "US-DE",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Delaware Division of Corporations — ICIS",
+    "registry_name_local": "Delaware Division of Corporations — ICIS",
+    "registry_name_zh_cn": "特拉华州公司部（ICIS）",
+    "registry_name_zh_hk": "特拉華州公司部（ICIS）",
+    "governing_authority_en": "Delaware Secretary of State, Division of Corporations",
+    "governing_authority_zh_cn": "特拉华州公司部（ICIS）",
+    "governing_authority_zh_hk": "特拉華州公司部（ICIS）",
+    "search_url": "https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "paid_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "non_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "8 Del. C. (DGCL); 6 Del. C. Ch. 18",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Free ICIS lookup discloses legal name, file number, incorporation/formation date, and Registered Agent name & statutory address (principal business address is non-public); entity status/good-standing checks incur statutory fees. Directors, members, and shareholders are not publicly displayed."
+  }
+]

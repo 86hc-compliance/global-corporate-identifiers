@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "BR-RFB",
+    "jurisdiction_code": "BR",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "Receita Federal CNPJ Public Consultation",
+    "registry_name_local": "Receita Federal — CNPJ",
+    "registry_name_zh_cn": "巴西联邦税务局 CNPJ 公共查询",
+    "registry_name_zh_hk": "巴西聯邦稅務局 CNPJ 公共查詢",
+    "governing_authority_en": "Receita Federal do Brasil (RFB)",
+    "governing_authority_zh_cn": "巴西联邦税务局（RFB）",
+    "governing_authority_zh_hk": "巴西聯邦稅務局（RFB）",
+    "search_url": "https://www.gov.br/receitafederal/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "pt"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "IN RFB 2.119/2022; IN RFB 2.229/2024 (alphanumeric CNPJ)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.gov.br/receitafederal/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Publicly displays legal name, trade name, status, opening date, address, CNAE activities, and QSA (partners/administrators)."
+  }
+]

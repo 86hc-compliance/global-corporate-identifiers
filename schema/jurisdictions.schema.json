@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/86hc-compliance/global-corporate-identifiers/schema/jurisdictions.schema.json",
+  "title": "Jurisdictions (ISO 3166-1, Sub-Jurisdictions & Supranational Layers)",
+  "description": "Master reference table of all 249 ISO 3166-1 countries/territories plus key sub-national incorporation/free-zone jurisdictions and supranational layers.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "code",
+      "alpha3",
+      "numeric_code",
+      "name_en",
+      "name_zh_cn",
+      "name_zh_hk",
+      "parent_code",
+      "jurisdiction_type",
+      "is_subdivision",
+      "region",
+      "blocs",
+      "tax_transparency_regime",
+      "is_offshore_ftin_exempt",
+      "w8bene_default_treatment",
+      "crs_oecd_tin_portal_url",
+      "notes"
+    ],
+    "properties": {
+      "code": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}(-[A-Z0-9]{2,4})?$",
+        "description": "Primary key: ISO 3166-1 Alpha-2 code, sub-jurisdiction code (e.g. US-DE, AE-DIFC), or supranational code (EU)."
+      },
+      "alpha3": {
+        "type": ["string", "null"],
+        "pattern": "^[A-Z]{3}$",
+        "description": "ISO 3166-1 Alpha-3 code, or null for subdivisions and supranational layers."
+      },
+      "numeric_code": {
+        "type": ["string", "null"],
+        "pattern": "^[0-9]{3}$",
+        "description": "ISO 3166-1 three-digit numeric code, or null for subdivisions and supranational layers."
+      },
+      "name_en": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Standard English name (Hong Kong Oxford English / ISO statistical nomenclature)."
+      },
+      "name_zh_cn": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Standard Mainland Simplified Chinese name."
+      },
+      "name_zh_hk": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Authentic Hong Kong Traditional Chinese name."
+      },
+      "parent_code": {
+        "type": ["string", "null"],
+        "pattern": "^[A-Z]{2}$",
+        "description": "Parent ISO 3166-1 Alpha-2 code (self-referencing FK to jurisdictions.code), or null."
+      },
+      "jurisdiction_type": {
+        "type": "string",
+        "enum": [
+          "sovereign_state",
+          "special_administrative_region",
+          "dependent_territory",
+          "subnational_state",
+          "financial_free_zone",
+          "supranational_union"
+        ]
+      },
+      "is_subdivision": {
+        "type": "boolean"
+      },
+      "region": {
+        "type": "string",
+        "enum": [
+          "APAC",
+          "Europe",
+          "Americas",
+          "MENA",
+          "Sub-Saharan Africa",
+          "Caribbean & Offshore",
+          "Antarctica"
+        ]
+      },
+      "blocs": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "enum": [
+            "G20",
+            "EU27",
+            "OECD",
+            "ASEAN",
+            "GCC",
+            "EEA",
+            "CRS_PARTICIPATING"
+          ]
+        }
+      },
+      "tax_transparency_regime": {
+        "type": "string",
+        "enum": [
+          "standard_cit",
+          "territorial_tax",
+          "no_cit_offshore",
+          "mne_pillar2_cit_only",
+          "financial_free_zone_regime",
+          "not_applicable"
+        ]
+      },
+      "is_offshore_ftin_exempt": {
+        "type": "boolean",
+        "description": "True when standard non-MNE corporate entities are typically not issued a corporate income tax TIN."
+      },
+      "w8bene_default_treatment": {
+        "type": "string",
+        "enum": [
+          "line_9b_required",
+          "line_9c_not_legally_required",
+          "line_9b_or_9c_conditional",
+          "form_w9_us_entity",
+          "not_assessed"
+        ]
+      },
+      "crs_oecd_tin_portal_url": {
+        "type": ["string", "null"],
+        "format": "uri",
+        "pattern": "^https?://"
+      },
+      "notes": {
+        "type": ["string", "null"]
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "BN-OCP",
+    "jurisdiction_code": "BN",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "Brunei One Common Portal (ROCBN)",
+    "registry_name_local": "ROCBN / One Common Portal",
+    "registry_name_zh_cn": "文莱企业注册统一门户（ROCBN）",
+    "registry_name_zh_hk": "文萊企業註冊統一門戶（ROCBN）",
+    "governing_authority_en": "Registry of Companies and Business Names (MOFE)",
+    "governing_authority_zh_cn": "文莱公司及商号注册处（财政与经济部）",
+    "governing_authority_zh_hk": "文萊公司及商號註冊處（財政及經濟部）",
+    "search_url": "https://www.ocp.mofe.gov.bn",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en",
+      "ms"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "paid_public",
+    "pub_registered_address": "paid_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "paid_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Companies Act (Cap. 39, Brunei)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.ocp.mofe.gov.bn",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

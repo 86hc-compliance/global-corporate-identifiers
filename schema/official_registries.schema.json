@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/86hc-compliance/global-corporate-identifiers/schema/official_registries.schema.json",
+  "title": "Official Corporate & Tax Registries",
+  "description": "Authoritative corporate registries, tax/TIN verifiers, VAT checkers, and supranational interconnection portals with an 8-field 5-value public transparency matrix.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "registry_id",
+      "jurisdiction_code",
+      "registry_scope",
+      "registry_name_en",
+      "registry_name_local",
+      "registry_name_zh_cn",
+      "registry_name_zh_hk",
+      "governing_authority_en",
+      "governing_authority_zh_cn",
+      "governing_authority_zh_hk",
+      "search_url",
+      "api_docs_url",
+      "access_mode",
+      "free_basic_search",
+      "requires_registration_or_local_id",
+      "languages_supported",
+      "pub_legal_name",
+      "pub_entity_status",
+      "pub_incorporation_date",
+      "pub_registered_address",
+      "pub_directors",
+      "pub_shareholders",
+      "pub_ubo",
+      "pub_financial_statements",
+      "legal_basis",
+      "verification_tier",
+      "legal_source_url",
+      "last_verified",
+      "archive_url",
+      "notes"
+    ],
+    "properties": {
+      "registry_id": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}(?:-[A-Z0-9]{2,4})?-[A-Z0-9_-]+$"
+      },
+      "jurisdiction_code": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}(-[A-Z0-9]{2,4})?$"
+      },
+      "registry_scope": {
+        "type": "string",
+        "enum": [
+          "corporate_registry",
+          "tax_tin_verification",
+          "vat_gst_verification",
+          "unified_business_registry",
+          "beneficial_ownership_register",
+          "supranational_interconnection"
+        ]
+      },
+      "registry_name_en": { "type": "string", "minLength": 1 },
+      "registry_name_local": { "type": ["string", "null"], "minLength": 1 },
+      "registry_name_zh_cn": { "type": "string", "minLength": 1 },
+      "registry_name_zh_hk": { "type": "string", "minLength": 1 },
+      "governing_authority_en": { "type": "string", "minLength": 1 },
+      "governing_authority_zh_cn": { "type": ["string", "null"], "minLength": 1 },
+      "governing_authority_zh_hk": { "type": ["string", "null"], "minLength": 1 },
+      "search_url": {
+        "type": ["string", "null"],
+        "format": "uri",
+        "pattern": "^https?://"
+      },
+      "api_docs_url": {
+        "type": ["string", "null"],
+        "format": "uri",
+        "pattern": "^https?://"
+      },
+      "access_mode": {
+        "type": "string",
+        "enum": [
+          "open_api",
+          "web_search",
+          "web_search_with_login",
+          "paid_extract_only",
+          "non_public"
+        ]
+      },
+      "free_basic_search": { "type": "boolean" },
+      "requires_registration_or_local_id": { "type": "boolean" },
+      "languages_supported": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": { "type": "string", "minLength": 2 }
+      },
+      "pub_legal_name": { "$ref": "#/$defs/visibility" },
+      "pub_entity_status": { "$ref": "#/$defs/visibility" },
+      "pub_incorporation_date": { "$ref": "#/$defs/visibility" },
+      "pub_registered_address": { "$ref": "#/$defs/visibility" },
+      "pub_directors": { "$ref": "#/$defs/visibility" },
+      "pub_shareholders": { "$ref": "#/$defs/visibility" },
+      "pub_ubo": { "$ref": "#/$defs/visibility" },
+      "pub_financial_statements": { "$ref": "#/$defs/visibility" },
+      "legal_basis": { "type": "string", "minLength": 1 },
+      "verification_tier": {
+        "type": "string",
+        "enum": [
+          "primary_statute_official",
+          "tax_or_registry_official",
+          "oecd_aeoi_official",
+          "secondary_reference"
+        ]
+      },
+      "legal_source_url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://"
+      },
+      "last_verified": {
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "archive_url": {
+        "type": ["string", "null"],
+        "format": "uri",
+        "pattern": "^https?://"
+      },
+      "notes": { "type": ["string", "null"] }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "access_mode": {
+              "enum": ["open_api", "web_search", "web_search_with_login", "paid_extract_only"]
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "search_url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https?://"
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": { "access_mode": { "const": "open_api" } }
+        },
+        "then": {
+          "properties": {
+            "api_docs_url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https?://"
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": { "access_mode": { "const": "non_public" } }
+        },
+        "then": {
+          "properties": {
+            "free_basic_search": { "const": false }
+          }
+        }
+      }
+    ]
+  },
+  "$defs": {
+    "visibility": {
+      "type": "string",
+      "enum": [
+        "free_public",
+        "paid_public",
+        "restricted_legitimate_interest",
+        "non_public",
+        "not_applicable"
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "CZ-ARES",
+    "jurisdiction_code": "CZ",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "ARES Administrative Register of Economic Entities",
+    "registry_name_local": "ARES",
+    "registry_name_zh_cn": "捷克经济主体行政登记册（ARES）",
+    "registry_name_zh_hk": "捷克經濟主體行政登記冊（ARES）",
+    "governing_authority_en": "Ministry of Finance (Czechia)",
+    "governing_authority_zh_cn": "捷克财政部",
+    "governing_authority_zh_hk": "捷克財政部",
+    "search_url": "https://ares.gov.cz/",
+    "api_docs_url": "https://ares.gov.cz/",
+    "access_mode": "open_api",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "cs",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "free_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "free_public",
+    "legal_basis": "Act No. 304/2013 Coll. (Public Registers)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://ares.gov.cz/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "identifier_id": "EE-TIN",
+    "jurisdiction_code": "EE",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Registry Code (Registrikood)",
+    "official_name_local": "Registrikood",
+    "official_name_zh_cn": "爱沙尼亚商业登记码",
+    "official_name_zh_hk": "愛沙尼亞商業登記碼",
+    "abbreviation": "Reg. Code",
+    "issuing_authority_en": "Centre of Registers and Information Systems (RIK)",
+    "issuing_authority_zh_cn": "爱沙尼亚登记与信息系统中心（RIK）",
+    "issuing_authority_zh_hk": "愛沙尼亞登記及資料系統中心（RIK）",
+    "format_description": "8 numeric digits",
+    "regex_pattern": "^\\d{8}$",
+    "input_normalization": "digits_only",
+    "length_min": 8,
+    "length_max": 8,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "12345678"
+    ],
+    "invalid_examples": [
+      "123456"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "EE-RIK",
+    "legal_basis": "Commercial Code / Commercial Register Act (Estonia)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://ariregister.rik.ee/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "EE-VAT",
+    "jurisdiction_code": "EE",
+    "identifier_category": "vat_gst",
+    "status": "active",
+    "official_name_en": "EE EU VAT Identification Number",
+    "official_name_local": "VAT ID",
+    "official_name_zh_cn": "爱沙尼亚欧盟增值税号（VAT）",
+    "official_name_zh_hk": "愛沙尼亞歐盟增值稅編號（VAT）",
+    "abbreviation": "VAT",
+    "issuing_authority_en": "Estonian Tax and Customs Board (EMTA)",
+    "issuing_authority_zh_cn": "爱沙尼亚税务与海关委员会（EMTA）",
+    "issuing_authority_zh_hk": "愛沙尼亞稅務及海關委員會（EMTA）",
+    "format_description": "EU VAT format (EE)",
+    "regex_pattern": "^EE1\\d{8}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 11,
+    "length_max": 11,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "EE100123456"
+    ],
+    "invalid_examples": [
+      "INVALID123"
+    ],
+    "w8bene_line9b_status": "not_applicable_indirect_tax",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "EU-VIES",
+    "legal_basis": "EU VAT Directive 2006/112/EC",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://ec.europa.eu/taxation_customs/vies/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "US-IRS-EIN",
+    "jurisdiction_code": "US",
+    "registry_scope": "tax_tin_verification",
+    "registry_name_en": "IRS Employer Identification Number (EIN) Service",
+    "registry_name_local": "Internal Revenue Service — EIN",
+    "registry_name_zh_cn": "美国国税局雇主识别号（EIN）服务",
+    "registry_name_zh_hk": "美國國稅局僱主識別號碼（EIN）服務",
+    "governing_authority_en": "Internal Revenue Service (IRS), U.S. Department of the Treasury",
+    "governing_authority_zh_cn": "美国联邦国税局（IRS）",
+    "governing_authority_zh_hk": "美國聯邦國稅局（IRS）",
+    "search_url": "https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online",
+    "api_docs_url": null,
+    "access_mode": "non_public",
+    "free_basic_search": false,
+    "requires_registration_or_local_id": true,
+    "languages_supported": [
+      "en",
+      "es"
+    ],
+    "pub_legal_name": "non_public",
+    "pub_entity_status": "non_public",
+    "pub_incorporation_date": "non_public",
+    "pub_registered_address": "non_public",
+    "pub_directors": "non_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Internal Revenue Code (26 U.S.C. § 6109)",
+    "verification_tier": "primary_statute_official",
+    "legal_source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/employer-id-numbers",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Private company EINs are confidential federal tax records; no free general-public EIN lookup exists (public charities and SEC filers only)."
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "JP-NTA-HOUJIN",
+    "jurisdiction_code": "JP",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "NTA Corporate Number Publication Site",
+    "registry_name_local": "国税庁法人番号公表サイト",
+    "registry_name_zh_cn": "日本国税厅法人编号公开网站",
+    "registry_name_zh_hk": "日本國稅廳法人編號公開網站",
+    "governing_authority_en": "National Tax Agency (NTA), Japan",
+    "governing_authority_zh_cn": "日本国税厅（NTA）",
+    "governing_authority_zh_hk": "日本國稅廳（NTA）",
+    "search_url": "https://www.houjin-bangou.nta.go.jp",
+    "api_docs_url": "https://www.houjin-bangou.nta.go.jp/webapi/",
+    "access_mode": "open_api",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "ja",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "non_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Act on the Use of Numbers to Identify a Specific Individual in Administrative Procedures (Act No. 27 of 2013)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.houjin-bangou.nta.go.jp",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Free public search and free Web-API for 13-digit Corporate Number, legal name, registered headquarters address, and status changes. Directors/shareholders require paid Legal Affairs Bureau certificate."
+  }
+]

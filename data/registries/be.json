@@ -1,0 +1,39 @@
+[
+  {
+    "registry_id": "BE-KBO",
+    "jurisdiction_code": "BE",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "Crossroads Bank for Enterprises (KBO/BCE)",
+    "registry_name_local": "KBO / BCE",
+    "registry_name_zh_cn": "比利时企业交叉数据库（KBO/BCE）",
+    "registry_name_zh_hk": "比利時企業交叉數據庫（KBO/BCE）",
+    "governing_authority_en": "FPS Economy (Belgium)",
+    "governing_authority_zh_cn": "比利时联邦经济公共服务部",
+    "governing_authority_zh_hk": "比利時聯邦經濟公共服務部",
+    "search_url": "https://kbopub.economie.fgov.be/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "nl",
+      "fr",
+      "de",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "free_public",
+    "legal_basis": "Code of Economic Law (Book III)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://kbopub.economie.fgov.be/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

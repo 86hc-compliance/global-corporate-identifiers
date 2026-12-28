@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "OM-MOCIIP",
+    "jurisdiction_code": "OM",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Oman Business Platform (MOCIIP)",
+    "registry_name_local": "Oman Business Platform",
+    "registry_name_zh_cn": "阿曼商业平台（MOCIIP）",
+    "registry_name_zh_hk": "阿曼商業平台（MOCIIP）",
+    "governing_authority_en": "Ministry of Commerce, Industry and Investment Promotion",
+    "governing_authority_zh_cn": "阿曼商业、工业与投资促进部（MOCIIP）",
+    "governing_authority_zh_hk": "阿曼商業、工業及投資促進部（MOCIIP）",
+    "search_url": "https://business.gov.om/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "ar",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "non_public",
+    "pub_directors": "non_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Commercial Companies Law (Royal Decree 18/2019)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://business.gov.om/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

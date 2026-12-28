@@ -1,0 +1,3021 @@
+{
+  "profile": "data-package",
+  "name": "global-corporate-identifiers",
+  "title": "Global Corporate Identifiers, TINs & Official Free Registry Directory",
+  "version": "1.0.0",
+  "homepage": "https://github.com/86hc-compliance/global-corporate-identifiers",
+  "description": "Relationally normalized open dataset of corporate registration numbers, tax IDs (TIN / W-8BEN-E FTIN), VAT/GST IDs, unified business identifiers, statutory checksums, and official public registry transparency across ISO 3166.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/86hc-compliance/global-corporate-identifiers"
+  },
+  "contributors": [
+    {
+      "title": "HC BUSINESS LIMITED (86HC Research)",
+      "role": "publisher",
+      "path": "https://www.wikidata.org/wiki/Q141959265"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International (data, schemas, docs)",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "MIT",
+      "title": "MIT License (scripts, examples, tests, CI)",
+      "path": "https://opensource.org/licenses/MIT"
+    }
+  ],
+  "keywords": [
+    "kyb",
+    "corporate-registry",
+    "tin",
+    "ftin",
+    "w-8ben-e",
+    "vat",
+    "iso-3166",
+    "beneficial-ownership",
+    "open-data"
+  ],
+  "resources": [
+    {
+      "name": "jurisdictions",
+      "title": "Jurisdictions (ISO 3166-1 & Key Sub-Jurisdictions)",
+      "description": "All 249 ISO 3166-1 countries/territories plus 7 sub-jurisdictions and supranational layers (256 total).",
+      "path": "data/jurisdictions.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/jurisdictions.schema.json",
+      "rowCount": 256,
+      "bytes": 150316,
+      "hash": "sha256:dd5a07541afdab5b7cae2033304011519aab16972f1735721f06168068e8ed46"
+    },
+    {
+      "name": "jurisdictions_csv",
+      "title": "Jurisdictions (CSV)",
+      "description": "Master ISO 3166-1 + sub-jurisdictions table (UTF-8 without BOM, LF).",
+      "path": "dist/jurisdictions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string"
+          },
+          {
+            "name": "alpha3",
+            "type": "string"
+          },
+          {
+            "name": "numeric_code",
+            "type": "string"
+          },
+          {
+            "name": "name_en",
+            "type": "string"
+          },
+          {
+            "name": "name_zh_cn",
+            "type": "string"
+          },
+          {
+            "name": "name_zh_hk",
+            "type": "string"
+          },
+          {
+            "name": "parent_code",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_type",
+            "type": "string"
+          },
+          {
+            "name": "is_subdivision",
+            "type": "integer"
+          },
+          {
+            "name": "region",
+            "type": "string"
+          },
+          {
+            "name": "blocs_json",
+            "type": "string"
+          },
+          {
+            "name": "tax_transparency_regime",
+            "type": "string"
+          },
+          {
+            "name": "is_offshore_ftin_exempt",
+            "type": "integer"
+          },
+          {
+            "name": "w8bene_default_treatment",
+            "type": "string"
+          },
+          {
+            "name": "crs_oecd_tin_portal_url",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ]
+      },
+      "rowCount": 256,
+      "bytes": 49348,
+      "hash": "sha256:995d778307e6bf50fc2c6b3162b274cf86dd0612829a10ee209099a9a6219038"
+    },
+    {
+      "name": "corporate_identifiers_csv",
+      "title": "Corporate Identifiers & TIN Rules (CSV)",
+      "description": "Compiled company registration numbers, TINs/W-8BEN-E FTINs, VAT/GST IDs, and unified identifiers.",
+      "path": "dist/corporate_identifiers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "identifier_id",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_code",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_name_en",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_name_zh_cn",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_name_zh_hk",
+            "type": "string"
+          },
+          {
+            "name": "parent_code",
+            "type": "string"
+          },
+          {
+            "name": "region",
+            "type": "string"
+          },
+          {
+            "name": "w8bene_default_treatment",
+            "type": "string"
+          },
+          {
+            "name": "identifier_category",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "official_name_en",
+            "type": "string"
+          },
+          {
+            "name": "official_name_local",
+            "type": "string"
+          },
+          {
+            "name": "official_name_zh_cn",
+            "type": "string"
+          },
+          {
+            "name": "official_name_zh_hk",
+            "type": "string"
+          },
+          {
+            "name": "abbreviation",
+            "type": "string"
+          },
+          {
+            "name": "issuing_authority_en",
+            "type": "string"
+          },
+          {
+            "name": "issuing_authority_zh_cn",
+            "type": "string"
+          },
+          {
+            "name": "issuing_authority_zh_hk",
+            "type": "string"
+          },
+          {
+            "name": "format_description",
+            "type": "string"
+          },
+          {
+            "name": "regex_pattern",
+            "type": "string"
+          },
+          {
+            "name": "input_normalization",
+            "type": "string"
+          },
+          {
+            "name": "length_min",
+            "type": "integer"
+          },
+          {
+            "name": "length_max",
+            "type": "integer"
+          },
+          {
+            "name": "checksum_algorithm",
+            "type": "string"
+          },
+          {
+            "name": "checksum_spec_notes",
+            "type": "string"
+          },
+          {
+            "name": "synthetic_examples_json",
+            "type": "string"
+          },
+          {
+            "name": "invalid_examples_json",
+            "type": "string"
+          },
+          {
+            "name": "w8bene_line9b_status",
+            "type": "string"
+          },
+          {
+            "name": "w8bene_guidance",
+            "type": "string"
+          },
+          {
+            "name": "transition_effective_date",
+            "type": "date"
+          },
+          {
+            "name": "transition_notes",
+            "type": "string"
+          },
+          {
+            "name": "verification_registry_id",
+            "type": "string"
+          },
+          {
+            "name": "verification_registry_name_en",
+            "type": "string"
+          },
+          {
+            "name": "verification_search_url",
+            "type": "string"
+          },
+          {
+            "name": "verification_access_mode",
+            "type": "string"
+          },
+          {
+            "name": "legal_basis",
+            "type": "string"
+          },
+          {
+            "name": "verification_tier",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          },
+          {
+            "name": "last_verified",
+            "type": "date"
+          },
+          {
+            "name": "archive_url",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ]
+      },
+      "rowCount": 172,
+      "bytes": 131892,
+      "hash": "sha256:7b3f4d672edb8eb23171e59c9ee88880a2ce7aab41f26a9804b1658e1d6fb425"
+    },
+    {
+      "name": "official_registries_csv",
+      "title": "Official Registries & Transparency Matrix (CSV)",
+      "description": "Government registry search deep links, API docs, access modes, and 8-field 5-value public transparency matrix.",
+      "path": "dist/official_registries.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "registry_id",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_code",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_name_en",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_name_zh_cn",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_name_zh_hk",
+            "type": "string"
+          },
+          {
+            "name": "region",
+            "type": "string"
+          },
+          {
+            "name": "registry_scope",
+            "type": "string"
+          },
+          {
+            "name": "registry_name_en",
+            "type": "string"
+          },
+          {
+            "name": "registry_name_local",
+            "type": "string"
+          },
+          {
+            "name": "registry_name_zh_cn",
+            "type": "string"
+          },
+          {
+            "name": "registry_name_zh_hk",
+            "type": "string"
+          },
+          {
+            "name": "governing_authority_en",
+            "type": "string"
+          },
+          {
+            "name": "governing_authority_zh_cn",
+            "type": "string"
+          },
+          {
+            "name": "governing_authority_zh_hk",
+            "type": "string"
+          },
+          {
+            "name": "search_url",
+            "type": "string"
+          },
+          {
+            "name": "api_docs_url",
+            "type": "string"
+          },
+          {
+            "name": "access_mode",
+            "type": "string"
+          },
+          {
+            "name": "free_basic_search",
+            "type": "integer"
+          },
+          {
+            "name": "requires_registration_or_local_id",
+            "type": "integer"
+          },
+          {
+            "name": "languages_supported_json",
+            "type": "string"
+          },
+          {
+            "name": "pub_legal_name",
+            "type": "string"
+          },
+          {
+            "name": "pub_entity_status",
+            "type": "string"
+          },
+          {
+            "name": "pub_incorporation_date",
+            "type": "string"
+          },
+          {
+            "name": "pub_registered_address",
+            "type": "string"
+          },
+          {
+            "name": "pub_directors",
+            "type": "string"
+          },
+          {
+            "name": "pub_shareholders",
+            "type": "string"
+          },
+          {
+            "name": "pub_ubo",
+            "type": "string"
+          },
+          {
+            "name": "pub_financial_statements",
+            "type": "string"
+          },
+          {
+            "name": "free_public_field_count",
+            "type": "integer"
+          },
+          {
+            "name": "legal_basis",
+            "type": "string"
+          },
+          {
+            "name": "verification_tier",
+            "type": "string"
+          },
+          {
+            "name": "legal_source_url",
+            "type": "string"
+          },
+          {
+            "name": "last_verified",
+            "type": "date"
+          },
+          {
+            "name": "archive_url",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ]
+      },
+      "rowCount": 117,
+      "bytes": 81613,
+      "hash": "sha256:a2449e6b21a864e6a75ff91a09f7ffe3eeb82b1034ec9ff3cc8b6369ca5c043e"
+    },
+    {
+      "name": "kyb_jurisdiction_profiles_csv",
+      "title": "KYB Jurisdiction Quick-Reference Profiles (CSV)",
+      "description": "One-row-per-covered-jurisdiction summary joining TIN, CRN, VAT, and primary registry transparency.",
+      "path": "dist/kyb_jurisdiction_profiles.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "jurisdiction_code",
+            "type": "string"
+          },
+          {
+            "name": "name_en",
+            "type": "string"
+          },
+          {
+            "name": "name_zh_cn",
+            "type": "string"
+          },
+          {
+            "name": "name_zh_hk",
+            "type": "string"
+          },
+          {
+            "name": "region",
+            "type": "string"
+          },
+          {
+            "name": "blocs_json",
+            "type": "string"
+          },
+          {
+            "name": "tax_transparency_regime",
+            "type": "string"
+          },
+          {
+            "name": "is_offshore_ftin_exempt",
+            "type": "integer"
+          },
+          {
+            "name": "w8bene_default_treatment",
+            "type": "string"
+          },
+          {
+            "name": "identifier_count",
+            "type": "integer"
+          },
+          {
+            "name": "primary_tin_ids",
+            "type": "string"
+          },
+          {
+            "name": "active_crn_ids",
+            "type": "string"
+          },
+          {
+            "name": "active_vat_ids",
+            "type": "string"
+          },
+          {
+            "name": "has_checksum_algorithm",
+            "type": "integer"
+          },
+          {
+            "name": "primary_registry_id",
+            "type": "string"
+          },
+          {
+            "name": "primary_search_url",
+            "type": "string"
+          },
+          {
+            "name": "primary_access_mode",
+            "type": "string"
+          },
+          {
+            "name": "primary_free_basic_search",
+            "type": "integer"
+          },
+          {
+            "name": "pub_directors",
+            "type": "string"
+          },
+          {
+            "name": "pub_shareholders",
+            "type": "string"
+          },
+          {
+            "name": "pub_ubo",
+            "type": "string"
+          },
+          {
+            "name": "pub_financial_statements",
+            "type": "string"
+          },
+          {
+            "name": "free_public_field_count",
+            "type": "integer"
+          }
+        ]
+      },
+      "rowCount": 100,
+      "bytes": 24952,
+      "hash": "sha256:de2c7376e7ef6e80483ff282a84a830cd1c85cd77f2968bdb78fbc802419395c"
+    },
+    {
+      "name": "corporate_identifiers_sqlite",
+      "title": "Normalized Relational SQLite Database",
+      "description": "SQLite database with 3 normalized tables (FKs + CHECKs + indexes) and 4 analytical views.",
+      "path": "dist/corporate_identifiers.sqlite",
+      "format": "sqlite",
+      "mediatype": "application/vnd.sqlite3",
+      "bytes": 331776,
+      "hash": "sha256:8655851417b507ed18fdda9ff604f0c2ba87097597fa6a7ed2c76fdbc7f62878"
+    },
+    {
+      "name": "coverage_matrix",
+      "title": "Jurisdiction Coverage Matrix (JSON)",
+      "description": "Coverage status and provenance breakdown across all 256 jurisdictions.",
+      "path": "dist/coverage_matrix.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "rowCount": 256,
+      "bytes": 154603,
+      "hash": "sha256:0428c6c13ab5365491d39e0e0c9ea114cee5fe7f32c17cc0b3554f92d2c0923d"
+    },
+    {
+      "name": "corporate_identifiers_full_json",
+      "title": "Complete Merged JSON Bundle",
+      "description": "All 3 source tables plus coverage summaries (used by Node.js validator).",
+      "path": "dist/corporate_identifiers_full.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 622241,
+      "hash": "sha256:5b94c1058d546ed22fbf2b69db5d1dced73dab50a62c861d897458e251f4d3e8"
+    },
+    {
+      "name": "sha256sums",
+      "title": "SHA-256 Checksum Manifest",
+      "description": "SHA-256 checksums for all 7 compiled artifacts under dist/.",
+      "path": "dist/SHA256SUMS.txt",
+      "format": "text",
+      "mediatype": "text/plain",
+      "bytes": 642,
+      "hash": "sha256:377a3a96b8de372bf1494ee505a874ece827afabbba81ae26e95529328b069e2"
+    },
+    {
+      "name": "identifiers_ae",
+      "title": "Corporate Identifiers — AE",
+      "description": "Corporate identifier and TIN specifications for AE.",
+      "path": "data/identifiers/ae.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1688,
+      "hash": "sha256:8f3133898fabda9b0a267ceaa95f41e63f8d0785afc2868b6405204ca67c97fd"
+    },
+    {
+      "name": "identifiers_ae_adgm",
+      "title": "Corporate Identifiers — AE-ADGM",
+      "description": "Corporate identifier and TIN specifications for AE-ADGM.",
+      "path": "data/identifiers/ae_adgm.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2970,
+      "hash": "sha256:a2e0089427c1ddcdb6cbc136aa468581c168ac9dbc03cc8d1ab641aa01fb4b52"
+    },
+    {
+      "name": "identifiers_ae_difc",
+      "title": "Corporate Identifiers — AE-DIFC",
+      "description": "Corporate identifier and TIN specifications for AE-DIFC.",
+      "path": "data/identifiers/ae_difc.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3079,
+      "hash": "sha256:948bd7e7f4acc420f34ee86a51e946706937b02b766d7592b840e5768c77d0f2"
+    },
+    {
+      "name": "identifiers_ai",
+      "title": "Corporate Identifiers — AI",
+      "description": "Corporate identifier and TIN specifications for AI.",
+      "path": "data/identifiers/ai.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2901,
+      "hash": "sha256:10e296164057ff532c3f8a68c0a8a373c7f0cab1778de7b859813c57abcaf2b2"
+    },
+    {
+      "name": "identifiers_ar",
+      "title": "Corporate Identifiers — AR",
+      "description": "Corporate identifier and TIN specifications for AR.",
+      "path": "data/identifiers/ar.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1526,
+      "hash": "sha256:aa57a11fc9f6396139bea8e49e6c12855e0f5753e0c9beb7e32f82b54e480d93"
+    },
+    {
+      "name": "identifiers_at",
+      "title": "Corporate Identifiers — AT",
+      "description": "Corporate identifier and TIN specifications for AT.",
+      "path": "data/identifiers/at.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4132,
+      "hash": "sha256:34e6c8483563e405bdd133465017394a682ff6d74d036fac2416a1f6dff59b0e"
+    },
+    {
+      "name": "identifiers_au",
+      "title": "Corporate Identifiers — AU",
+      "description": "Corporate identifier and TIN specifications for AU.",
+      "path": "data/identifiers/au.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3271,
+      "hash": "sha256:5524fe2fc02f83be2ca0135095e8de5c80d597c703068af6c474a6e17591aad9"
+    },
+    {
+      "name": "identifiers_bb",
+      "title": "Corporate Identifiers — BB",
+      "description": "Corporate identifier and TIN specifications for BB.",
+      "path": "data/identifiers/bb.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1394,
+      "hash": "sha256:2436f77d26d737b42c5c71a2b17fd9663db08bc18b1ac69abbec325c70f5ef20"
+    },
+    {
+      "name": "identifiers_be",
+      "title": "Corporate Identifiers — BE",
+      "description": "Corporate identifier and TIN specifications for BE.",
+      "path": "data/identifiers/be.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2968,
+      "hash": "sha256:0e74c7122dfbc8327c4c444f8bed0365c9a98e4b2811666e14ff1703c939c08c"
+    },
+    {
+      "name": "identifiers_bg",
+      "title": "Corporate Identifiers — BG",
+      "description": "Corporate identifier and TIN specifications for BG.",
+      "path": "data/identifiers/bg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2796,
+      "hash": "sha256:aab92eb6837c286a492fe6c9136990fc2d9bbad38aee158102f3f688d435885c"
+    },
+    {
+      "name": "identifiers_bh",
+      "title": "Corporate Identifiers — BH",
+      "description": "Corporate identifier and TIN specifications for BH.",
+      "path": "data/identifiers/bh.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1657,
+      "hash": "sha256:e8ead9ca65da6487c4690dc721c3c63061658a722079a0fe34ec0dafcb76f500"
+    },
+    {
+      "name": "identifiers_bm",
+      "title": "Corporate Identifiers — BM",
+      "description": "Corporate identifier and TIN specifications for BM.",
+      "path": "data/identifiers/bm.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3114,
+      "hash": "sha256:8dfff80f12a4d0b8eb2963f43cae427a84550508fc6aab988a14e840313ee0fd"
+    },
+    {
+      "name": "identifiers_bn",
+      "title": "Corporate Identifiers — BN",
+      "description": "Corporate identifier and TIN specifications for BN.",
+      "path": "data/identifiers/bn.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1557,
+      "hash": "sha256:56f20a6cebb959e815f72221c3ffccb969fbc1e23954c526d79e131fcf4f491f"
+    },
+    {
+      "name": "identifiers_br",
+      "title": "Corporate Identifiers — BR",
+      "description": "Corporate identifier and TIN specifications for BR.",
+      "path": "data/identifiers/br.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1854,
+      "hash": "sha256:b2f6e856a8a2fda677369045443cb60b1f5a896e95ea39342edf68e239c10a16"
+    },
+    {
+      "name": "identifiers_bs",
+      "title": "Corporate Identifiers — BS",
+      "description": "Corporate identifier and TIN specifications for BS.",
+      "path": "data/identifiers/bs.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3277,
+      "hash": "sha256:24f2ec9f41d3fae91e1935007eb7809f0df50f22da6e0f5cf736985670c78c27"
+    },
+    {
+      "name": "identifiers_bz",
+      "title": "Corporate Identifiers — BZ",
+      "description": "Corporate identifier and TIN specifications for BZ.",
+      "path": "data/identifiers/bz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2987,
+      "hash": "sha256:0eafb62eb9a5b678c7d6555d67cc5bbcd184762229c0cdb6231293d8cab7116c"
+    },
+    {
+      "name": "identifiers_ca",
+      "title": "Corporate Identifiers — CA",
+      "description": "Corporate identifier and TIN specifications for CA.",
+      "path": "data/identifiers/ca.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1883,
+      "hash": "sha256:390a25504f54dc07a951258754a18dd67344caaede62463d762801a6e228eb2d"
+    },
+    {
+      "name": "identifiers_ch",
+      "title": "Corporate Identifiers — CH",
+      "description": "Corporate identifier and TIN specifications for CH.",
+      "path": "data/identifiers/ch.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1703,
+      "hash": "sha256:017113b276d2bbc70090b910d865388031acfcef9eae247e9fc0e6a1e94f7cd9"
+    },
+    {
+      "name": "identifiers_cl",
+      "title": "Corporate Identifiers — CL",
+      "description": "Corporate identifier and TIN specifications for CL.",
+      "path": "data/identifiers/cl.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1381,
+      "hash": "sha256:492f4bbec3d49f5c03624d3ae7d7db68842cebf1475df343f4a87cd24476d6e5"
+    },
+    {
+      "name": "identifiers_cn",
+      "title": "Corporate Identifiers — CN",
+      "description": "Corporate identifier and TIN specifications for CN.",
+      "path": "data/identifiers/cn.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1956,
+      "hash": "sha256:8311d70728e62352c7db63037778f58b565e9fd4d371d20f117dce9729e7bae8"
+    },
+    {
+      "name": "identifiers_co",
+      "title": "Corporate Identifiers — CO",
+      "description": "Corporate identifier and TIN specifications for CO.",
+      "path": "data/identifiers/co.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1541,
+      "hash": "sha256:ae4c944a7dac542808cc5de841858121428c9d8983ef0e36c36bbbc57dadad71"
+    },
+    {
+      "name": "identifiers_cr",
+      "title": "Corporate Identifiers — CR",
+      "description": "Corporate identifier and TIN specifications for CR.",
+      "path": "data/identifiers/cr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1366,
+      "hash": "sha256:40056aa7ab9d5b6eeaaa19e0fb53e9805879339a3765bed1a38d8008362430c0"
+    },
+    {
+      "name": "identifiers_cw",
+      "title": "Corporate Identifiers — CW",
+      "description": "Corporate identifier and TIN specifications for CW.",
+      "path": "data/identifiers/cw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1434,
+      "hash": "sha256:e5d14cb068b718d82c639e8782dc966e029bd74205a94f33fc2f83d74f354df6"
+    },
+    {
+      "name": "identifiers_cy",
+      "title": "Corporate Identifiers — CY",
+      "description": "Corporate identifier and TIN specifications for CY.",
+      "path": "data/identifiers/cy.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4271,
+      "hash": "sha256:7495526ec1b17ad6f13a005bb97859d02e4f39749cc0df660d3e9989f74ead13"
+    },
+    {
+      "name": "identifiers_cz",
+      "title": "Corporate Identifiers — CZ",
+      "description": "Corporate identifier and TIN specifications for CZ.",
+      "path": "data/identifiers/cz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4123,
+      "hash": "sha256:68a1ef28e190b8705870b68dab759cb87bdafe7e78ba0036147bdce3f65e3852"
+    },
+    {
+      "name": "identifiers_de",
+      "title": "Corporate Identifiers — DE",
+      "description": "Corporate identifier and TIN specifications for DE.",
+      "path": "data/identifiers/de.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 4,
+      "bytes": 6784,
+      "hash": "sha256:03daf97536ec5fa0378a5fc04252cc204ca5490eee7e958f322485a61f0e122e"
+    },
+    {
+      "name": "identifiers_dk",
+      "title": "Corporate Identifiers — DK",
+      "description": "Corporate identifier and TIN specifications for DK.",
+      "path": "data/identifiers/dk.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2850,
+      "hash": "sha256:8c6c287a498428e111b50519017e0246b8bf2d12e6ea43f00ab0470638d7e655"
+    },
+    {
+      "name": "identifiers_ee",
+      "title": "Corporate Identifiers — EE",
+      "description": "Corporate identifier and TIN specifications for EE.",
+      "path": "data/identifiers/ee.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2841,
+      "hash": "sha256:f57b280b0db03d6a5f6de8368c8f7e8cb578000710c5b8245dfd06f0d6fbea7a"
+    },
+    {
+      "name": "identifiers_eg",
+      "title": "Corporate Identifiers — EG",
+      "description": "Corporate identifier and TIN specifications for EG.",
+      "path": "data/identifiers/eg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1373,
+      "hash": "sha256:bd65507bb5095f0a3ed03d3f499ce929491c888b57a390737bd80b6b53becd99"
+    },
+    {
+      "name": "identifiers_es",
+      "title": "Corporate Identifiers — ES",
+      "description": "Corporate identifier and TIN specifications for ES.",
+      "path": "data/identifiers/es.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3185,
+      "hash": "sha256:79f8be83c741292888d7da260fc40fbbc5e3a070619f87abe3207ff917b74b4f"
+    },
+    {
+      "name": "identifiers_eu",
+      "title": "Corporate Identifiers — EU",
+      "description": "Corporate identifier and TIN specifications for EU.",
+      "path": "data/identifiers/eu.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3557,
+      "hash": "sha256:e1f69a309aa00215d49924cbecd01eccb73559458662a76808a4f999a706d183"
+    },
+    {
+      "name": "identifiers_fi",
+      "title": "Corporate Identifiers — FI",
+      "description": "Corporate identifier and TIN specifications for FI.",
+      "path": "data/identifiers/fi.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2897,
+      "hash": "sha256:b737f1beb102aa3e4b3529980be830715af45463f115340edc2e1e64b33173d7"
+    },
+    {
+      "name": "identifiers_fr",
+      "title": "Corporate Identifiers — FR",
+      "description": "Corporate identifier and TIN specifications for FR.",
+      "path": "data/identifiers/fr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4888,
+      "hash": "sha256:af51190d6d03142597b37c7644cb530753078f790813f720b5cc213990c92646"
+    },
+    {
+      "name": "identifiers_gb",
+      "title": "Corporate Identifiers — GB",
+      "description": "Corporate identifier and TIN specifications for GB.",
+      "path": "data/identifiers/gb.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 5121,
+      "hash": "sha256:b9cff4d49a7bde3eff1f71b06a1348f3644a94ad73f5146071d4c4e48f82fe80"
+    },
+    {
+      "name": "identifiers_gg",
+      "title": "Corporate Identifiers — GG",
+      "description": "Corporate identifier and TIN specifications for GG.",
+      "path": "data/identifiers/gg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2925,
+      "hash": "sha256:a09001ca8518b50bae8a96b9db82dc3103545a1828bbef46a9c021f78d7ed8d2"
+    },
+    {
+      "name": "identifiers_gi",
+      "title": "Corporate Identifiers — GI",
+      "description": "Corporate identifier and TIN specifications for GI.",
+      "path": "data/identifiers/gi.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2957,
+      "hash": "sha256:1ad133c437d499e3b86a0229e2080342381c9a47c03db4b681b43d064b3672f0"
+    },
+    {
+      "name": "identifiers_gr",
+      "title": "Corporate Identifiers — GR",
+      "description": "Corporate identifier and TIN specifications for GR.",
+      "path": "data/identifiers/gr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4315,
+      "hash": "sha256:740ec1c7eee18f328f53cd73b3724dabf501829209665e2b05e6f466c829c08c"
+    },
+    {
+      "name": "identifiers_hk",
+      "title": "Corporate Identifiers — HK",
+      "description": "Corporate identifier and TIN specifications for HK.",
+      "path": "data/identifiers/hk.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 6060,
+      "hash": "sha256:75f46863d75cccdb1f6615fcf7312f1f6e7da06438dfc0258bd1d0e0b656e1d9"
+    },
+    {
+      "name": "identifiers_hr",
+      "title": "Corporate Identifiers — HR",
+      "description": "Corporate identifier and TIN specifications for HR.",
+      "path": "data/identifiers/hr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4286,
+      "hash": "sha256:5e05cf9d8905349f88895a0dcb126b7619504a5550aff8e7583a1e394a789091"
+    },
+    {
+      "name": "identifiers_hu",
+      "title": "Corporate Identifiers — HU",
+      "description": "Corporate identifier and TIN specifications for HU.",
+      "path": "data/identifiers/hu.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4339,
+      "hash": "sha256:33cb79257a5bd4a21584fc82be9bd8a211925b8d82c63cc47602cd55f73fbf2e"
+    },
+    {
+      "name": "identifiers_id",
+      "title": "Corporate Identifiers — ID",
+      "description": "Corporate identifier and TIN specifications for ID.",
+      "path": "data/identifiers/id.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1646,
+      "hash": "sha256:06b29618f3832b5c6d62aced4abea5280513909a92cd011dc10487b402b42a32"
+    },
+    {
+      "name": "identifiers_ie",
+      "title": "Corporate Identifiers — IE",
+      "description": "Corporate identifier and TIN specifications for IE.",
+      "path": "data/identifiers/ie.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4489,
+      "hash": "sha256:e41d4f0a979e5f69345583ea7053b29d4a7ae58a61f91ea2d49f34bac7679a72"
+    },
+    {
+      "name": "identifiers_il",
+      "title": "Corporate Identifiers — IL",
+      "description": "Corporate identifier and TIN specifications for IL.",
+      "path": "data/identifiers/il.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1434,
+      "hash": "sha256:1f3eb07e7e63b5c543b7a2406e73a1804911924a83b886e03c2da827c8094e43"
+    },
+    {
+      "name": "identifiers_im",
+      "title": "Corporate Identifiers — IM",
+      "description": "Corporate identifier and TIN specifications for IM.",
+      "path": "data/identifiers/im.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3006,
+      "hash": "sha256:f0168da2272dc9b2ddcd733b337a3c9b88d1f5758c5b58fa126e92122a5e505e"
+    },
+    {
+      "name": "identifiers_in",
+      "title": "Corporate Identifiers — IN",
+      "description": "Corporate identifier and TIN specifications for IN.",
+      "path": "data/identifiers/in.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 5014,
+      "hash": "sha256:26765b3e8505b43562f7762d77d761c236f3e2cf044bd8fca5207c42d7d5a3ef"
+    },
+    {
+      "name": "identifiers_is",
+      "title": "Corporate Identifiers — IS",
+      "description": "Corporate identifier and TIN specifications for IS.",
+      "path": "data/identifiers/is.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1570,
+      "hash": "sha256:6c2802498cacd679b7957499aa0370bf6297853476c737f4181626c6dfc4aa8f"
+    },
+    {
+      "name": "identifiers_it",
+      "title": "Corporate Identifiers — IT",
+      "description": "Corporate identifier and TIN specifications for IT.",
+      "path": "data/identifiers/it.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3141,
+      "hash": "sha256:913a1c7edc7e3606687835e9112093dabf8aec45a15853f0081c90487c2d95b1"
+    },
+    {
+      "name": "identifiers_je",
+      "title": "Corporate Identifiers — JE",
+      "description": "Corporate identifier and TIN specifications for JE.",
+      "path": "data/identifiers/je.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3004,
+      "hash": "sha256:70af043d5ff449bbb9f4a612912db0f58e5daa74a07c4cf6666a34e44ac4896e"
+    },
+    {
+      "name": "identifiers_jp",
+      "title": "Corporate Identifiers — JP",
+      "description": "Corporate identifier and TIN specifications for JP.",
+      "path": "data/identifiers/jp.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1717,
+      "hash": "sha256:43276aa9138e9220be805d2c9f2e63da23393449bd126056f64628970c75d2b4"
+    },
+    {
+      "name": "identifiers_ke",
+      "title": "Corporate Identifiers — KE",
+      "description": "Corporate identifier and TIN specifications for KE.",
+      "path": "data/identifiers/ke.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1482,
+      "hash": "sha256:c2baeff166001b8a584e60597a716795a5555694a8115fd63e247eaba62d3000"
+    },
+    {
+      "name": "identifiers_kh",
+      "title": "Corporate Identifiers — KH",
+      "description": "Corporate identifier and TIN specifications for KH.",
+      "path": "data/identifiers/kh.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1454,
+      "hash": "sha256:1a1ab171900b55c23eee81e5f2f4a1a0672802c87c746d504278a3a0c1ac01b2"
+    },
+    {
+      "name": "identifiers_kr",
+      "title": "Corporate Identifiers — KR",
+      "description": "Corporate identifier and TIN specifications for KR.",
+      "path": "data/identifiers/kr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3155,
+      "hash": "sha256:309b78e1f459309f669a4a6a09e83d5ca65e25e0822ef0bb368f3bbffb4521fb"
+    },
+    {
+      "name": "identifiers_kw",
+      "title": "Corporate Identifiers — KW",
+      "description": "Corporate identifier and TIN specifications for KW.",
+      "path": "data/identifiers/kw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1477,
+      "hash": "sha256:5122afaec37b1dffec084609b37d3596510fac8ad5b7645bd08bfffed488be61"
+    },
+    {
+      "name": "identifiers_ky",
+      "title": "Corporate Identifiers — KY",
+      "description": "Corporate identifier and TIN specifications for KY.",
+      "path": "data/identifiers/ky.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3078,
+      "hash": "sha256:878adec76ff627807649b1aba1d1f7f15c712aef576cef8d4dadd39218bb7eed"
+    },
+    {
+      "name": "identifiers_kz",
+      "title": "Corporate Identifiers — KZ",
+      "description": "Corporate identifier and TIN specifications for KZ.",
+      "path": "data/identifiers/kz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1602,
+      "hash": "sha256:a0095d22551abed536ce38b4817cdf0c222fb2753e4713a0574b5a35fba361c1"
+    },
+    {
+      "name": "identifiers_la",
+      "title": "Corporate Identifiers — LA",
+      "description": "Corporate identifier and TIN specifications for LA.",
+      "path": "data/identifiers/la.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1353,
+      "hash": "sha256:b661abfffd4a85d976652716257c4018c5dcb13441d13793e5c41fa1f4aa2b81"
+    },
+    {
+      "name": "identifiers_li",
+      "title": "Corporate Identifiers — LI",
+      "description": "Corporate identifier and TIN specifications for LI.",
+      "path": "data/identifiers/li.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3439,
+      "hash": "sha256:ac49d94606b0b2398aa998d00a678c67f90d9ceb0580266102e4e81e5f0bef17"
+    },
+    {
+      "name": "identifiers_lt",
+      "title": "Corporate Identifiers — LT",
+      "description": "Corporate identifier and TIN specifications for LT.",
+      "path": "data/identifiers/lt.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2759,
+      "hash": "sha256:787aa429c6d73a5f0067973da9ad520fc69841ed21d5ac10f8ba9db0d433c489"
+    },
+    {
+      "name": "identifiers_lu",
+      "title": "Corporate Identifiers — LU",
+      "description": "Corporate identifier and TIN specifications for LU.",
+      "path": "data/identifiers/lu.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4475,
+      "hash": "sha256:81d3dc3e709bfb6274059e636d4e3d27832dff90fa769a9fbeb304cfd3341676"
+    },
+    {
+      "name": "identifiers_lv",
+      "title": "Corporate Identifiers — LV",
+      "description": "Corporate identifier and TIN specifications for LV.",
+      "path": "data/identifiers/lv.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2787,
+      "hash": "sha256:09a5c5825ef74a80d96ef123639b28458b076daa63a99b19a3bc4be5135d911e"
+    },
+    {
+      "name": "identifiers_mc",
+      "title": "Corporate Identifiers — MC",
+      "description": "Corporate identifier and TIN specifications for MC.",
+      "path": "data/identifiers/mc.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3219,
+      "hash": "sha256:29a5e8c410cadd4dc45f821b90971fc2f5f97500f5d53d37db29cd6c510c99ad"
+    },
+    {
+      "name": "identifiers_mh",
+      "title": "Corporate Identifiers — MH",
+      "description": "Corporate identifier and TIN specifications for MH.",
+      "path": "data/identifiers/mh.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3110,
+      "hash": "sha256:765f3d2c557bdd32748922c239a73f470a5e89df4faf615aeb1aa1874ef86c1b"
+    },
+    {
+      "name": "identifiers_mm",
+      "title": "Corporate Identifiers — MM",
+      "description": "Corporate identifier and TIN specifications for MM.",
+      "path": "data/identifiers/mm.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1334,
+      "hash": "sha256:ad5d7def6324fa699498911b222d471ced260de21c554ea950e6f3c454328200"
+    },
+    {
+      "name": "identifiers_mo",
+      "title": "Corporate Identifiers — MO",
+      "description": "Corporate identifier and TIN specifications for MO.",
+      "path": "data/identifiers/mo.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3181,
+      "hash": "sha256:a6fc0e3db2e85cff35412b76ceda583d501f36122da29b71afbf19c58ddbc785"
+    },
+    {
+      "name": "identifiers_mt",
+      "title": "Corporate Identifiers — MT",
+      "description": "Corporate identifier and TIN specifications for MT.",
+      "path": "data/identifiers/mt.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4314,
+      "hash": "sha256:40358dd6b050d0b7c83cd51d8bf363b30b1b0499f0c580bc803e3c89d4f6e566"
+    },
+    {
+      "name": "identifiers_mu",
+      "title": "Corporate Identifiers — MU",
+      "description": "Corporate identifier and TIN specifications for MU.",
+      "path": "data/identifiers/mu.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1508,
+      "hash": "sha256:6bca098d7fa4a810396ed45907a6b321de62d933cec7909348e126e4c15f6a39"
+    },
+    {
+      "name": "identifiers_mx",
+      "title": "Corporate Identifiers — MX",
+      "description": "Corporate identifier and TIN specifications for MX.",
+      "path": "data/identifiers/mx.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1465,
+      "hash": "sha256:68d8803011144b93bca6abacb71d0257f73b8b065555b98caf9e3e53c789d336"
+    },
+    {
+      "name": "identifiers_my",
+      "title": "Corporate Identifiers — MY",
+      "description": "Corporate identifier and TIN specifications for MY.",
+      "path": "data/identifiers/my.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3168,
+      "hash": "sha256:57b5e000b68e3488b667a2e63661195b7fae32c7b6bdc930054921b2e9ad5c87"
+    },
+    {
+      "name": "identifiers_ng",
+      "title": "Corporate Identifiers — NG",
+      "description": "Corporate identifier and TIN specifications for NG.",
+      "path": "data/identifiers/ng.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1563,
+      "hash": "sha256:10b2954bd127645fb9f8ae22b90daf32ab3701f74c620d7ba1eef05f2975d233"
+    },
+    {
+      "name": "identifiers_nl",
+      "title": "Corporate Identifiers — NL",
+      "description": "Corporate identifier and TIN specifications for NL.",
+      "path": "data/identifiers/nl.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4339,
+      "hash": "sha256:97f142e60519d5b4d856bf23e97733ff132d52ca18e6f130e717b34238e5bb5e"
+    },
+    {
+      "name": "identifiers_no",
+      "title": "Corporate Identifiers — NO",
+      "description": "Corporate identifier and TIN specifications for NO.",
+      "path": "data/identifiers/no.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1367,
+      "hash": "sha256:f3f654f879fb7b47a7f854f28d8d23d6eb148011cf57a2e01396fe4cc5a3938f"
+    },
+    {
+      "name": "identifiers_nz",
+      "title": "Corporate Identifiers — NZ",
+      "description": "Corporate identifier and TIN specifications for NZ.",
+      "path": "data/identifiers/nz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3168,
+      "hash": "sha256:ea0d1be733dc479fb58ccaea4709858d2073099499d8b286de78bfbee6408632"
+    },
+    {
+      "name": "identifiers_om",
+      "title": "Corporate Identifiers — OM",
+      "description": "Corporate identifier and TIN specifications for OM.",
+      "path": "data/identifiers/om.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2914,
+      "hash": "sha256:658528fc0e95b47115f8bb08ec47d196faa50160009968e75cc5695107c9a5d0"
+    },
+    {
+      "name": "identifiers_pa",
+      "title": "Corporate Identifiers — PA",
+      "description": "Corporate identifier and TIN specifications for PA.",
+      "path": "data/identifiers/pa.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1597,
+      "hash": "sha256:e4c949b75716a85dd996695ff18a3b0c5f0bfac1a68fff25fc339f617fd5b9e9"
+    },
+    {
+      "name": "identifiers_pe",
+      "title": "Corporate Identifiers — PE",
+      "description": "Corporate identifier and TIN specifications for PE.",
+      "path": "data/identifiers/pe.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1584,
+      "hash": "sha256:0f000f4465c78735b3d37e1cd3b7e1b4456ca2ff41b2b40acd70c7cf0080d924"
+    },
+    {
+      "name": "identifiers_ph",
+      "title": "Corporate Identifiers — PH",
+      "description": "Corporate identifier and TIN specifications for PH.",
+      "path": "data/identifiers/ph.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1454,
+      "hash": "sha256:3cf846bf07bcc8a6ece6b4df2bb194920d0af8eacbc399023dc9cbdea0f0ba9b"
+    },
+    {
+      "name": "identifiers_pl",
+      "title": "Corporate Identifiers — PL",
+      "description": "Corporate identifier and TIN specifications for PL.",
+      "path": "data/identifiers/pl.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4242,
+      "hash": "sha256:95131e71971d8ecfde164b6827401d6f59104056c27f675eaf31221cba704746"
+    },
+    {
+      "name": "identifiers_pt",
+      "title": "Corporate Identifiers — PT",
+      "description": "Corporate identifier and TIN specifications for PT.",
+      "path": "data/identifiers/pt.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2914,
+      "hash": "sha256:bcb29667f32c78de99b9c2cd0c7f9cf55d0980345ae48456dd2418e32e3c313a"
+    },
+    {
+      "name": "identifiers_qa",
+      "title": "Corporate Identifiers — QA",
+      "description": "Corporate identifier and TIN specifications for QA.",
+      "path": "data/identifiers/qa.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1472,
+      "hash": "sha256:4b2477e1df2f05187e4305e540e813624c15a1cf1f4a5b58e9e73954cd33cfa9"
+    },
+    {
+      "name": "identifiers_ro",
+      "title": "Corporate Identifiers — RO",
+      "description": "Corporate identifier and TIN specifications for RO.",
+      "path": "data/identifiers/ro.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2871,
+      "hash": "sha256:deb6a3a1951d36c1ccde3a5241f8ddd7f264e986e904c3b9c01126b0ff05df01"
+    },
+    {
+      "name": "identifiers_ru",
+      "title": "Corporate Identifiers — RU",
+      "description": "Corporate identifier and TIN specifications for RU.",
+      "path": "data/identifiers/ru.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1583,
+      "hash": "sha256:e8945ef3b72bcd74de054ebbb12f23bf662073256c6c4e6eb7457e534d6eff6c"
+    },
+    {
+      "name": "identifiers_sa",
+      "title": "Corporate Identifiers — SA",
+      "description": "Corporate identifier and TIN specifications for SA.",
+      "path": "data/identifiers/sa.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 2989,
+      "hash": "sha256:cc67f1f5fabe1b77db016fa6ec462817fc0b146fcd90b1269af18effe9612561"
+    },
+    {
+      "name": "identifiers_sc",
+      "title": "Corporate Identifiers — SC",
+      "description": "Corporate identifier and TIN specifications for SC.",
+      "path": "data/identifiers/sc.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1483,
+      "hash": "sha256:69ed087a251f41834ab6791f5bc1b1dbefa3d8fe6afb6d066994f8fe8747f862"
+    },
+    {
+      "name": "identifiers_se",
+      "title": "Corporate Identifiers — SE",
+      "description": "Corporate identifier and TIN specifications for SE.",
+      "path": "data/identifiers/se.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3086,
+      "hash": "sha256:819052b005dc80fe6f0d7d5024a134e17f4654cb7664e409d0d1ef96a2795db1"
+    },
+    {
+      "name": "identifiers_sg",
+      "title": "Corporate Identifiers — SG",
+      "description": "Corporate identifier and TIN specifications for SG.",
+      "path": "data/identifiers/sg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1894,
+      "hash": "sha256:9ee0ac9d6d3e2d670989a19e7c5b7e2662464a0dca0a7d68dd10f1f8171092a9"
+    },
+    {
+      "name": "identifiers_si",
+      "title": "Corporate Identifiers — SI",
+      "description": "Corporate identifier and TIN specifications for SI.",
+      "path": "data/identifiers/si.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4278,
+      "hash": "sha256:42c8525d4f3b3d29c7549861576a11316ad73de7d4fe8307c60eff06b67f0e3c"
+    },
+    {
+      "name": "identifiers_sk",
+      "title": "Corporate Identifiers — SK",
+      "description": "Corporate identifier and TIN specifications for SK.",
+      "path": "data/identifiers/sk.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 3,
+      "bytes": 4182,
+      "hash": "sha256:7da4e9e4ddd7e0d0630633b5ae4c8981adf91221dce936188c17ebd557a9ab9c"
+    },
+    {
+      "name": "identifiers_th",
+      "title": "Corporate Identifiers — TH",
+      "description": "Corporate identifier and TIN specifications for TH.",
+      "path": "data/identifiers/th.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1647,
+      "hash": "sha256:140311c660f715547d04a45499f31fc6dc58bc32985d2cbd511e20761bb8b63e"
+    },
+    {
+      "name": "identifiers_tr",
+      "title": "Corporate Identifiers — TR",
+      "description": "Corporate identifier and TIN specifications for TR.",
+      "path": "data/identifiers/tr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1485,
+      "hash": "sha256:4eef8328a51316b821665f164790c1df29473b1cf49769f902a6e8bf88e9eb64"
+    },
+    {
+      "name": "identifiers_tw",
+      "title": "Corporate Identifiers — TW",
+      "description": "Corporate identifier and TIN specifications for TW.",
+      "path": "data/identifiers/tw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1888,
+      "hash": "sha256:e1e33e1def5109f017fd0210cc53fd248ccef96fdaf24e660df51dc2b7e68767"
+    },
+    {
+      "name": "identifiers_ua",
+      "title": "Corporate Identifiers — UA",
+      "description": "Corporate identifier and TIN specifications for UA.",
+      "path": "data/identifiers/ua.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1366,
+      "hash": "sha256:0dc65363adb952516ae6c9edb626b8cebc73433f7e265690ef572033d5f4dad2"
+    },
+    {
+      "name": "identifiers_us",
+      "title": "Corporate Identifiers — US",
+      "description": "Corporate identifier and TIN specifications for US.",
+      "path": "data/identifiers/us.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1602,
+      "hash": "sha256:0ec179e36c49ef3326f7814c2eca981b62bfe17f129d1a71fa84553ba7e93ae9"
+    },
+    {
+      "name": "identifiers_us_ca",
+      "title": "Corporate Identifiers — US-CA",
+      "description": "Corporate identifier and TIN specifications for US-CA.",
+      "path": "data/identifiers/us_ca.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1682,
+      "hash": "sha256:6509f36ad3ef80e5cec9ee272d5fb98d89feaf6874e3ab4021bbda35d361d790"
+    },
+    {
+      "name": "identifiers_us_de",
+      "title": "Corporate Identifiers — US-DE",
+      "description": "Corporate identifier and TIN specifications for US-DE.",
+      "path": "data/identifiers/us_de.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1607,
+      "hash": "sha256:f7cd2e8c01b39fef0d7b947f6f32239ff9491b948a79894ace198873e135a301"
+    },
+    {
+      "name": "identifiers_us_ny",
+      "title": "Corporate Identifiers — US-NY",
+      "description": "Corporate identifier and TIN specifications for US-NY.",
+      "path": "data/identifiers/us_ny.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1572,
+      "hash": "sha256:d5e6c500c50c00d4cb6a9d07327ff781eedf830a978c626c370c8376be3131a8"
+    },
+    {
+      "name": "identifiers_us_wy",
+      "title": "Corporate Identifiers — US-WY",
+      "description": "Corporate identifier and TIN specifications for US-WY.",
+      "path": "data/identifiers/us_wy.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1628,
+      "hash": "sha256:6a153e32073e9e427d4ed39daff7a18679fa1de9b16af3b39263996e5cab5b14"
+    },
+    {
+      "name": "identifiers_uy",
+      "title": "Corporate Identifiers — UY",
+      "description": "Corporate identifier and TIN specifications for UY.",
+      "path": "data/identifiers/uy.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1421,
+      "hash": "sha256:5afeba8c7ea951b13961de98f8a42e870ce52a6f3a25ccb8abb81dcb2b455b6e"
+    },
+    {
+      "name": "identifiers_vg",
+      "title": "Corporate Identifiers — VG",
+      "description": "Corporate identifier and TIN specifications for VG.",
+      "path": "data/identifiers/vg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 2,
+      "bytes": 3113,
+      "hash": "sha256:7092349dd18da3ec7e42979576807321125cf93ff6ca29dc1be5a0513abc94a0"
+    },
+    {
+      "name": "identifiers_vn",
+      "title": "Corporate Identifiers — VN",
+      "description": "Corporate identifier and TIN specifications for VN.",
+      "path": "data/identifiers/vn.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1505,
+      "hash": "sha256:c16da5cebcfaa2621261aa5e46f044dd6c7baf7e6016ab55a63e7c1530c18f84"
+    },
+    {
+      "name": "identifiers_za",
+      "title": "Corporate Identifiers — ZA",
+      "description": "Corporate identifier and TIN specifications for ZA.",
+      "path": "data/identifiers/za.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/corporate_identifiers.schema.json",
+      "rowCount": 1,
+      "bytes": 1447,
+      "hash": "sha256:f52a125b7ffac4ec7fd0269425ab1cec0b22a8b453077515e04ab4f9f1fa0978"
+    },
+    {
+      "name": "registries_ae",
+      "title": "Official Registries — AE",
+      "description": "Official corporate and tax registry metadata for AE.",
+      "path": "data/registries/ae.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 2,
+      "bytes": 2997,
+      "hash": "sha256:d4e7d0a3af6c7e2b4b276b21551b28d5abb4fd9f84f2d9bafa5f3731c19de1da"
+    },
+    {
+      "name": "registries_ae_adgm",
+      "title": "Official Registries — AE-ADGM",
+      "description": "Official corporate and tax registry metadata for AE-ADGM.",
+      "path": "data/registries/ae_adgm.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1416,
+      "hash": "sha256:8528c84f0f3b601bce69e23ce66a40c18dd3dd9a98a2f364f84ea59e6cd863d0"
+    },
+    {
+      "name": "registries_ae_difc",
+      "title": "Official Registries — AE-DIFC",
+      "description": "Official corporate and tax registry metadata for AE-DIFC.",
+      "path": "data/registries/ae_difc.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1610,
+      "hash": "sha256:1dd5a4bea365917b2c734bde2e319d6a3ae46f2b44d66c861f4d6b16dc469b8e"
+    },
+    {
+      "name": "registries_ai",
+      "title": "Official Registries — AI",
+      "description": "Official corporate and tax registry metadata for AI.",
+      "path": "data/registries/ai.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1320,
+      "hash": "sha256:30d5fbfa7ddcd60acaf5647d7a1955fa61806dd26bfca922936b6627b0f8119f"
+    },
+    {
+      "name": "registries_ar",
+      "title": "Official Registries — AR",
+      "description": "Official corporate and tax registry metadata for AR.",
+      "path": "data/registries/ar.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1477,
+      "hash": "sha256:dd0a582e72d1a0c706e9eb083dd8ec7659d2f83cb926f02853bb22178c5b2dc6"
+    },
+    {
+      "name": "registries_at",
+      "title": "Official Registries — AT",
+      "description": "Official corporate and tax registry metadata for AT.",
+      "path": "data/registries/at.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1377,
+      "hash": "sha256:739b050c803032fd06eaf2ed673249661e9b7fa7cdcd631a44b95206eabfa4c5"
+    },
+    {
+      "name": "registries_au",
+      "title": "Official Registries — AU",
+      "description": "Official corporate and tax registry metadata for AU.",
+      "path": "data/registries/au.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 2,
+      "bytes": 3133,
+      "hash": "sha256:db33f5a035006ece1bad1d72908aad79dd8759341fc1aace66e900ff5b776071"
+    },
+    {
+      "name": "registries_bb",
+      "title": "Official Registries — BB",
+      "description": "Official corporate and tax registry metadata for BB.",
+      "path": "data/registries/bb.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1406,
+      "hash": "sha256:7541fe252fa1ae1456ba37060d37ced5e1f541ad00094b75f2dd9c41d6ddb792"
+    },
+    {
+      "name": "registries_be",
+      "title": "Official Registries — BE",
+      "description": "Official corporate and tax registry metadata for BE.",
+      "path": "data/registries/be.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1438,
+      "hash": "sha256:cdf702e378189fae4f647096b169bfdc61987d43a431572ccf30e469d62be440"
+    },
+    {
+      "name": "registries_bg",
+      "title": "Official Registries — BG",
+      "description": "Official corporate and tax registry metadata for BG.",
+      "path": "data/registries/bg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1419,
+      "hash": "sha256:bf76c04bca90638378411c1c0ce355c1b392ab1b8affd7255078d2aa65ce3c99"
+    },
+    {
+      "name": "registries_bh",
+      "title": "Official Registries — BH",
+      "description": "Official corporate and tax registry metadata for BH.",
+      "path": "data/registries/bh.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1397,
+      "hash": "sha256:0c840f709efe491454a7d3f524db0c3d3e978073f753afd73825b583faaf00c2"
+    },
+    {
+      "name": "registries_bm",
+      "title": "Official Registries — BM",
+      "description": "Official corporate and tax registry metadata for BM.",
+      "path": "data/registries/bm.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1605,
+      "hash": "sha256:d6d8248c2ba316c580bb8c28db1b823c38201ea0e4c962c8e94801e363aaac53"
+    },
+    {
+      "name": "registries_bn",
+      "title": "Official Registries — BN",
+      "description": "Official corporate and tax registry metadata for BN.",
+      "path": "data/registries/bn.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1449,
+      "hash": "sha256:a1bd755fbd1bec9937eb4d6c72ead65f2c527620dee54b55ab761420aebe2df0"
+    },
+    {
+      "name": "registries_br",
+      "title": "Official Registries — BR",
+      "description": "Official corporate and tax registry metadata for BR.",
+      "path": "data/registries/br.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1536,
+      "hash": "sha256:34155d09479a187ca7101408680dd5f1bd97dc7c93fbcc498536233214d88092"
+    },
+    {
+      "name": "registries_bs",
+      "title": "Official Registries — BS",
+      "description": "Official corporate and tax registry metadata for BS.",
+      "path": "data/registries/bs.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1338,
+      "hash": "sha256:5332eccc7c5fa52599a40c5856adbf820ae819efb95930df1e38ebf4aa689cb9"
+    },
+    {
+      "name": "registries_bz",
+      "title": "Official Registries — BZ",
+      "description": "Official corporate and tax registry metadata for BZ.",
+      "path": "data/registries/bz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1363,
+      "hash": "sha256:cdbd13e18c1ccdc473205b0685cb19f2f0e4325ffe7c2b8443b4873dfc6f94b9"
+    },
+    {
+      "name": "registries_ca",
+      "title": "Official Registries — CA",
+      "description": "Official corporate and tax registry metadata for CA.",
+      "path": "data/registries/ca.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1665,
+      "hash": "sha256:09b581a7d0ee28e0bfeb5771cb245575aa7845586401428753c9fc6b84b9b014"
+    },
+    {
+      "name": "registries_ch",
+      "title": "Official Registries — CH",
+      "description": "Official corporate and tax registry metadata for CH.",
+      "path": "data/registries/ch.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1595,
+      "hash": "sha256:fad8787dee8908476379952056f981d6efd523d8e701217695c36a31c267ebdc"
+    },
+    {
+      "name": "registries_cl",
+      "title": "Official Registries — CL",
+      "description": "Official corporate and tax registry metadata for CL.",
+      "path": "data/registries/cl.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1370,
+      "hash": "sha256:521b1bf39f00548006998be6dffe0120090eddefb361c81a3342fca6ff404f5f"
+    },
+    {
+      "name": "registries_cn",
+      "title": "Official Registries — CN",
+      "description": "Official corporate and tax registry metadata for CN.",
+      "path": "data/registries/cn.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1740,
+      "hash": "sha256:bb364d9389ff6ec24a5ed32a1906dfa5d931b844361276a559e9055fffb3ef5c"
+    },
+    {
+      "name": "registries_co",
+      "title": "Official Registries — CO",
+      "description": "Official corporate and tax registry metadata for CO.",
+      "path": "data/registries/co.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1426,
+      "hash": "sha256:2dfd760a8ce022dd054f24edfced587721101cc70cea57f05950edf1745e154a"
+    },
+    {
+      "name": "registries_cr",
+      "title": "Official Registries — CR",
+      "description": "Official corporate and tax registry metadata for CR.",
+      "path": "data/registries/cr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1350,
+      "hash": "sha256:843411692832131a84e7061d8ecd3837b0d84c342bd39cd872e3a2cbfca298d2"
+    },
+    {
+      "name": "registries_cw",
+      "title": "Official Registries — CW",
+      "description": "Official corporate and tax registry metadata for CW.",
+      "path": "data/registries/cw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1382,
+      "hash": "sha256:a968b60a8cde91aab0fdc362e1b213b3c7ff868e6ee90043c35b1c7ef9ee2c1d"
+    },
+    {
+      "name": "registries_cy",
+      "title": "Official Registries — CY",
+      "description": "Official corporate and tax registry metadata for CY.",
+      "path": "data/registries/cy.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1672,
+      "hash": "sha256:ac55602e85b812f39d988e4a6a3f470ab6261b80ab9d892084e2356fcb7310f4"
+    },
+    {
+      "name": "registries_cz",
+      "title": "Official Registries — CZ",
+      "description": "Official corporate and tax registry metadata for CZ.",
+      "path": "data/registries/cz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1387,
+      "hash": "sha256:3df380b9ba168f2b170b7ad2b1dac44ce6821c8314cd4cfae41da66980d7c0db"
+    },
+    {
+      "name": "registries_de",
+      "title": "Official Registries — DE",
+      "description": "Official corporate and tax registry metadata for DE.",
+      "path": "data/registries/de.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 3,
+      "bytes": 5002,
+      "hash": "sha256:f609f7fdd95509a5efae67949e02f8b0449808d25306e457cc488ac88eaa322b"
+    },
+    {
+      "name": "registries_dk",
+      "title": "Official Registries — DK",
+      "description": "Official corporate and tax registry metadata for DK.",
+      "path": "data/registries/dk.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1661,
+      "hash": "sha256:9db1ee826e9af5e494f3d315d586947b41c90951fb8d136a26200d322c38e806"
+    },
+    {
+      "name": "registries_ee",
+      "title": "Official Registries — EE",
+      "description": "Official corporate and tax registry metadata for EE.",
+      "path": "data/registries/ee.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1446,
+      "hash": "sha256:ff606d6fba3649bb14b28d528bad640529f67e7fb573e55f2a9ab12d3ff58619"
+    },
+    {
+      "name": "registries_eg",
+      "title": "Official Registries — EG",
+      "description": "Official corporate and tax registry metadata for EG.",
+      "path": "data/registries/eg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1431,
+      "hash": "sha256:66eebe6ab3fef8e8d8ffaca8c6eacd51ee02047ddbc612e2f7fd67bdfac24861"
+    },
+    {
+      "name": "registries_es",
+      "title": "Official Registries — ES",
+      "description": "Official corporate and tax registry metadata for ES.",
+      "path": "data/registries/es.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1449,
+      "hash": "sha256:38084bd3eafbea0ed1e75a8b04db44441e498e16bcbd3d993bd365dc1e357dee"
+    },
+    {
+      "name": "registries_eu",
+      "title": "Official Registries — EU",
+      "description": "Official corporate and tax registry metadata for EU.",
+      "path": "data/registries/eu.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 3,
+      "bytes": 5249,
+      "hash": "sha256:e8f235bdbe693f2e4e50dd734d694eb04b7e0303f75115b832791c3fe0c89bb2"
+    },
+    {
+      "name": "registries_fi",
+      "title": "Official Registries — FI",
+      "description": "Official corporate and tax registry metadata for FI.",
+      "path": "data/registries/fi.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1487,
+      "hash": "sha256:e435eca469e427b18a0604149cd9b4e048b0ae6239c3d3c5467c04e8bf78aa69"
+    },
+    {
+      "name": "registries_fr",
+      "title": "Official Registries — FR",
+      "description": "Official corporate and tax registry metadata for FR.",
+      "path": "data/registries/fr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 2,
+      "bytes": 3495,
+      "hash": "sha256:35097be626dd2e1e9062a6a0184ea2f328d74533a9ce75aa66c949d32a20fca7"
+    },
+    {
+      "name": "registries_gb",
+      "title": "Official Registries — GB",
+      "description": "Official corporate and tax registry metadata for GB.",
+      "path": "data/registries/gb.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 2,
+      "bytes": 3125,
+      "hash": "sha256:81fb3ac9923ec392b8900ac00b9fe1a19f05c61f98cb98f399d51cde5265afff"
+    },
+    {
+      "name": "registries_gg",
+      "title": "Official Registries — GG",
+      "description": "Official corporate and tax registry metadata for GG.",
+      "path": "data/registries/gg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1291,
+      "hash": "sha256:cece9b583c7b3aa9ff14ddd2e9f99394e5f2283010dd9e76e50ab3f7b3466066"
+    },
+    {
+      "name": "registries_gi",
+      "title": "Official Registries — GI",
+      "description": "Official corporate and tax registry metadata for GI.",
+      "path": "data/registries/gi.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1344,
+      "hash": "sha256:21cc194bda6fa5d6557e7996a0c696d0d8184e4860da2ba3fc03da29d3cb79b4"
+    },
+    {
+      "name": "registries_gr",
+      "title": "Official Registries — GR",
+      "description": "Official corporate and tax registry metadata for GR.",
+      "path": "data/registries/gr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1389,
+      "hash": "sha256:879aae8220c9099fd91aefd837021776759d44352a1f260070f915bce7df455d"
+    },
+    {
+      "name": "registries_hk",
+      "title": "Official Registries — HK",
+      "description": "Official corporate and tax registry metadata for HK.",
+      "path": "data/registries/hk.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 2,
+      "bytes": 3500,
+      "hash": "sha256:b32b8630a4f585cf34320d9c3456da80889b8ec29c7d65ce0f55f08ac1a27742"
+    },
+    {
+      "name": "registries_hr",
+      "title": "Official Registries — HR",
+      "description": "Official corporate and tax registry metadata for HR.",
+      "path": "data/registries/hr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1509,
+      "hash": "sha256:11ff77a08d211fd081c4a4047b9b291fd2940ce015d34a03dc8905b041e756eb"
+    },
+    {
+      "name": "registries_hu",
+      "title": "Official Registries — HU",
+      "description": "Official corporate and tax registry metadata for HU.",
+      "path": "data/registries/hu.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1366,
+      "hash": "sha256:6523015c6a0e201c55ff65c9bc7e0b0b96b83657cf53680af87af02718df69ea"
+    },
+    {
+      "name": "registries_id",
+      "title": "Official Registries — ID",
+      "description": "Official corporate and tax registry metadata for ID.",
+      "path": "data/registries/id.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1375,
+      "hash": "sha256:ec34bde1eabea8d5f13d0a996b0e507ca62b766f1c8f4ea952718809c65751ed"
+    },
+    {
+      "name": "registries_ie",
+      "title": "Official Registries — IE",
+      "description": "Official corporate and tax registry metadata for IE.",
+      "path": "data/registries/ie.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1545,
+      "hash": "sha256:0b024ab14d69c575216848078adbd3a6639d25ab6addca45b83554d813ecf8f9"
+    },
+    {
+      "name": "registries_il",
+      "title": "Official Registries — IL",
+      "description": "Official corporate and tax registry metadata for IL.",
+      "path": "data/registries/il.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1502,
+      "hash": "sha256:94975fe07d3f703bde1e1b57ef852407dff772d513341ac52f6ef7b87f9c7a23"
+    },
+    {
+      "name": "registries_im",
+      "title": "Official Registries — IM",
+      "description": "Official corporate and tax registry metadata for IM.",
+      "path": "data/registries/im.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1344,
+      "hash": "sha256:995ab2cf70bea4cd3d3a43a81e794b1289f43347fb9b2b2dc6a030b3268c77a6"
+    },
+    {
+      "name": "registries_in",
+      "title": "Official Registries — IN",
+      "description": "Official corporate and tax registry metadata for IN.",
+      "path": "data/registries/in.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 2,
+      "bytes": 3144,
+      "hash": "sha256:c73c4d32aef971c3782cbca70677d4f30cbcea7963210cae039e4ef4b2be2cfd"
+    },
+    {
+      "name": "registries_is",
+      "title": "Official Registries — IS",
+      "description": "Official corporate and tax registry metadata for IS.",
+      "path": "data/registries/is.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1447,
+      "hash": "sha256:683dbdbc2b3e6c8df4b7996d373ecbcb121d89face7123aac653ec4b11f2132b"
+    },
+    {
+      "name": "registries_it",
+      "title": "Official Registries — IT",
+      "description": "Official corporate and tax registry metadata for IT.",
+      "path": "data/registries/it.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1426,
+      "hash": "sha256:f84066d7a43b749f058e3ce0120aabfd7fdf0e21b8a014907fbcd87fc95bb5e5"
+    },
+    {
+      "name": "registries_je",
+      "title": "Official Registries — JE",
+      "description": "Official corporate and tax registry metadata for JE.",
+      "path": "data/registries/je.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1362,
+      "hash": "sha256:e6fa8aa7d319d2eddce55094f1569b4bf7e042e721344e21064ef2d5678cb820"
+    },
+    {
+      "name": "registries_jp",
+      "title": "Official Registries — JP",
+      "description": "Official corporate and tax registry metadata for JP.",
+      "path": "data/registries/jp.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1723,
+      "hash": "sha256:018471300a7bff1427af8e076c095db1ec90c80893df63ab08df37c9c0178c25"
+    },
+    {
+      "name": "registries_ke",
+      "title": "Official Registries — KE",
+      "description": "Official corporate and tax registry metadata for KE.",
+      "path": "data/registries/ke.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 2,
+      "bytes": 2943,
+      "hash": "sha256:78e5dc584ade51f4febdca55f472504a4aa257c2f9d02ff3b6b0798f82d73b25"
+    },
+    {
+      "name": "registries_kh",
+      "title": "Official Registries — KH",
+      "description": "Official corporate and tax registry metadata for KH.",
+      "path": "data/registries/kh.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1388,
+      "hash": "sha256:443e6fdf3be001223eaad33e67f5f2171312a98af6a5f2312911a7a3d2b1d8bb"
+    },
+    {
+      "name": "registries_kr",
+      "title": "Official Registries — KR",
+      "description": "Official corporate and tax registry metadata for KR.",
+      "path": "data/registries/kr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 2,
+      "bytes": 3084,
+      "hash": "sha256:13225d92434ca5382142f9c3914135f56d94486cb303e995f0acff5d7710fb3e"
+    },
+    {
+      "name": "registries_kw",
+      "title": "Official Registries — KW",
+      "description": "Official corporate and tax registry metadata for KW.",
+      "path": "data/registries/kw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1371,
+      "hash": "sha256:994a131361013ac7e5ceec368d0635d76cf2fa1fb309b13e353ee4d96b42e899"
+    },
+    {
+      "name": "registries_ky",
+      "title": "Official Registries — KY",
+      "description": "Official corporate and tax registry metadata for KY.",
+      "path": "data/registries/ky.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1614,
+      "hash": "sha256:d7eaa99dd92f35aaef13b30139549061f8a90185111352e5127065a05a291138"
+    },
+    {
+      "name": "registries_kz",
+      "title": "Official Registries — KZ",
+      "description": "Official corporate and tax registry metadata for KZ.",
+      "path": "data/registries/kz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1437,
+      "hash": "sha256:dab8a0c790b49305c2cf5d7b26da4233f99fc93c7b75ff95b66672bcdc6aac80"
+    },
+    {
+      "name": "registries_la",
+      "title": "Official Registries — LA",
+      "description": "Official corporate and tax registry metadata for LA.",
+      "path": "data/registries/la.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1391,
+      "hash": "sha256:674c1a1497aa15ee3eb961953f38314d678b218578c22f1cf920c2263951976d"
+    },
+    {
+      "name": "registries_li",
+      "title": "Official Registries — LI",
+      "description": "Official corporate and tax registry metadata for LI.",
+      "path": "data/registries/li.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1387,
+      "hash": "sha256:073554b483544995dda445d2fc2cb059821edd22dcb7a999f061b1d4ab4b5dd6"
+    },
+    {
+      "name": "registries_lt",
+      "title": "Official Registries — LT",
+      "description": "Official corporate and tax registry metadata for LT.",
+      "path": "data/registries/lt.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1408,
+      "hash": "sha256:5f8437eecb657f64be4a24b5f9899807996265295dccfbaa8e46bb382d7a8275"
+    },
+    {
+      "name": "registries_lu",
+      "title": "Official Registries — LU",
+      "description": "Official corporate and tax registry metadata for LU.",
+      "path": "data/registries/lu.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1621,
+      "hash": "sha256:5421f8d450273268f391da4e5a4ed15c3aada96159420673efb12030bc0f9064"
+    },
+    {
+      "name": "registries_lv",
+      "title": "Official Registries — LV",
+      "description": "Official corporate and tax registry metadata for LV.",
+      "path": "data/registries/lv.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1365,
+      "hash": "sha256:82ffdd7bf004d3d83eb76c94c3db983ae4af42d019a1f1d4fd9d4c0900758c64"
+    },
+    {
+      "name": "registries_mc",
+      "title": "Official Registries — MC",
+      "description": "Official corporate and tax registry metadata for MC.",
+      "path": "data/registries/mc.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1371,
+      "hash": "sha256:497f14de3842af411fa92abe784ca34274e2d238389f78036b4216d53a4bf53e"
+    },
+    {
+      "name": "registries_mh",
+      "title": "Official Registries — MH",
+      "description": "Official corporate and tax registry metadata for MH.",
+      "path": "data/registries/mh.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1415,
+      "hash": "sha256:ee64f1459501e83234c22e2e0edf7ac3990f8d2b05a6ed50253eaeb61598796a"
+    },
+    {
+      "name": "registries_mm",
+      "title": "Official Registries — MM",
+      "description": "Official corporate and tax registry metadata for MM.",
+      "path": "data/registries/mm.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1395,
+      "hash": "sha256:a33408a9793ada0eadd3a52e9c86289dfe9ae2d362165ce8ecc00f632b14ddfa"
+    },
+    {
+      "name": "registries_mo",
+      "title": "Official Registries — MO",
+      "description": "Official corporate and tax registry metadata for MO.",
+      "path": "data/registries/mo.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1636,
+      "hash": "sha256:0ecb4f31a4d84ec0533334ac6bcc2ae0b4471a998da2d012b364d7a9f45452dc"
+    },
+    {
+      "name": "registries_mt",
+      "title": "Official Registries — MT",
+      "description": "Official corporate and tax registry metadata for MT.",
+      "path": "data/registries/mt.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1556,
+      "hash": "sha256:9e7e9a5cc688566bffc099c879f1312f573c0dbbf054ab189ab52b8c4d1c52f9"
+    },
+    {
+      "name": "registries_mu",
+      "title": "Official Registries — MU",
+      "description": "Official corporate and tax registry metadata for MU.",
+      "path": "data/registries/mu.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1407,
+      "hash": "sha256:0ea4e8ce535f08ea35475c86e46805b512776f187372579365d2ab59568c2e40"
+    },
+    {
+      "name": "registries_mx",
+      "title": "Official Registries — MX",
+      "description": "Official corporate and tax registry metadata for MX.",
+      "path": "data/registries/mx.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 2,
+      "bytes": 2892,
+      "hash": "sha256:b797e7a93d28211ecadf88cea3ffbe6787af54c2c1df8f9fdf24f02afaa212c1"
+    },
+    {
+      "name": "registries_my",
+      "title": "Official Registries — MY",
+      "description": "Official corporate and tax registry metadata for MY.",
+      "path": "data/registries/my.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1398,
+      "hash": "sha256:e1342c8de9d589968c83159e4072526b9ea128fc0ff09325460a8c6023061e6c"
+    },
+    {
+      "name": "registries_ng",
+      "title": "Official Registries — NG",
+      "description": "Official corporate and tax registry metadata for NG.",
+      "path": "data/registries/ng.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 2,
+      "bytes": 3062,
+      "hash": "sha256:9eae2aaf5f7cfdce2c808a6fcfd9ee5afdd06f389433ed9aff6131a1c0204773"
+    },
+    {
+      "name": "registries_nl",
+      "title": "Official Registries — NL",
+      "description": "Official corporate and tax registry metadata for NL.",
+      "path": "data/registries/nl.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1526,
+      "hash": "sha256:50055b9b2f15de3c382edb1341a16b7f97dba814c40ce1b8175914f35ad05eb0"
+    },
+    {
+      "name": "registries_no",
+      "title": "Official Registries — NO",
+      "description": "Official corporate and tax registry metadata for NO.",
+      "path": "data/registries/no.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1483,
+      "hash": "sha256:fa4170bc5a45edc8d0c36ea7ee76f518f114a3755d84878c297a9a8e7640cf67"
+    },
+    {
+      "name": "registries_nz",
+      "title": "Official Registries — NZ",
+      "description": "Official corporate and tax registry metadata for NZ.",
+      "path": "data/registries/nz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1596,
+      "hash": "sha256:81ae92f780f9f5153dd3fb85094e1d3e0108efe07b3b1831c691773367bd68ac"
+    },
+    {
+      "name": "registries_om",
+      "title": "Official Registries — OM",
+      "description": "Official corporate and tax registry metadata for OM.",
+      "path": "data/registries/om.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1428,
+      "hash": "sha256:a50639b895c881def1338020b3b7c6a9dd9ccd83a04e54b33da2b98497e71bcf"
+    },
+    {
+      "name": "registries_pa",
+      "title": "Official Registries — PA",
+      "description": "Official corporate and tax registry metadata for PA.",
+      "path": "data/registries/pa.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 2,
+      "bytes": 2906,
+      "hash": "sha256:f23d0c6315f3930c0a5bc9284ca282ee1891afcf94ee9b191633b467e3689e70"
+    },
+    {
+      "name": "registries_pe",
+      "title": "Official Registries — PE",
+      "description": "Official corporate and tax registry metadata for PE.",
+      "path": "data/registries/pe.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1344,
+      "hash": "sha256:a9898ec1db6471d9b661b8287b5f8d47e19c0861284d143f57866763af8a02b3"
+    },
+    {
+      "name": "registries_ph",
+      "title": "Official Registries — PH",
+      "description": "Official corporate and tax registry metadata for PH.",
+      "path": "data/registries/ph.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1422,
+      "hash": "sha256:629728d6e578389c323c9362e2b3f8bb308da9735e418ca658eda0a6826ee63e"
+    },
+    {
+      "name": "registries_pl",
+      "title": "Official Registries — PL",
+      "description": "Official corporate and tax registry metadata for PL.",
+      "path": "data/registries/pl.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 2,
+      "bytes": 3246,
+      "hash": "sha256:1c4df10e61fe69099b75e6905c5577fb2816669ab875403ecae70bf35cc73d4d"
+    },
+    {
+      "name": "registries_pt",
+      "title": "Official Registries — PT",
+      "description": "Official corporate and tax registry metadata for PT.",
+      "path": "data/registries/pt.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1415,
+      "hash": "sha256:fb5161b86b4242da19ae366802b911ca29bae978de9fd32d304948e9574313a6"
+    },
+    {
+      "name": "registries_qa",
+      "title": "Official Registries — QA",
+      "description": "Official corporate and tax registry metadata for QA.",
+      "path": "data/registries/qa.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1371,
+      "hash": "sha256:4b8a17f2c049acbb6b80ee7f436f02b23252c731f95fb2aac941209ceaf1123a"
+    },
+    {
+      "name": "registries_ro",
+      "title": "Official Registries — RO",
+      "description": "Official corporate and tax registry metadata for RO.",
+      "path": "data/registries/ro.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1440,
+      "hash": "sha256:cc55fe7c1ac71de564b02de8305d959418430805e492bb0df97be703bb3cd6b0"
+    },
+    {
+      "name": "registries_ru",
+      "title": "Official Registries — RU",
+      "description": "Official corporate and tax registry metadata for RU.",
+      "path": "data/registries/ru.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1399,
+      "hash": "sha256:6c754a8c4835e031727a197bd8af50f049f7856fdd994a05301577b1b5b9cc9a"
+    },
+    {
+      "name": "registries_sa",
+      "title": "Official Registries — SA",
+      "description": "Official corporate and tax registry metadata for SA.",
+      "path": "data/registries/sa.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 2,
+      "bytes": 2898,
+      "hash": "sha256:6979052415280627f6ffb66ca563e46198bac0b6a9bcda0cd46c9718b6e3d30b"
+    },
+    {
+      "name": "registries_sc",
+      "title": "Official Registries — SC",
+      "description": "Official corporate and tax registry metadata for SC.",
+      "path": "data/registries/sc.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1370,
+      "hash": "sha256:d1be44898f3459ed9ba9f7188936f6841030581e7645b74bcafb76b3d8290bbb"
+    },
+    {
+      "name": "registries_se",
+      "title": "Official Registries — SE",
+      "description": "Official corporate and tax registry metadata for SE.",
+      "path": "data/registries/se.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1417,
+      "hash": "sha256:2d7a6a2786ceb03c2d5c22d95a38e7c2a4a01db753f1673821fa5c43fa1e50ed"
+    },
+    {
+      "name": "registries_sg",
+      "title": "Official Registries — SG",
+      "description": "Official corporate and tax registry metadata for SG.",
+      "path": "data/registries/sg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1634,
+      "hash": "sha256:2de211a8ce03bc593e56649fdb7681dc7f5ce9fc9a267bd87262e02c6f1c8cfb"
+    },
+    {
+      "name": "registries_si",
+      "title": "Official Registries — SI",
+      "description": "Official corporate and tax registry metadata for SI.",
+      "path": "data/registries/si.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1427,
+      "hash": "sha256:7ee6dfcf542319accdb171a28e8c698d7bd8695a7af82a8a88cc7f0d9cac2cc6"
+    },
+    {
+      "name": "registries_sk",
+      "title": "Official Registries — SK",
+      "description": "Official corporate and tax registry metadata for SK.",
+      "path": "data/registries/sk.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1539,
+      "hash": "sha256:cbf49b63225540e7845503a885ccd643320faf4de47f6c73576027183573016b"
+    },
+    {
+      "name": "registries_th",
+      "title": "Official Registries — TH",
+      "description": "Official corporate and tax registry metadata for TH.",
+      "path": "data/registries/th.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1434,
+      "hash": "sha256:f8a8467b7ac88f427e6558605bbf0b5ce2e2fea2459b6764cdbe7864d04e2dff"
+    },
+    {
+      "name": "registries_tr",
+      "title": "Official Registries — TR",
+      "description": "Official corporate and tax registry metadata for TR.",
+      "path": "data/registries/tr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1354,
+      "hash": "sha256:55977cfd590d2636a68ba250430d3bbd992380e4b80d6c210ac0708a08c9c716"
+    },
+    {
+      "name": "registries_tw",
+      "title": "Official Registries — TW",
+      "description": "Official corporate and tax registry metadata for TW.",
+      "path": "data/registries/tw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1708,
+      "hash": "sha256:6518b932d318362c01d58a88e86298a167718be3a1c58b0e2d4ec999071a0e1d"
+    },
+    {
+      "name": "registries_ua",
+      "title": "Official Registries — UA",
+      "description": "Official corporate and tax registry metadata for UA.",
+      "path": "data/registries/ua.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1379,
+      "hash": "sha256:7f2d6b39ca1fb88911de0a98caacced79fbc8fb775479e1c494d43baac77bc07"
+    },
+    {
+      "name": "registries_us",
+      "title": "Official Registries — US",
+      "description": "Official corporate and tax registry metadata for US.",
+      "path": "data/registries/us.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1754,
+      "hash": "sha256:08adeb4fe12bd66985480f1e55b7588a953e3ce438c35afe7e0ca30f3cda154f"
+    },
+    {
+      "name": "registries_us_ca",
+      "title": "Official Registries — US-CA",
+      "description": "Official corporate and tax registry metadata for US-CA.",
+      "path": "data/registries/us_ca.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1677,
+      "hash": "sha256:9539e59dabeeee4f5d8401d9723479d99ddb550ac89d129e92f312e05b7e18da"
+    },
+    {
+      "name": "registries_us_de",
+      "title": "Official Registries — US-DE",
+      "description": "Official corporate and tax registry metadata for US-DE.",
+      "path": "data/registries/us_de.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1771,
+      "hash": "sha256:8fb3819bf283b97588ba0badf23ad10c7014cfddc120735aa98f1fd52addbd0d"
+    },
+    {
+      "name": "registries_us_ny",
+      "title": "Official Registries — US-NY",
+      "description": "Official corporate and tax registry metadata for US-NY.",
+      "path": "data/registries/us_ny.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1685,
+      "hash": "sha256:79e608f8af27c14ba7860189448d2cef42982c270513e35bad6673c6e0d878b3"
+    },
+    {
+      "name": "registries_us_wy",
+      "title": "Official Registries — US-WY",
+      "description": "Official corporate and tax registry metadata for US-WY.",
+      "path": "data/registries/us_wy.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1648,
+      "hash": "sha256:43a25035f9a35fbf247071a3842f1ea434fabebb1dadd0d899198f243bdcbcfa"
+    },
+    {
+      "name": "registries_uy",
+      "title": "Official Registries — UY",
+      "description": "Official corporate and tax registry metadata for UY.",
+      "path": "data/registries/uy.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1383,
+      "hash": "sha256:6a004f8ce60e8339ad783dfd23d836816ddd8dba2eb2302397e7421bad5b4c33"
+    },
+    {
+      "name": "registries_vg",
+      "title": "Official Registries — VG",
+      "description": "Official corporate and tax registry metadata for VG.",
+      "path": "data/registries/vg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1476,
+      "hash": "sha256:0faa9abcedc32ad20a68089ff010dbb38d55d14f2ca5f979ef1736874bcf6945"
+    },
+    {
+      "name": "registries_vn",
+      "title": "Official Registries — VN",
+      "description": "Official corporate and tax registry metadata for VN.",
+      "path": "data/registries/vn.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1460,
+      "hash": "sha256:245be8b2aa0de96ea8e165e7f06f81f8973a0b6f91b946fb16f7b035cefe71d3"
+    },
+    {
+      "name": "registries_za",
+      "title": "Official Registries — ZA",
+      "description": "Official corporate and tax registry metadata for ZA.",
+      "path": "data/registries/za.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/official_registries.schema.json",
+      "rowCount": 1,
+      "bytes": 1407,
+      "hash": "sha256:9750fe9a741f51c844a0d3013eb84c8d06a410cf5ef2911dbc446747e01956b1"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "identifier_id": "EG-ETA-RIN",
+    "jurisdiction_code": "EG",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "ETA Tax Registration Number (RIN)",
+    "official_name_local": "ETA Tax Registration Number (RIN)",
+    "official_name_zh_cn": "埃及税务登记号（RIN）",
+    "official_name_zh_hk": "埃及稅務登記編號（RIN）",
+    "abbreviation": "ETA",
+    "issuing_authority_en": "Egyptian Tax Authority (ETA)",
+    "issuing_authority_zh_cn": "埃及税务局（ETA）",
+    "issuing_authority_zh_hk": "埃及稅務局（ETA）",
+    "format_description": "9 numeric digits",
+    "regex_pattern": "^\\d{9}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 9,
+    "length_max": 9,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "123456789"
+    ],
+    "invalid_examples": [
+      "INVALID"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": null,
+    "legal_basis": "Unified Tax Procedures Law No. 206 of 2020 (Egypt)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://eta.gov.eg/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

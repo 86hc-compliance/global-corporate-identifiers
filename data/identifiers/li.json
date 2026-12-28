@@ -1,0 +1,80 @@
+[
+  {
+    "identifier_id": "LI-FL",
+    "jurisdiction_code": "LI",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "FL Commercial Register Number (Firmennummer)",
+    "official_name_local": "Firmennummer (FL)",
+    "official_name_zh_cn": "列支敦士登商业登记编号（FL）",
+    "official_name_zh_hk": "列支敦士登商業登記編號（FL）",
+    "abbreviation": "FL",
+    "issuing_authority_en": "Office of Justice (Liechtenstein)",
+    "issuing_authority_zh_cn": "列支敦士登司法局",
+    "issuing_authority_zh_hk": "列支敦士登司法局",
+    "format_description": "FL-XXXX.XXX.XXX-X format",
+    "regex_pattern": "^FL-?\\d{4}\\.?\\d{3}\\.?\\d{3}-?\\d$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 13,
+    "length_max": 17,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "FL-0001.234.567-8"
+    ],
+    "invalid_examples": [
+      "!INVALID"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": "FL Commercial Register number identifies corporate registration; use PEID (LI-PEID) as the Liechtenstein Tax Identification Number on W-8BEN-E Line 9b.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "LI-HR",
+    "legal_basis": "Persons and Companies Act (PGR)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.handelsregister.li/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "LI-PEID",
+    "jurisdiction_code": "LI",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "Liechtenstein Person Identification Number (PEID)",
+    "official_name_local": "Personenidentifikationsnummer (PEID)",
+    "official_name_zh_cn": "列支敦士登个人／法人税务识别号（PEID）",
+    "official_name_zh_hk": "列支敦士登個人／法團稅務識別編號（PEID）",
+    "abbreviation": "PEID",
+    "issuing_authority_en": "Fiscal Authority (Steuerverwaltung), Liechtenstein",
+    "issuing_authority_zh_cn": "列支敦士登税务局（Steuerverwaltung）",
+    "issuing_authority_zh_hk": "列支敦士登稅務局（Steuerverwaltung）",
+    "format_description": "4 to 12 numeric digits (leading zeros dropped) assigned via Central Person Register.",
+    "regex_pattern": "^\\d{4,12}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 4,
+    "length_max": 12,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "1234567",
+      "123456789"
+    ],
+    "invalid_examples": [
+      "12",
+      "FL-0001.234.567-8"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": "Primary tax identification number for Liechtenstein entities under OECD AEOI/CRS and IRS Form W-8BEN-E Line 9b.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": null,
+    "legal_basis": "Tax Act (Steuergesetz, Liechtenstein)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.llv.li/en/national-administration/fiscal-authority",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Confidential master taxpayer ID; distinct from public FL commercial register number (LI-FL)."
+  }
+]

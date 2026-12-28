@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "GR-GEMI",
+    "jurisdiction_code": "GR",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "General Commercial Registry (GEMI)",
+    "registry_name_local": "Γ.Ε.ΜΗ.",
+    "registry_name_zh_cn": "希腊总商业登记册（GEMI）",
+    "registry_name_zh_hk": "希臘總商業登記冊（GEMI）",
+    "governing_authority_en": "General Commercial Registry (Greece)",
+    "governing_authority_zh_cn": "希腊总商业登记册（GEMI）",
+    "governing_authority_zh_hk": "希臘總商業登記冊（GEMI）",
+    "search_url": "https://www.businessportal.gr",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "el",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "free_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "free_public",
+    "legal_basis": "Law 4919/2022 (Greece)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.businessportal.gr",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

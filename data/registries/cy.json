@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "CY-DRCOR",
+    "jurisdiction_code": "CY",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Cyprus Registrar of Companies Search Portal",
+    "registry_name_local": "Τμήμα Εφόρου Εταιρειών",
+    "registry_name_zh_cn": "塞浦路斯公司注册处门户",
+    "registry_name_zh_hk": "塞浦路斯公司註冊處門戶",
+    "governing_authority_en": "Department of Registrar of Companies and Intellectual Property",
+    "governing_authority_zh_cn": "塞浦路斯公司注册与知识产权处",
+    "governing_authority_zh_hk": "塞浦路斯公司註冊及知識產權處",
+    "search_url": "https://www.companies.gov.cy",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "el",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "paid_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "paid_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "paid_public",
+    "legal_basis": "Companies Law (Cap. 113, Cyprus)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.companies.gov.cy",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Basic name/status/HE number free online; directors, shareholders, registered office & annual returns via paid electronic profile; UBO Register restricted to competent authorities and legitimate interest."
+  }
+]

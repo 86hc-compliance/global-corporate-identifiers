@@ -1,0 +1,73 @@
+{
+  "name": "global-corporate-identifiers",
+  "version": "1.0.0",
+  "category": "Finance",
+  "update_frequency": "Quarterly and upon major statutory identifier or registry transition",
+  "licence": "CC-BY-4.0 (compatible with DATA.GOV.HK Terms and Conditions of Use)",
+  "pdpo_cap486_zero_pii": true,
+  "encoding": "UTF-8 (no BOM), RFC 4180 single-header CSV, ISO/IEC 10646 / HKSCS compatible documentation",
+  "spatial_coverage": "Hong Kong SAR, China (Cap. 310 & Cap. 622 UBI) and 255 additional ISO 3166 jurisdictions / sub-jurisdictions (100 covered in v1.0.0)",
+  "provider": {
+    "name_en": "HC BUSINESS LIMITED (86HC Research)",
+    "name_zh_hk": "恒誠商務有限公司（86HC Research）",
+    "cr_no": "2442486",
+    "brn": "66820292",
+    "tcsp_licence": "TC006431",
+    "wikidata": "Q141959265",
+    "contact_email": "service@86hc.com"
+  },
+  "title": {
+    "en": "Global Corporate Identifiers, TINs & Official Free Registry Directory (ISO 3166 × KYB)",
+    "zh_hk": "全球法團註冊編號、稅號 TIN 與官方免費查冊規範庫（ISO 3166 × KYB）",
+    "zh_cn": "全球法团注册号、税号 TIN 与官方免费查册规范库（ISO 3166 × KYB）"
+  },
+  "notes": {
+    "en": "Normalized open reference dataset of company registration numbers, corporate TINs (IRS Form W-8BEN-E FTIN), VAT/GST IDs, unified identifiers, 37 verified checksum algorithms, and 117 official registry portals with an 8-field 5-value transparency matrix across 100 major global, financial, and offshore jurisdictions (100% G20, EU27, OECD, ASEAN, GCC; 256 ISO 3166 master rows). Zero personal data (PDPO, Cap. 486 compliant).",
+    "zh_hk": "結構化開放法團識別碼及查冊規範數據集，涵蓋 100 個全球主要商業、金融及離岸法域（100% G20、歐盟 27 國、OECD、東盟及海合會；主表共 256 行 ISO 3166 法域及子法域）之公司註冊編號、企業稅號（W-8BEN-E FTIN）、增值稅編號、統一識別碼、37 套已核驗校驗位算法及 117 個官方登記冊透明度矩陣。嚴格不含任何個人資料（符合香港第486章規定）。",
+    "zh_cn": "结构化开放法团识别码与查册规范数据集，覆盖 100 个全球主要商业、金融与离岸法域（100% G20、欧盟 27 国、OECD、东盟及海合会；主表共 256 行 ISO 3166 法域及子法域）的公司注册编号、企业税号（W-8BEN-E FTIN）、增值税号、统一识别码、37 套已核验校验位算法与 117 个官方登记册透明度矩阵。严格不含任何自然人 PII（符合香港第486章）。"
+  },
+  "identifiers": {
+    "github_url": "https://github.com/86hc-compliance/global-corporate-identifiers",
+    "zenodo_concept_doi": null,
+    "zenodo_doi_status": "pending_v1_0_0_archival_minting",
+    "planned_portal_url": "https://www.86hc.com/en/open-data"
+  },
+  "resources": [
+    {
+      "name": "jurisdictions.csv",
+      "format": "CSV",
+      "planned_url": "https://www.86hc.com/open-data/global-corporate-identifiers/latest/jurisdictions.csv",
+      "description_en": "Master table of 249 ISO 3166-1 jurisdictions plus 7 sub-jurisdictions and EU layer (256 rows)."
+    },
+    {
+      "name": "corporate_identifiers.csv",
+      "format": "CSV",
+      "planned_url": "https://www.86hc.com/open-data/global-corporate-identifiers/latest/corporate_identifiers.csv",
+      "description_en": "Compiled identifier formats, checksum identifiers, synthetic examples, transitions, and W-8BEN-E guidance."
+    },
+    {
+      "name": "official_registries.csv",
+      "format": "CSV",
+      "planned_url": "https://www.86hc.com/open-data/global-corporate-identifiers/latest/official_registries.csv",
+      "description_en": "Official government registry search URLs, Open API docs, and 8-field 5-value transparency matrix."
+    },
+    {
+      "name": "kyb_jurisdiction_profiles.csv",
+      "format": "CSV",
+      "planned_url": "https://www.86hc.com/open-data/global-corporate-identifiers/latest/kyb_jurisdiction_profiles.csv",
+      "description_en": "One-row-per-covered-jurisdiction KYB quick-reference summary (100 rows)."
+    },
+    {
+      "name": "corporate_identifiers_full.json",
+      "format": "JSON",
+      "planned_url": "https://www.86hc.com/open-data/global-corporate-identifiers/latest/corporate_identifiers_full.json",
+      "description_en": "Merged JSON bundle containing all 3 tables and coverage metadata."
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "format": "TXT",
+      "planned_url": "https://www.86hc.com/open-data/global-corporate-identifiers/latest/SHA256SUMS.txt",
+      "description_en": "SHA-256 integrity manifest for all compiled artifacts."
+    }
+  ]
+}

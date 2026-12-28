@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "US-NY-FILE-NO",
+    "jurisdiction_code": "US-NY",
+    "identifier_category": "company_registration_number",
+    "status": "active",
+    "official_name_en": "US-NY State Entity / File Number",
+    "official_name_local": "State Filing ID",
+    "official_name_zh_cn": "美国纽约州企业注册档案号",
+    "official_name_zh_hk": "美國紐約州企業註冊檔案編號",
+    "abbreviation": "File No.",
+    "issuing_authority_en": "New York Department of State, Division of Corporations",
+    "issuing_authority_zh_cn": "美国纽约州国务院公司部",
+    "issuing_authority_zh_hk": "美國紐約州國務院公司部",
+    "format_description": "Numeric DOS ID (5–8 digits)",
+    "regex_pattern": "^\\d{5,8}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 5,
+    "length_max": 8,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "1234567"
+    ],
+    "invalid_examples": [
+      "1234",
+      "NY12345"
+    ],
+    "w8bene_line9b_status": "do_not_use_not_ftin",
+    "w8bene_guidance": "State filing numbers are NOT federal TINs. US domestic entities use federal EIN on IRS Form W-9.",
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "US-NY-SOS",
+    "legal_basis": "NY Business Corporation Law / LLC Law",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://apps.dos.ny.gov/publicInquiry/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

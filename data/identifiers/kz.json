@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "KZ-BIN",
+    "jurisdiction_code": "KZ",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Business Identification Number (BIN)",
+    "official_name_local": "Business Identification Number (BIN)",
+    "official_name_zh_cn": "哈萨克斯坦商业识别号（BIN）",
+    "official_name_zh_hk": "哈薩克斯坦商業識別編號（BIN）",
+    "abbreviation": "BIN",
+    "issuing_authority_en": "State Revenue Committee / Ministry of Justice (Kazakhstan)",
+    "issuing_authority_zh_cn": "哈萨克斯坦国家税务委员会／司法部",
+    "issuing_authority_zh_hk": "哈薩克斯坦國家稅務委員會／司法部",
+    "format_description": "12 numeric digits",
+    "regex_pattern": "^\\d{12}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 12,
+    "length_max": 12,
+    "checksum_algorithm": "kz_bin_mod11",
+    "checksum_spec_notes": "Two-pass mod-11 on first 11 digits: weights 1..11; if remainder=10 retry with weights (3..11,1,2).",
+    "synthetic_examples": [
+      "200140012345"
+    ],
+    "invalid_examples": [
+      "200140012346",
+      "20014001234"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "KZ-EGOV",
+    "legal_basis": "Law on State Registration of Legal Entities",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://egov.kz",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

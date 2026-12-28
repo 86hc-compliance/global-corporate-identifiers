@@ -1,0 +1,40 @@
+[
+  {
+    "identifier_id": "UY-RUT",
+    "jurisdiction_code": "UY",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "RUT (Registro Único Tributario)",
+    "official_name_local": "RUT (Registro Único Tributario)",
+    "official_name_zh_cn": "乌拉圭统一税务登记号（RUT）",
+    "official_name_zh_hk": "烏拉圭統一稅務登記編號（RUT）",
+    "abbreviation": "RUT",
+    "issuing_authority_en": "Dirección General Impositiva (DGI)",
+    "issuing_authority_zh_cn": "乌拉圭税务总局（DGI）",
+    "issuing_authority_zh_hk": "烏拉圭稅務總局（DGI）",
+    "format_description": "12 numeric digits",
+    "regex_pattern": "^\\d{12}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 12,
+    "length_max": 12,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "211234560012"
+    ],
+    "invalid_examples": [
+      "INVALID"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "UY-DGI",
+    "legal_basis": "Código Tributario (Uruguay)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.gub.uy/direccion-general-impositiva",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

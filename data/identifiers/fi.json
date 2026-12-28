@@ -1,0 +1,79 @@
+[
+  {
+    "identifier_id": "FI-TIN",
+    "jurisdiction_code": "FI",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Business ID (Y-tunnus)",
+    "official_name_local": "Y-tunnus",
+    "official_name_zh_cn": "芬兰企业编号（Y-tunnus）",
+    "official_name_zh_hk": "芬蘭企業編號（Y-tunnus）",
+    "abbreviation": "Y-tunnus",
+    "issuing_authority_en": "PRH & Finnish Tax Administration",
+    "issuing_authority_zh_cn": "芬兰专利与注册局（PRH）及税务局（Vero）",
+    "issuing_authority_zh_hk": "芬蘭專利及註冊局（PRH）及稅務局（Vero）",
+    "format_description": "7 digits + hyphen + mod-11 check digit",
+    "regex_pattern": "^\\d{8}$",
+    "input_normalization": "strip_separators_upper",
+    "length_min": 8,
+    "length_max": 8,
+    "checksum_algorithm": "fi_ytunnus_mod11",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "1234567-1"
+    ],
+    "invalid_examples": [
+      "1234567-0"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "FI-YTJ",
+    "legal_basis": "Business Information Act (244/2001)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.ytj.fi",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "FI-VAT",
+    "jurisdiction_code": "FI",
+    "identifier_category": "vat_gst",
+    "status": "active",
+    "official_name_en": "FI EU VAT Identification Number",
+    "official_name_local": "VAT ID",
+    "official_name_zh_cn": "芬兰欧盟增值税号（VAT）",
+    "official_name_zh_hk": "芬蘭歐盟增值稅編號（VAT）",
+    "abbreviation": "VAT",
+    "issuing_authority_en": "Finnish Tax Administration (Vero)",
+    "issuing_authority_zh_cn": "芬兰税务局（Vero）",
+    "issuing_authority_zh_hk": "芬蘭稅務局（Vero）",
+    "format_description": "EU VAT format (FI)",
+    "regex_pattern": "^FI\\d{8}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 10,
+    "length_max": 10,
+    "checksum_algorithm": "fi_ytunnus_mod11",
+    "checksum_spec_notes": "Mod-11 checksum on 8-digit Y-tunnus core after stripping FI prefix.",
+    "synthetic_examples": [
+      "FI12345671"
+    ],
+    "invalid_examples": [
+      "FI12345672",
+      "FI1234567"
+    ],
+    "w8bene_line9b_status": "not_applicable_indirect_tax",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "EU-VIES",
+    "legal_basis": "EU VAT Directive 2006/112/EC",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://ec.europa.eu/taxation_customs/vies/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

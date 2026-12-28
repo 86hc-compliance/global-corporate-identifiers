@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "UY-DGI",
+    "jurisdiction_code": "UY",
+    "registry_scope": "tax_tin_verification",
+    "registry_name_en": "Uruguay DGI Taxpayer Consultation",
+    "registry_name_local": "DGI",
+    "registry_name_zh_cn": "乌拉圭税务总局（DGI）RUT 查询",
+    "registry_name_zh_hk": "烏拉圭稅務總局（DGI）RUT 查詢",
+    "governing_authority_en": "Dirección General Impositiva (DGI)",
+    "governing_authority_zh_cn": "乌拉圭税务总局（DGI）",
+    "governing_authority_zh_hk": "烏拉圭稅務總局（DGI）",
+    "search_url": "https://www.gub.uy/direccion-general-impositiva",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "es"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "non_public",
+    "pub_directors": "non_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Código Tributario (Uruguay)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.gub.uy/direccion-general-impositiva",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

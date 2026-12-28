@@ -1,0 +1,38 @@
+[
+  {
+    "registry_id": "LU-LBR",
+    "jurisdiction_code": "LU",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Luxembourg Business Registers (RCS & RBE)",
+    "registry_name_local": "Registre de Commerce et des Sociétés (LBR)",
+    "registry_name_zh_cn": "卢森堡商业登记册（RCS/LBR）",
+    "registry_name_zh_hk": "盧森堡商業登記冊（RCS/LBR）",
+    "governing_authority_en": "Luxembourg Business Registers (GIE)",
+    "governing_authority_zh_cn": "卢森堡商业登记处（LBR）",
+    "governing_authority_zh_hk": "盧森堡商業登記處（LBR）",
+    "search_url": "https://www.lbr.lu",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "fr",
+      "en",
+      "de"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "paid_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "paid_public",
+    "legal_basis": "Law of 19 December 2002 (RCS); Law of 13 January 2019 (RBE)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.lbr.lu",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Free RCS basic search and RESA publications; RBE (beneficial ownership) public access restricted to legitimate interest following landmark CJEU judgment C-37/20 & C-601/20."
+  }
+]

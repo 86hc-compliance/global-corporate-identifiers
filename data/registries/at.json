@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "AT-FIRMENBUCH",
+    "jurisdiction_code": "AT",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "JustizOnline Firmenbuch",
+    "registry_name_local": "Firmenbuch",
+    "registry_name_zh_cn": "奥地利商业登记册（Firmenbuch）",
+    "registry_name_zh_hk": "奧地利商業登記冊（Firmenbuch）",
+    "governing_authority_en": "Federal Ministry of Justice (Austria)",
+    "governing_authority_zh_cn": "奥地利联邦司法部",
+    "governing_authority_zh_hk": "奧地利聯邦司法部",
+    "search_url": "https://justizonline.gv.at/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "de",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "paid_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "paid_public",
+    "legal_basis": "Unternehmensgesetzbuch (UGB) / FBG",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://justizonline.gv.at/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

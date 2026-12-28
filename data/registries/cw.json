@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "CW-KVK",
+    "jurisdiction_code": "CW",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Curaçao Chamber of Commerce & Industry (KvK)",
+    "registry_name_local": "KvK Curaçao",
+    "registry_name_zh_cn": "库拉索工商会商业登记册",
+    "registry_name_zh_hk": "庫拉索工商會商業登記冊",
+    "governing_authority_en": "Curaçao Chamber of Commerce & Industry",
+    "governing_authority_zh_cn": "库拉索工商会（KvK）",
+    "governing_authority_zh_hk": "庫拉索工商會（KvK）",
+    "search_url": "https://www.curacao-chamber.com/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en",
+      "nl"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Commercial Register Ordinance (Curaçao)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.curacao-chamber.com/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

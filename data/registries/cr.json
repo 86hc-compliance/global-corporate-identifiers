@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "CR-RN",
+    "jurisdiction_code": "CR",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "Registro Nacional (Costa Rica)",
+    "registry_name_local": "Registro Nacional",
+    "registry_name_zh_cn": "哥斯达黎加国家登记处",
+    "registry_name_zh_hk": "哥斯達黎加國家登記處",
+    "governing_authority_en": "Registro Nacional de Costa Rica",
+    "governing_authority_zh_cn": "哥斯达黎加国家登记处",
+    "governing_authority_zh_hk": "哥斯達黎加國家登記處",
+    "search_url": "https://www.rnpdigital.com",
+    "api_docs_url": null,
+    "access_mode": "web_search_with_login",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": true,
+    "languages_supported": [
+      "es"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Código de Comercio (Law No. 3284)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.rnpdigital.com",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "PE-RUC",
+    "jurisdiction_code": "PE",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "RUC (Registro Único de Contribuyentes)",
+    "official_name_local": "RUC (Registro Único de Contribuyentes)",
+    "official_name_zh_cn": "秘鲁统一纳税人登记号（RUC）",
+    "official_name_zh_hk": "秘魯統一納稅人登記編號（RUC）",
+    "abbreviation": "RUC",
+    "issuing_authority_en": "SUNAT (Peru)",
+    "issuing_authority_zh_cn": "秘鲁国家税务与海关管理局（SUNAT）",
+    "issuing_authority_zh_hk": "秘魯國家稅務及海關管理局（SUNAT）",
+    "format_description": "11 numeric digits (20-prefix for legal entities)",
+    "regex_pattern": "^(?:10|15|17|20)\\d{9}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 11,
+    "length_max": 11,
+    "checksum_algorithm": "pe_ruc_mod11",
+    "checksum_spec_notes": "SUNAT 11-digit RUC mod-11 with weights (5,4,3,2,7,6,5,4,3,2); diff=11→0, diff=10→1.",
+    "synthetic_examples": [
+      "20123456786"
+    ],
+    "invalid_examples": [
+      "20123456787",
+      "99123456789"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "PE-SUNAT",
+    "legal_basis": "Código Tributario (Peru)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.sunat.gob.pe",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

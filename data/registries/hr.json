@@ -1,0 +1,37 @@
+[
+  {
+    "registry_id": "HR-SUDREG",
+    "jurisdiction_code": "HR",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "Croatian Court Register (Sudski Registar)",
+    "registry_name_local": "Sudski registar",
+    "registry_name_zh_cn": "克罗地亚法院商业登记册",
+    "registry_name_zh_hk": "克羅地亞法院商業登記冊",
+    "governing_authority_en": "Ministry of Justice (Croatia)",
+    "governing_authority_zh_cn": "克罗地亚司法部",
+    "governing_authority_zh_hk": "克羅地亞司法部",
+    "search_url": "https://sudreg.pravosudje.hr/",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "hr",
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "free_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "free_public",
+    "legal_basis": "Court Register Act (Official Gazette 1/95)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://sudreg.pravosudje.hr/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Official Croatian Court Register (Sudski Registar) indexing both MBS court numbers and 11-digit OIB tax/unified identifiers."
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "HU-ECEGJEGYZEK",
+    "jurisdiction_code": "HU",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "e-Cégjegyzék (Company Information Service)",
+    "registry_name_local": "e-Cégjegyzék",
+    "registry_name_zh_cn": "匈牙利电子公司登记册",
+    "registry_name_zh_hk": "匈牙利電子公司登記冊",
+    "governing_authority_en": "Ministry of Justice (Hungary)",
+    "governing_authority_zh_cn": "匈牙利司法部",
+    "governing_authority_zh_hk": "匈牙利司法部",
+    "search_url": "https://www.e-cegjegyzek.hu",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "hu"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "free_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "free_public",
+    "legal_basis": "Act V of 2006 (Public Company Information)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.e-cegjegyzek.hu",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

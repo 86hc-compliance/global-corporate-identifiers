@@ -1,0 +1,40 @@
+[
+  {
+    "identifier_id": "NG-FIRS-TIN",
+    "jurisdiction_code": "NG",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "FIRS Tax Identification Number (TIN)",
+    "official_name_local": "FIRS Tax Identification Number (TIN)",
+    "official_name_zh_cn": "尼日利亚联邦税务局税号（FIRS TIN）",
+    "official_name_zh_hk": "尼日利亞聯邦稅務局稅號（FIRS TIN）",
+    "abbreviation": "FIRS",
+    "issuing_authority_en": "Federal Inland Revenue Service (FIRS) / Joint Tax Board",
+    "issuing_authority_zh_cn": "尼日利亚联邦税务局（FIRS）／联合税务委员会",
+    "issuing_authority_zh_hk": "尼日利亞聯邦稅務局（FIRS）／聯合稅務委員會",
+    "format_description": "8–12 digits (often XXXXXXXX-XXXX)",
+    "regex_pattern": "^\\d{8,12}(?:-\\d{4})?$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 8,
+    "length_max": 17,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "12345678-0001"
+    ],
+    "invalid_examples": [
+      "INVALID"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "NG-NRS-TIN",
+    "legal_basis": "Companies Income Tax Act; Finance Act (Nigeria)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://taxid.nrs.gov.ng/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

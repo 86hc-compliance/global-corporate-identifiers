@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "BS-RGD",
+    "jurisdiction_code": "BS",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Bahamas Registrar General's Department",
+    "registry_name_local": "RGD",
+    "registry_name_zh_cn": "巴哈马总登记处",
+    "registry_name_zh_hk": "巴哈馬總登記處",
+    "governing_authority_en": "Registrar General's Department (Bahamas)",
+    "governing_authority_zh_cn": "巴哈马总登记处",
+    "governing_authority_zh_hk": "巴哈馬總登記處",
+    "search_url": "https://www.bahamas.gov.bs/rgd",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": false,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "paid_public",
+    "pub_entity_status": "paid_public",
+    "pub_incorporation_date": "paid_public",
+    "pub_registered_address": "paid_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Companies Act / International Business Companies Act (Bahamas)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.bahamas.gov.bs/rgd",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

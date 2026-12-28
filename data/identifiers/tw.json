@@ -1,0 +1,42 @@
+[
+  {
+    "identifier_id": "TW-UBN",
+    "jurisdiction_code": "TW",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Unified Business Number (UBN)",
+    "official_name_local": "營利事業統一編號",
+    "official_name_zh_cn": "统一编号（营利事业）",
+    "official_name_zh_hk": "營利事業統一編號",
+    "abbreviation": "UBN",
+    "issuing_authority_en": "Fiscal Information Agency, Ministry of Finance (MOF)",
+    "issuing_authority_zh_cn": "财政部门财政信息中心",
+    "issuing_authority_zh_hk": "財政部財政資料中心",
+    "format_description": "8 numeric digits; 2023-revised MOF weighted mod-5 checksum (legacy mod-10 compatible)",
+    "regex_pattern": "^\\d{8}$",
+    "input_normalization": "digits_only",
+    "length_min": 8,
+    "length_max": 8,
+    "checksum_algorithm": "tw_ubn_mod5",
+    "checksum_spec_notes": "Weights [1,2,1,2,1,2,4,1]; digit-sum products; total % 5 == 0 (or (total + 1) % 5 == 0 if 7th digit is 7). Revised from mod-10 to mod-5 effective 2023-04-01.",
+    "synthetic_examples": [
+      "12345670",
+      "90000012"
+    ],
+    "invalid_examples": [
+      "1234567",
+      "00000001"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": "Enter the 8-digit Unified Business Number (UBN) on IRS Form W-8BEN-E Line 9b.",
+    "transition_effective_date": "2023-04-01",
+    "transition_notes": "MOF changed the check-digit divisor from 10 to 5 in April 2023 to double available 8-digit combinations while preserving legacy compatibility.",
+    "verification_registry_id": "TW-MOEA-GCIS",
+    "legal_basis": "MOF Fiscal Information Agency UBN Logical Check Revision (2023)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://findbiz.nat.gov.tw",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

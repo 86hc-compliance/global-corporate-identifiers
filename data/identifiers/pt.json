@@ -1,0 +1,79 @@
+[
+  {
+    "identifier_id": "PT-TIN",
+    "jurisdiction_code": "PT",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Collective Entity Tax ID (NIPC / NIF)",
+    "official_name_local": "NIPC / NIF",
+    "official_name_zh_cn": "葡萄牙法人税号（NIPC/NIF）",
+    "official_name_zh_hk": "葡萄牙法團稅號（NIPC/NIF）",
+    "abbreviation": "NIPC",
+    "issuing_authority_en": "Autoridade Tributária e Aduaneira (AT)",
+    "issuing_authority_zh_cn": "葡萄牙税务与海关局（AT）",
+    "issuing_authority_zh_hk": "葡萄牙稅務及海關局（AT）",
+    "format_description": "9 digits starting with 5 or 6 (mod-11)",
+    "regex_pattern": "^[56]\\d{8}$",
+    "input_normalization": "digits_only",
+    "length_min": 9,
+    "length_max": 9,
+    "checksum_algorithm": "pt_nipc_mod11",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "500123454"
+    ],
+    "invalid_examples": [
+      "500123450"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "PT-JUSTICA",
+    "legal_basis": "Código do Registo Comercial",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://registo.justica.gov.pt",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "PT-VAT",
+    "jurisdiction_code": "PT",
+    "identifier_category": "vat_gst",
+    "status": "active",
+    "official_name_en": "PT EU VAT Identification Number",
+    "official_name_local": "VAT ID",
+    "official_name_zh_cn": "葡萄牙欧盟增值税号（VAT）",
+    "official_name_zh_hk": "葡萄牙歐盟增值稅編號（VAT）",
+    "abbreviation": "VAT",
+    "issuing_authority_en": "Autoridade Tributária e Aduaneira (AT)",
+    "issuing_authority_zh_cn": "葡萄牙税务与海关局（AT）",
+    "issuing_authority_zh_hk": "葡萄牙稅務及海關局（AT）",
+    "format_description": "EU VAT format (PT)",
+    "regex_pattern": "^PT\\d{9}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 11,
+    "length_max": 11,
+    "checksum_algorithm": "pt_nipc_mod11",
+    "checksum_spec_notes": "Mod-11 checksum on 9-digit NIPC/NIF core after stripping PT prefix.",
+    "synthetic_examples": [
+      "PT500123454"
+    ],
+    "invalid_examples": [
+      "PT500123455",
+      "PT50012345"
+    ],
+    "w8bene_line9b_status": "not_applicable_indirect_tax",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "EU-VIES",
+    "legal_basis": "EU VAT Directive 2006/112/EC",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://ec.europa.eu/taxation_customs/vies/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "IS-KENNITALA",
+    "jurisdiction_code": "IS",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Kennitala (National Identification Number)",
+    "official_name_local": "Kennitala",
+    "official_name_zh_cn": "冰岛企业识别号（Kennitala）",
+    "official_name_zh_hk": "冰島企業識別編號（Kennitala）",
+    "abbreviation": "KT",
+    "issuing_authority_en": "Skatturinn",
+    "issuing_authority_zh_cn": "冰岛税务与海关局（Skatturinn）",
+    "issuing_authority_zh_hk": "冰島稅務及海關局（Skatturinn）",
+    "format_description": "10 numeric digits (DDMMYY-XXXX)",
+    "regex_pattern": "^\\d{6}-?\\d{4}$",
+    "input_normalization": "digits_only",
+    "length_min": 10,
+    "length_max": 10,
+    "checksum_algorithm": "is_kennitala_mod11",
+    "checksum_spec_notes": "Legal-entity Kennitala (day+40 in 41..71, century 0/8/9); mod-11 weights (3,2,7,6,5,4,3,2) on digits 1–8; rem=1 invalid.",
+    "synthetic_examples": [
+      "5501234520"
+    ],
+    "invalid_examples": [
+      "5501234530",
+      "1501234520"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "IS-SKATTURINN",
+    "legal_basis": "Act on the Register of Enterprises No. 17/2003",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.skatturinn.is",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

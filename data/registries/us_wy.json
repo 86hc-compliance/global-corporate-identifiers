@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "US-WY-SOS",
+    "jurisdiction_code": "US-WY",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "Wyoming Secretary of State — WyoBiz",
+    "registry_name_local": "Wyoming Secretary of State — WyoBiz",
+    "registry_name_zh_cn": "怀俄明州州务卿企业查询（WyoBiz）",
+    "registry_name_zh_hk": "懷俄明州州務卿企業查詢（WyoBiz）",
+    "governing_authority_en": "Wyoming Secretary of State, Business Division",
+    "governing_authority_zh_cn": "怀俄明州州务卿企业查询（WyoBiz）",
+    "governing_authority_zh_hk": "懷俄明州州務卿企業查詢（WyoBiz）",
+    "search_url": "https://wyobiz.wyo.gov/Business/FilingSearch.aspx",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "non_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "W.S. Title 17 (Corporations & LLCs)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://wyobiz.wyo.gov/Business/FilingSearch.aspx",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Free public search displaying legal name, status, filing date, and registered agent address; LLC member/manager names are generally not required in public filings."
+  }
+]

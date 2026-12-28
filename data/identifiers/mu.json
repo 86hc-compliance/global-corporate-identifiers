@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "MU-BRN",
+    "jurisdiction_code": "MU",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Mauritius BRN / MRA TIN",
+    "official_name_local": "Mauritius BRN / MRA TIN",
+    "official_name_zh_cn": "毛里求斯商业登记号（BRN）／税号",
+    "official_name_zh_hk": "毛里裘斯商業登記號碼（BRN）／稅號",
+    "abbreviation": "BRN",
+    "issuing_authority_en": "Corporate and Business Registration Department (CBRD)",
+    "issuing_authority_zh_cn": "毛里求斯企业与商业登记处（CBRD）",
+    "issuing_authority_zh_hk": "毛里裘斯企業及商業登記處（CBRD）",
+    "format_description": "1 letter + 8 numeric digits (BRN) or 8-digit TAN",
+    "regex_pattern": "^(?:[A-Z]\\d{8}|\\d{8})$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 8,
+    "length_max": 9,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "C12345678",
+      "20123456"
+    ],
+    "invalid_examples": [
+      "!INVALID"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "MU-CBRD",
+    "legal_basis": "Companies Act 2001 (Mauritius)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://portalmns.mu/cbris/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

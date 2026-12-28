@@ -1,0 +1,23 @@
+# Changelog
+
+All notable changes to `global-corporate-identifiers` are documented in this file following [Semantic Versioning](https://semver.org/).
+
+## [1.0.0] — 2026-12-27
+
+### Added
+- **Normalized Three-Table Relational Schema** (`schema/jurisdictions.schema.json`, `schema/corporate_identifiers.schema.json`, `schema/official_registries.schema.json`, JSON Schema Draft 2020-12).
+- **Master Jurisdiction Table** (`data/jurisdictions.json`): all **249** ISO 3166-1 countries/territories plus **7** sub-jurisdictions and supranational layers (`EU`, `AE-DIFC`, `AE-ADGM`, `US-DE`, `US-WY`, `US-CA`, `US-NY`) = **256** total jurisdictions with trilingual names (Hong Kong Oxford English, Mainland Simplified Chinese, Hong Kong Traditional Chinese).
+- **100 Covered Global Commercial, Financial & Offshore Jurisdictions** (`93` ISO 3166-1 + `7` sub-jurisdictions/supranational), including **100% G20**, **100% EU27**, **100% OECD (38)**, **100% Greater China (4)**, **100% ASEAN (10)**, **100% GCC (6)**, **20** major offshore/financial centres, and **4** major US incorporation states; remaining **156** ISO 3166-1 jurisdictions explicitly tracked as `pending_research`.
+- **Corporate Identifiers & Statutory Transitions** (`data/identifiers/*.json`): distinguishes `company_registration_number`, `tax_id_tin`, `vat_gst`, and `unified_id`, with JS/Python-compatible regexes, synthetic checksum-valid examples, negative test fixtures, IRS Form W-8BEN-E Line 9b/9c guidance, and documented transitions (including Hong Kong 2023-12-27 UBI / BRN cutover and 2023-12-26 discontinuation of legacy 7-digit CR No. at `3352767`, Germany `W-IdNr`, Bermuda 2025 MNE CIT, Indonesia 16-digit NPWP, and Brazil 2026 alphanumeric CNPJ).
+- **Official Registries & 8-Field Public Transparency Matrix** (`data/registries/*.json`): verified government search deep links, Open API docs, `access_mode`, and 5-value visibility taxonomy (`free_public`, `paid_public`, `restricted_legitimate_interest`, `non_public`, `not_applicable`).
+- **Zero-Dependency Reference Validators**: `examples/validate_identifier.py` (Python 3 stdlib) and `examples/validate_identifier.mjs` (Node.js ESM).
+- **Automated CI Gates (A–H), Deterministic Build, URL Reachability Audit, Trilingual Overview SVGs & Platform Release Staging**.
+
+### Audited & Remediated (`v1.0.0` Row-by-Row Accuracy Pass)
+- Expanded verified mathematical checksum algorithms from `29` to **`37`** (`ru_inn_mod11`, `th_tin_mod11`, `pe_ruc_mod11`, `co_nit_mod11`, `tr_vkn_mod10`, `kz_bin_mod11`, `is_kennitala_mod11`, `fr_vat_mod97`) and wired `11` additional EU VAT / `DE-WIDNR` rules to verified checksums (100% Python/Node.js parity).
+- Fixed validator edge cases: UK 12-digit VAT branch checksum & `000` rejection, `GB-CRN` legacy `R0` prefix, `FR-SIRET` embedded SIREN + La Poste mod-5 exception, `IT-PIVA` official provincial office codes, `ES-NIF/CIF` Orden EHA/451/2008 numeric/letter control table, `SE-ORGNR` corporate `>= 20` rule, `NZ-IRD` upper bound (`150,000,000`), `JP-HOUJIN-BANGO` leading `[1-9]`, and `US-EIN` invalid IRS prefixes.
+- Added `9` dedicated official registries (`108` → **`117`**): `EU-EOS`, `DE-UREG`, `FR-INPI-RNE`, `PL-MF-WHITELIST`, `KE-KRA-ITAX`, `PA-DGI-ETAX`, `NG-NRS-TIN`, `MX-SAT`, `KR-IROS`; restored genuine official URLs for `BM-ROC`, `IN-GST`, and `HR-SUDREG`; eliminated corporate-registry-to-TIN agency conflations across non-public tax IDs (`verification_registry_id: null` + exact tax authority citations).
+- Split/corrected Crown Dependency & offshore records (`JE-CRN`, `GG-CRN`, `IM-CRN`, `GI-CRN`, `LI-PEID`, `MC-RCI-NO`/`MC-TIN-CONDITIONAL`, `OM-VATIN`, `BS-DIR-TIN`, `BZ-BTS-TIN`; total **`172`** identifier rules); updated 2025/2026 CRS/DMTT/UBO transparency statuses (`TH`, `UA`, `BH`, `BS`, `BZ`, `DK-CVR`, `SK-ORSR`, `KY-CIGR`, `US-DE-SOS`).
+- Purged all real corporate ID specimens from `synthetic_examples` and added permanent Gate B/D/F regression guards in `scripts/validate.py` plus DoH RCODE disambiguation in `scripts/audit_urls.py`.
+- Added verified Wayback Machine archival pipeline (`scripts/archive_urls.py` + `.github/workflows/archive-snapshots.yml`, strictly zero fabricated snapshots), upgraded `scripts/audit_urls.py` with local `archive_url` hygiene, per-tier reachability breakdown, plain-HTTP reporting, and TLS missing-intermediate-CA diagnostics.
+- Completed **100% trilingual authority completeness**: populated authentic Mainland SC and Hong Kong TC names for all `187` unique authority entries (`136` identifier rows + `94` registry rows; `0` nulls remaining) and added Gate F non-empty enforcement.

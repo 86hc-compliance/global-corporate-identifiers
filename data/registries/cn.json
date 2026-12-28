@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "CN-SAMR-GSXT",
+    "jurisdiction_code": "CN",
+    "registry_scope": "unified_business_registry",
+    "registry_name_en": "National Enterprise Credit Information Publicity System (GSXT)",
+    "registry_name_local": "国家企业信用信息公示系统",
+    "registry_name_zh_cn": "国家企业信用信息公示系统",
+    "registry_name_zh_hk": "國家企業信用信息公示系統",
+    "governing_authority_en": "State Administration for Market Regulation (SAMR)",
+    "governing_authority_zh_cn": "国家市场监督管理总局",
+    "governing_authority_zh_hk": "國家市場監督管理總局",
+    "search_url": "https://www.gsxt.gov.cn",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "zh-CN"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "free_public",
+    "pub_registered_address": "free_public",
+    "pub_directors": "free_public",
+    "pub_shareholders": "free_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "Interim Regulations on Enterprise Information Publicity (State Council Decree No. 654); GB 32100-2015",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://openstd.samr.gov.cn/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Displays legal name, USCC, status, establishment date, registered address, legal representative, directors/supervisors, and subscribed shareholders free online (CAPTCHA/anti-bot controls apply). UBO filing data (since 2024-11-01) is non-public."
+  }
+]

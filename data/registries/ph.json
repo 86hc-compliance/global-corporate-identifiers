@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "PH-SEC",
+    "jurisdiction_code": "PH",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "SEC eSPARC / Company Verification (Philippines)",
+    "registry_name_local": "Securities and Exchange Commission (SEC)",
+    "registry_name_zh_cn": "菲律宾证券交易委员会（SEC）",
+    "registry_name_zh_hk": "菲律賓證券交易委員會（SEC）",
+    "governing_authority_en": "Securities and Exchange Commission (Philippines)",
+    "governing_authority_zh_cn": "菲律宾证券交易委员会（SEC）",
+    "governing_authority_zh_hk": "菲律賓證券交易委員會（SEC）",
+    "search_url": "https://www.sec.gov.ph",
+    "api_docs_url": null,
+    "access_mode": "web_search",
+    "free_basic_search": true,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "free_public",
+    "pub_entity_status": "free_public",
+    "pub_incorporation_date": "paid_public",
+    "pub_registered_address": "paid_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "paid_public",
+    "pub_ubo": "non_public",
+    "pub_financial_statements": "paid_public",
+    "legal_basis": "Revised Corporation Code (RA 11232)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.sec.gov.ph",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

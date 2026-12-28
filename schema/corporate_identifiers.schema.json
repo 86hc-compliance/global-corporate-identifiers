@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/86hc-compliance/global-corporate-identifiers/schema/corporate_identifiers.schema.json",
+  "title": "Corporate Identifiers",
+  "description": "Normalized specifications of statutory company registration numbers, corporate tax IDs (TIN / W-8BEN-E FTIN), VAT/GST numbers, and unified identifiers.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "identifier_id",
+      "jurisdiction_code",
+      "identifier_category",
+      "status",
+      "official_name_en",
+      "official_name_local",
+      "official_name_zh_cn",
+      "official_name_zh_hk",
+      "abbreviation",
+      "issuing_authority_en",
+      "issuing_authority_zh_cn",
+      "issuing_authority_zh_hk",
+      "format_description",
+      "regex_pattern",
+      "input_normalization",
+      "length_min",
+      "length_max",
+      "checksum_algorithm",
+      "checksum_spec_notes",
+      "synthetic_examples",
+      "invalid_examples",
+      "w8bene_line9b_status",
+      "w8bene_guidance",
+      "transition_effective_date",
+      "transition_notes",
+      "verification_registry_id",
+      "legal_basis",
+      "verification_tier",
+      "source_url",
+      "last_verified",
+      "archive_url",
+      "notes"
+    ],
+    "properties": {
+      "identifier_id": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}(?:-[A-Z0-9]{2,4})?-[A-Z0-9_-]+$"
+      },
+      "jurisdiction_code": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}(-[A-Z0-9]{2,4})?$"
+      },
+      "identifier_category": {
+        "type": "string",
+        "enum": [
+          "company_registration_number",
+          "tax_id_tin",
+          "vat_gst",
+          "unified_id"
+        ]
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "active",
+          "legacy_discontinued",
+          "phased_transition",
+          "not_issued"
+        ]
+      },
+      "official_name_en": { "type": "string", "minLength": 1 },
+      "official_name_local": { "type": ["string", "null"], "minLength": 1 },
+      "official_name_zh_cn": { "type": "string", "minLength": 1 },
+      "official_name_zh_hk": { "type": "string", "minLength": 1 },
+      "abbreviation": { "type": ["string", "null"], "minLength": 1 },
+      "issuing_authority_en": { "type": "string", "minLength": 1 },
+      "issuing_authority_zh_cn": { "type": ["string", "null"], "minLength": 1 },
+      "issuing_authority_zh_hk": { "type": ["string", "null"], "minLength": 1 },
+      "format_description": { "type": "string", "minLength": 1 },
+      "regex_pattern": { "type": ["string", "null"], "minLength": 1 },
+      "input_normalization": {
+        "type": "string",
+        "enum": [
+          "strip_whitespace_upper",
+          "strip_separators_upper",
+          "digits_only",
+          "strip_hk_branch_suffix",
+          "exact_upper",
+          "none"
+        ]
+      },
+      "length_min": { "type": ["integer", "null"], "minimum": 1 },
+      "length_max": { "type": ["integer", "null"], "minimum": 1 },
+      "checksum_algorithm": {
+        "type": "string",
+        "enum": [
+          "hk_brn_ubi",
+          "cn_uscc_mod31",
+          "tw_ubn_mod5",
+          "jp_houjin_mod9",
+          "kr_brn_mod10",
+          "au_abn_mod89",
+          "au_acn_mod10",
+          "nz_ird_mod11",
+          "in_gstin_mod36",
+          "ca_bn_luhn",
+          "gb_vat_mod97",
+          "de_ustid_iso7064",
+          "fr_siren_luhn",
+          "nl_rsin_11proef",
+          "be_cbe_mod97",
+          "ch_uid_mod11",
+          "it_piva_luhn",
+          "es_nif_cif",
+          "pt_nipc_mod11",
+          "se_orgnr_luhn",
+          "no_orgnr_mod11",
+          "dk_cvr_mod11",
+          "fi_ytunnus_mod11",
+          "pl_nip_mod11",
+          "gr_afm_mod11",
+          "hr_oib_iso7064",
+          "br_cnpj_mod11",
+          "cl_rut_mod11",
+          "ar_cuit_mod11",
+          "ru_inn_mod11",
+          "th_tin_mod11",
+          "pe_ruc_mod11",
+          "co_nit_mod11",
+          "tr_vkn_mod10",
+          "kz_bin_mod11",
+          "is_kennitala_mod11",
+          "fr_vat_mod97",
+          "none",
+          "not_applicable"
+        ]
+      },
+      "checksum_spec_notes": { "type": ["string", "null"] },
+      "synthetic_examples": {
+        "type": "array",
+        "items": { "type": "string", "minLength": 1 }
+      },
+      "invalid_examples": {
+        "type": "array",
+        "items": { "type": "string", "minLength": 1 }
+      },
+      "w8bene_line9b_status": {
+        "type": "string",
+        "enum": [
+          "primary_ftin_line9b",
+          "acceptable_alternative_line9b",
+          "do_not_use_not_ftin",
+          "not_legally_required_line9c",
+          "conditional_line9b_or_9c",
+          "not_applicable_us_w9",
+          "not_applicable_indirect_tax"
+        ]
+      },
+      "w8bene_guidance": { "type": ["string", "null"] },
+      "transition_effective_date": {
+        "type": ["string", "null"],
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "transition_notes": { "type": ["string", "null"] },
+      "verification_registry_id": {
+        "type": ["string", "null"],
+        "pattern": "^[A-Z]{2}(?:-[A-Z0-9]{2,4})?-[A-Z0-9_-]+$"
+      },
+      "legal_basis": { "type": "string", "minLength": 1 },
+      "verification_tier": {
+        "type": "string",
+        "enum": [
+          "primary_statute_official",
+          "tax_or_registry_official",
+          "oecd_aeoi_official",
+          "secondary_reference"
+        ]
+      },
+      "source_url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://"
+      },
+      "last_verified": {
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "archive_url": {
+        "type": ["string", "null"],
+        "format": "uri",
+        "pattern": "^https?://"
+      },
+      "notes": { "type": ["string", "null"] }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": { "status": { "const": "not_issued" } }
+        },
+        "then": {
+          "properties": {
+            "regex_pattern": { "type": "null" },
+            "length_min": { "type": "null" },
+            "length_max": { "type": "null" },
+            "checksum_algorithm": { "const": "not_applicable" },
+            "synthetic_examples": { "maxItems": 0 }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "status": {
+              "enum": ["active", "legacy_discontinued", "phased_transition"]
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "regex_pattern": { "type": "string", "minLength": 1 },
+            "length_min": { "type": "integer", "minimum": 1 },
+            "length_max": { "type": "integer", "minimum": 1 },
+            "synthetic_examples": { "minItems": 1 }
+          }
+        }
+      }
+    ]
+  }
+}

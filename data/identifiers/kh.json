@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "KH-GDT-TIN",
+    "jurisdiction_code": "KH",
+    "identifier_category": "tax_id_tin",
+    "status": "active",
+    "official_name_en": "GDT Tax Identification Number (TIN)",
+    "official_name_local": "TIN (GDT)",
+    "official_name_zh_cn": "柬埔寨税务总局税号（TIN）",
+    "official_name_zh_hk": "柬埔寨稅務總局稅號（TIN）",
+    "abbreviation": "TIN",
+    "issuing_authority_en": "General Department of Taxation (GDT)",
+    "issuing_authority_zh_cn": "柬埔寨税务总局（GDT）",
+    "issuing_authority_zh_hk": "柬埔寨稅務總局（GDT）",
+    "format_description": "K/L/B prefix + 3 digits + hyphen + 9 digits (e.g. K001-123456789)",
+    "regex_pattern": "^[KLE]\\d{3}-?\\d{9,10}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 13,
+    "length_max": 15,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "K001-123456789",
+      "L001-123456789"
+    ],
+    "invalid_examples": [
+      "12345"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": null,
+    "legal_basis": "Law on Taxation (Cambodia)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.tax.gov.kh/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

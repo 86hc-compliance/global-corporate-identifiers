@@ -1,0 +1,36 @@
+[
+  {
+    "registry_id": "VG-FSC",
+    "jurisdiction_code": "VG",
+    "registry_scope": "corporate_registry",
+    "registry_name_en": "BVI Financial Services Commission (VIRRGIN)",
+    "registry_name_local": "BVI FSC",
+    "registry_name_zh_cn": "英属维尔京群岛金融服务委员会（VIRRGIN）",
+    "registry_name_zh_hk": "英屬處女群島金融服務委員會（VIRRGIN）",
+    "governing_authority_en": "BVI Financial Services Commission",
+    "governing_authority_zh_cn": "英属维尔京群岛金融服务委员会（FSC）",
+    "governing_authority_zh_hk": "英屬處女群島金融服務委員會（FSC）",
+    "search_url": "https://www.bvifsc.vg",
+    "api_docs_url": null,
+    "access_mode": "paid_extract_only",
+    "free_basic_search": false,
+    "requires_registration_or_local_id": false,
+    "languages_supported": [
+      "en"
+    ],
+    "pub_legal_name": "paid_public",
+    "pub_entity_status": "paid_public",
+    "pub_incorporation_date": "paid_public",
+    "pub_registered_address": "paid_public",
+    "pub_directors": "paid_public",
+    "pub_shareholders": "non_public",
+    "pub_ubo": "restricted_legitimate_interest",
+    "pub_financial_statements": "non_public",
+    "legal_basis": "BVI Business Companies Act, 2004 (as amended 2022, eff. 2023-01-01)",
+    "verification_tier": "tax_or_registry_official",
+    "legal_source_url": "https://www.bvifsc.vg",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "identifier_id": "BN-TIN",
+    "jurisdiction_code": "BN",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "STARS Tax Reference / Income Tax No.",
+    "official_name_local": "TIN (MOFE)",
+    "official_name_zh_cn": "文莱税务参考号",
+    "official_name_zh_hk": "文萊稅務參考編號",
+    "abbreviation": "TIN",
+    "issuing_authority_en": "Revenue Division, MOFE",
+    "issuing_authority_zh_cn": "文莱财政与经济部税务司",
+    "issuing_authority_zh_hk": "文萊財政及經濟部稅務司",
+    "format_description": "Alphanumeric corporate tax reference (verify with MOFE)",
+    "regex_pattern": "^(?:RC|RFC|P)\\d{6,8}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 7,
+    "length_max": 11,
+    "checksum_algorithm": "none",
+    "checksum_spec_notes": null,
+    "synthetic_examples": [
+      "RC20001234",
+      "RFC20001234"
+    ],
+    "invalid_examples": [
+      "12"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "BN-OCP",
+    "legal_basis": "Companies Act (Cap. 39, Brunei)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.ocp.mofe.gov.bn",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": "Brunei uses the ROCBN business registration number (RC/RFC/P prefix) as the functional corporate TIN; Revenue Division (MOFE) administers corporate tax."
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "identifier_id": "SE-TIN",
+    "jurisdiction_code": "SE",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Organisationsnummer",
+    "official_name_local": "Organisationsnummer",
+    "official_name_zh_cn": "瑞典组织识别号",
+    "official_name_zh_hk": "瑞典組織識別編號",
+    "abbreviation": "Org.nr",
+    "issuing_authority_en": "Skatteverket / Bolagsverket",
+    "issuing_authority_zh_cn": "瑞典税务局／瑞典公司注册局",
+    "issuing_authority_zh_hk": "瑞典稅務局／瑞典公司註冊局",
+    "format_description": "10 digits (XXXXXX-XXXX; Luhn mod-10)",
+    "regex_pattern": "^\\d{10}$",
+    "input_normalization": "strip_separators_upper",
+    "length_min": 10,
+    "length_max": 10,
+    "checksum_algorithm": "se_orgnr_luhn",
+    "checksum_spec_notes": "Swedish Organisationsnummer: first digit in 1,2,3,5,6,7,8,9, digits 3–4 >= 20 (excludes personal personnummer), and Luhn mod-10.",
+    "synthetic_examples": [
+      "556000-0019"
+    ],
+    "invalid_examples": [
+      "556000-0018",
+      "850101-1231"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "SE-BOLAGSVERKET",
+    "legal_basis": "Swedish Companies Act (2005:551)",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.bolagsverket.se",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "SE-VAT",
+    "jurisdiction_code": "SE",
+    "identifier_category": "vat_gst",
+    "status": "active",
+    "official_name_en": "SE EU VAT Identification Number",
+    "official_name_local": "VAT ID",
+    "official_name_zh_cn": "瑞典欧盟增值税号（VAT）",
+    "official_name_zh_hk": "瑞典歐盟增值稅編號（VAT）",
+    "abbreviation": "VAT",
+    "issuing_authority_en": "Swedish Tax Agency (Skatteverket)",
+    "issuing_authority_zh_cn": "瑞典税务局（Skatteverket）",
+    "issuing_authority_zh_hk": "瑞典稅務局（Skatteverket）",
+    "format_description": "EU VAT format (SE)",
+    "regex_pattern": "^SE\\d{12}$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 14,
+    "length_max": 14,
+    "checksum_algorithm": "se_orgnr_luhn",
+    "checksum_spec_notes": "Swedish VAT (SE + 10-digit Organisationsnummer + 01..99): validates corporate digits 3–4 >= 20 and Luhn mod-10.",
+    "synthetic_examples": [
+      "SE556000001901"
+    ],
+    "invalid_examples": [
+      "SE556000001900",
+      "SE850101123101"
+    ],
+    "w8bene_line9b_status": "not_applicable_indirect_tax",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "EU-VIES",
+    "legal_basis": "EU VAT Directive 2006/112/EC",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://ec.europa.eu/taxation_customs/vies/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]

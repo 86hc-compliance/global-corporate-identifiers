@@ -1,0 +1,81 @@
+[
+  {
+    "identifier_id": "ES-TIN",
+    "jurisdiction_code": "ES",
+    "identifier_category": "unified_id",
+    "status": "active",
+    "official_name_en": "Spanish Corporate NIF (formerly CIF)",
+    "official_name_local": "NIF (persona jurídica)",
+    "official_name_zh_cn": "西班牙法人税务识别号（NIF/CIF）",
+    "official_name_zh_hk": "西班牙法團稅務識別編號（NIF/CIF）",
+    "abbreviation": "NIF",
+    "issuing_authority_en": "Agencia Tributaria (AEAT)",
+    "issuing_authority_zh_cn": "西班牙税务局（AEAT）",
+    "issuing_authority_zh_hk": "西班牙稅務局（AEAT）",
+    "format_description": "Letter + 7 digits + control digit/letter",
+    "regex_pattern": "^[ABCDEFGHJNPQRSUVW]\\d{7}[0-9A-J]$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 9,
+    "length_max": 9,
+    "checksum_algorithm": "es_nif_cif",
+    "checksum_spec_notes": "Orden EHA/451/2008: NPQRSW prefixes or 00 non-resident/province code require letter control (J–I); ABCDEFGHJUV with non-00 code require numeric control digit.",
+    "synthetic_examples": [
+      "A12345674"
+    ],
+    "invalid_examples": [
+      "A12345675",
+      "A1234567E",
+      "N00123455"
+    ],
+    "w8bene_line9b_status": "primary_ftin_line9b",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "ES-REGISTRADORES",
+    "legal_basis": "Código de Comercio; Royal Decree 1065/2007",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://www.registradores.org",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  },
+  {
+    "identifier_id": "ES-VAT",
+    "jurisdiction_code": "ES",
+    "identifier_category": "vat_gst",
+    "status": "active",
+    "official_name_en": "ES EU VAT Identification Number",
+    "official_name_local": "VAT ID",
+    "official_name_zh_cn": "西班牙欧盟增值税号（VAT）",
+    "official_name_zh_hk": "西班牙歐盟增值稅編號（VAT）",
+    "abbreviation": "VAT",
+    "issuing_authority_en": "Agencia Tributaria (AEAT)",
+    "issuing_authority_zh_cn": "西班牙税务局（AEAT）",
+    "issuing_authority_zh_hk": "西班牙稅務局（AEAT）",
+    "format_description": "EU VAT format (ES)",
+    "regex_pattern": "^ES[ABCDEFGHJNPQRSUVW]\\d{7}[0-9A-J]$",
+    "input_normalization": "strip_whitespace_upper",
+    "length_min": 11,
+    "length_max": 11,
+    "checksum_algorithm": "es_nif_cif",
+    "checksum_spec_notes": "Spanish legal-entity NIF/CIF Orden EHA/451/2008 check character after stripping ES prefix.",
+    "synthetic_examples": [
+      "ESA12345674"
+    ],
+    "invalid_examples": [
+      "ESA12345675",
+      "ESA1234567E"
+    ],
+    "w8bene_line9b_status": "not_applicable_indirect_tax",
+    "w8bene_guidance": null,
+    "transition_effective_date": null,
+    "transition_notes": null,
+    "verification_registry_id": "EU-VIES",
+    "legal_basis": "EU VAT Directive 2006/112/EC",
+    "verification_tier": "tax_or_registry_official",
+    "source_url": "https://ec.europa.eu/taxation_customs/vies/",
+    "last_verified": "2026-12-27",
+    "archive_url": null,
+    "notes": null
+  }
+]
