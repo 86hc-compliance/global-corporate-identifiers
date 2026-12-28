@@ -76,7 +76,7 @@ erDiagram
 
 ## Citation, Zero-PII & Licensing
 
-Published independently by **86HC Research** (**HC BUSINESS LIMITED**, Hong Kong SAR, China · Wikidata [`Q141959265`](https://www.wikidata.org/wiki/Q141959265)). **Zero natural-person PII** (PDPO, Cap. 486 compliant; all examples are purely synthetic/specimen values). **Zenodo DOI**: pending `v1.0.0` archival minting.
+Published independently by **86HC Research** (**HC BUSINESS LIMITED**, Hong Kong SAR, China · Wikidata [`Q141959265`](https://www.wikidata.org/wiki/Q141959265)). **Zero natural-person PII** (PDPO, Cap. 486 compliant; all examples are purely synthetic/specimen values). **Zenodo Concept DOI**: [`10.5281/zenodo.25715716`](https://doi.org/10.5281/zenodo.25715716) (`v1.0.0`: [`10.5281/zenodo.25715717`](https://zenodo.org/records/25715717)).
 
 - Citation metadata: [CITATION.cff](CITATION.cff) · Zenodo: [.zenodo.json](.zenodo.json) · Data dictionary: [DATA_DICTIONARY.en.md](platforms/data-gov-hk/DATA_DICTIONARY.en.md)
 - Archival & link hygiene: [scripts/audit_urls.py](scripts/audit_urls.py) (DoH RCODE & TLS diagnostics) · [scripts/archive_urls.py](scripts/archive_urls.py) (verified Wayback HTTP 200 backfill via [.github/workflows/archive-snapshots.yml](.github/workflows/archive-snapshots.yml))
