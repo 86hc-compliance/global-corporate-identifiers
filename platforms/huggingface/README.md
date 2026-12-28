@@ -57,4 +57,4 @@ profiles = load_dataset("86hc/global-corporate-identifiers", "kyb_jurisdiction_p
 
 ## Zero Personal Data & Dual Licence
 
-Contains **zero natural-person PII** (purely synthetic/specimen examples; compliant with Hong Kong PDPO, Cap. 486). Dual-licensed: **CC-BY-4.0** (`LICENSE-DATA`) for data/schemas/docs, **MIT** (`LICENSE-CODE`) for code/scripts/validators. Published independently by **86HC Research (HC BUSINESS LIMITED)** (Hong Kong SAR, China; Wikidata: `Q141959265`).
+Contains **zero natural-person PII** (purely synthetic/specimen examples; compliant with Hong Kong PDPO, Cap. 486). Dual-licensed: **CC-BY-4.0** (`LICENSE-DATA`) for data/schemas/docs, **MIT** (`LICENSE-CODE`) for code/scripts/validators. Published independently by **86HC Research (HC BUSINESS LIMITED)** (Hong Kong SAR, China; Wikidata: `Q141959265`). Zenodo Concept DOI: [`10.5281/zenodo.25715716`](https://doi.org/10.5281/zenodo.25715716) (v1.0.0: [`10.5281/zenodo.25715717`](https://zenodo.org/records/25715717)).

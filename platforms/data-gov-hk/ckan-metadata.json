@@ -28,45 +28,46 @@
   },
   "identifiers": {
     "github_url": "https://github.com/86hc-compliance/global-corporate-identifiers",
-    "zenodo_concept_doi": null,
-    "zenodo_doi_status": "pending_v1_0_0_archival_minting",
-    "planned_portal_url": "https://www.86hc.com/en/open-data"
+    "zenodo_concept_doi": "10.5281/zenodo.25715716",
+    "zenodo_version_doi": "10.5281/zenodo.25715717",
+    "zenodo_doi_status": "minted",
+    "portal_url": "https://www.86hc.com/en/open-data#global-corporate-identifiers"
   },
   "resources": [
     {
       "name": "jurisdictions.csv",
       "format": "CSV",
-      "planned_url": "https://www.86hc.com/open-data/global-corporate-identifiers/latest/jurisdictions.csv",
+      "url": "https://www.86hc.com/open-data/files/global-corporate-identifiers/jurisdictions.csv",
       "description_en": "Master table of 249 ISO 3166-1 jurisdictions plus 7 sub-jurisdictions and EU layer (256 rows)."
     },
     {
       "name": "corporate_identifiers.csv",
       "format": "CSV",
-      "planned_url": "https://www.86hc.com/open-data/global-corporate-identifiers/latest/corporate_identifiers.csv",
+      "url": "https://www.86hc.com/open-data/files/global-corporate-identifiers/corporate_identifiers.csv",
       "description_en": "Compiled identifier formats, checksum identifiers, synthetic examples, transitions, and W-8BEN-E guidance."
     },
     {
       "name": "official_registries.csv",
       "format": "CSV",
-      "planned_url": "https://www.86hc.com/open-data/global-corporate-identifiers/latest/official_registries.csv",
+      "url": "https://www.86hc.com/open-data/files/global-corporate-identifiers/official_registries.csv",
       "description_en": "Official government registry search URLs, Open API docs, and 8-field 5-value transparency matrix."
     },
     {
       "name": "kyb_jurisdiction_profiles.csv",
       "format": "CSV",
-      "planned_url": "https://www.86hc.com/open-data/global-corporate-identifiers/latest/kyb_jurisdiction_profiles.csv",
+      "url": "https://www.86hc.com/open-data/files/global-corporate-identifiers/kyb_jurisdiction_profiles.csv",
       "description_en": "One-row-per-covered-jurisdiction KYB quick-reference summary (100 rows)."
     },
     {
       "name": "corporate_identifiers_full.json",
       "format": "JSON",
-      "planned_url": "https://www.86hc.com/open-data/global-corporate-identifiers/latest/corporate_identifiers_full.json",
+      "url": "https://www.86hc.com/open-data/files/global-corporate-identifiers/corporate_identifiers_full.json",
       "description_en": "Merged JSON bundle containing all 3 tables and coverage metadata."
     },
     {
       "name": "SHA256SUMS.txt",
       "format": "TXT",
-      "planned_url": "https://www.86hc.com/open-data/global-corporate-identifiers/latest/SHA256SUMS.txt",
+      "url": "https://www.86hc.com/open-data/files/global-corporate-identifiers/SHA256SUMS.txt",
       "description_en": "SHA-256 integrity manifest for all compiled artifacts."
     }
   ]

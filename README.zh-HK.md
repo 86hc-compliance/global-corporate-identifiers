@@ -6,6 +6,7 @@
 [![Coverage](https://img.shields.io/badge/coverage-100%2F256%20jurisdictions-059669.svg)](dist/coverage_matrix.json)
 [![Checksums](https://img.shields.io/badge/checksums-37%20algorithms-1d6ff2.svg)](examples/validate_identifier.py)
 [![License: CC-BY-4.0 / MIT](https://img.shields.io/badge/license-CC--BY--4.0%20%7C%20MIT-334155.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25715716.svg)](https://doi.org/10.5281/zenodo.25715716)
 
 面向跨境 KYB、W-8BEN-E 及 CRS 稅務合規的開放關係型參考數據集，覆蓋 **100 個全球主要商業、金融及離岸法域**（**100% G20**、**100% 歐盟 27 國**、**100% OECD 38 國**、**100% 大中華區**、**100% 東盟 10 國**、**100% 海合會 GCC 6 國**，涵蓋 20 個離岸／金融中心、4 個美國主要註冊州及歐盟超國家層），其餘 **156 個** ISO 3166-1 法域如實標註 `pending_research`。
 

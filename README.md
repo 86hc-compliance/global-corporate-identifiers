@@ -7,6 +7,7 @@
 [![Checksums](https://img.shields.io/badge/checksums-37%20verified%20algorithms-1d6ff2.svg)](examples/validate_identifier.py)
 [![License: CC-BY-4.0 / MIT](https://img.shields.io/badge/license-CC--BY--4.0%20%7C%20MIT-334155.svg)](LICENSE)
 [![Zero PII](https://img.shields.io/badge/PDPO%20Cap.%20486-zero%20PII-059669.svg)](METHODOLOGY.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25715716.svg)](https://doi.org/10.5281/zenodo.25715716)
 
 An open, relationally normalized reference dataset of **company registration numbers**, **corporate tax identification numbers (TIN / IRS Form W-8BEN-E FTIN)**, **VAT/GST IDs**, **unified identifiers**, **37 verified statutory checksum algorithms**, and **117 official government registry portals** with an **8-field 5-value public transparency matrix** across **100 major global commercial, financial, and offshore jurisdictions** (**100% G20**, **100% EU27**, **100% OECD 38**, **100% Greater China**, **100% ASEAN 10**, **100% GCC 6**, plus 20 offshore/financial centres and 4 US incorporation states). The remaining **156** ISO 3166-1 jurisdictions are transparently tracked as `pending_research` in [dist/coverage_matrix.json](dist/coverage_matrix.json).
 
