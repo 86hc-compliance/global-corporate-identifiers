@@ -82,3 +82,5 @@ Published independently by **86HC Research** (**HC BUSINESS LIMITED**, Hong Kong
 - Archival & link hygiene: [scripts/audit_urls.py](scripts/audit_urls.py) (DoH RCODE & TLS diagnostics) · [scripts/archive_urls.py](scripts/archive_urls.py) (verified Wayback HTTP 200 backfill via [.github/workflows/archive-snapshots.yml](.github/workflows/archive-snapshots.yml))
 - Governance: [METHODOLOGY.md](METHODOLOGY.md) · [CONTRIBUTING.md](CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [SECURITY.md](SECURITY.md)
 - **Dual Licence**: **CC-BY-4.0** ([`LICENSE-DATA`](LICENSE-DATA)) for data/schemas/docs · **MIT** ([`LICENSE-CODE`](LICENSE-CODE)) for code/scripts/tests ([`LICENSE`](LICENSE)).
+
+Official non-commercial Open Data Portal & trilingual documentation: [86HC Open Data](https://www.86hc.com/en/open-data#global-corporate-identifiers) (published independently by [HC BUSINESS LIMITED / 86HC](https://www.86hc.com/en/)).
