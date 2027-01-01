@@ -309,8 +309,8 @@
         ]
       },
       "rowCount": 172,
-      "bytes": 131892,
-      "hash": "sha256:7b3f4d672edb8eb23171e59c9ee88880a2ce7aab41f26a9804b1658e1d6fb425"
+      "bytes": 131933,
+      "hash": "sha256:f912fc50f2d7a13502e999ed771846606b2b9d68751ae8ce0725ca65b533cd29"
     },
     {
       "name": "official_registries_csv",
@@ -465,8 +465,8 @@
         ]
       },
       "rowCount": 117,
-      "bytes": 81613,
-      "hash": "sha256:a2449e6b21a864e6a75ff91a09f7ffe3eeb82b1034ec9ff3cc8b6369ca5c043e"
+      "bytes": 81654,
+      "hash": "sha256:99ae9027fa499662f826cd4a6f85f5fdb6b01192caf9597858c02c4274348393"
     },
     {
       "name": "kyb_jurisdiction_profiles_csv",
@@ -573,8 +573,8 @@
         ]
       },
       "rowCount": 100,
-      "bytes": 24952,
-      "hash": "sha256:de2c7376e7ef6e80483ff282a84a830cd1c85cd77f2968bdb78fbc802419395c"
+      "bytes": 24967,
+      "hash": "sha256:86998cae800aa97862b3784dfcd07f83fd82bd714dc2e81d6209ed0d5217a457"
     },
     {
       "name": "corporate_identifiers_sqlite",
@@ -584,7 +584,7 @@
       "format": "sqlite",
       "mediatype": "application/vnd.sqlite3",
       "bytes": 331776,
-      "hash": "sha256:8655851417b507ed18fdda9ff604f0c2ba87097597fa6a7ed2c76fdbc7f62878"
+      "hash": "sha256:729cdf1c24d2c091afbec4716c909918f781d5b975b0533781b604489f76de21"
     },
     {
       "name": "coverage_matrix",
@@ -604,8 +604,8 @@
       "path": "dist/corporate_identifiers_full.json",
       "format": "json",
       "mediatype": "application/json",
-      "bytes": 622241,
-      "hash": "sha256:5b94c1058d546ed22fbf2b69db5d1dced73dab50a62c861d897458e251f4d3e8"
+      "bytes": 622308,
+      "hash": "sha256:97833c437ab4cfdca51e81e4cd0aff4293e9a847ca799b17d065b5ff7442db09"
     },
     {
       "name": "sha256sums",
@@ -615,7 +615,7 @@
       "format": "text",
       "mediatype": "text/plain",
       "bytes": 642,
-      "hash": "sha256:377a3a96b8de372bf1494ee505a874ece827afabbba81ae26e95529328b069e2"
+      "hash": "sha256:828513fba979fbc61281f141f824c35e3a0472a97f2505399e20c87c13a5d916"
     },
     {
       "name": "identifiers_ae",
@@ -794,8 +794,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 2,
-      "bytes": 3277,
-      "hash": "sha256:24f2ec9f41d3fae91e1935007eb7809f0df50f22da6e0f5cf736985670c78c27"
+      "bytes": 3303,
+      "hash": "sha256:7b866b4b87b8d799902d42f44c17d23152305eabcea7c2d41e49524321877cca"
     },
     {
       "name": "identifiers_bz",
@@ -1994,8 +1994,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1338,
-      "hash": "sha256:5332eccc7c5fa52599a40c5856adbf820ae819efb95930df1e38ebf4aa689cb9"
+      "bytes": 1379,
+      "hash": "sha256:2050b3b163dfd91c4c3a0fb8a675d073ee96d712d3aebbc1084ac68a55238237"
     },
     {
       "name": "registries_bz",
