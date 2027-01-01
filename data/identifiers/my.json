@@ -36,7 +36,7 @@
     "verification_tier": "tax_or_registry_official",
     "source_url": "https://www.hasil.gov.my/en/",
     "last_verified": "2026-12-27",
-    "archive_url": null,
+    "archive_url": "https://web.archive.org/web/20261221050955/https://www.hasil.gov.my/en/",
     "notes": null
   },
   {
@@ -74,7 +74,7 @@
     "verification_tier": "tax_or_registry_official",
     "source_url": "https://www.ssm.com.my",
     "last_verified": "2026-12-27",
-    "archive_url": null,
+    "archive_url": "https://web.archive.org/web/20250725115922/https://www.ssm.com.my/",
     "notes": null
   }
 ]

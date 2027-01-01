@@ -26,6 +26,11 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
       - name: Install dependencies
         run: pip install -r requirements.txt
 
@@ -40,10 +45,11 @@ jobs:
             python scripts/archive_urls.py --urls-from-audit dist/url_audit_report.json --write
           fi
 
-      - name: Validate, rebuild, and run unit tests
+      - name: Validate, rebuild, stage release bundles, and run unit tests
         run: |
           python scripts/validate.py
           python scripts/build.py
+          python scripts/package_release.py
           python -m unittest discover -s tests -v
 
       - name: Capture updated JSON diff

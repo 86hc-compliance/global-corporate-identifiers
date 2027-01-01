@@ -309,8 +309,8 @@
         ]
       },
       "rowCount": 172,
-      "bytes": 131933,
-      "hash": "sha256:f912fc50f2d7a13502e999ed771846606b2b9d68751ae8ce0725ca65b533cd29"
+      "bytes": 133736,
+      "hash": "sha256:6ae106636f745394f3ba092605f906add91fba363202bd2e283e1653eb30e9b1"
     },
     {
       "name": "official_registries_csv",
@@ -465,8 +465,8 @@
         ]
       },
       "rowCount": 117,
-      "bytes": 81654,
-      "hash": "sha256:99ae9027fa499662f826cd4a6f85f5fdb6b01192caf9597858c02c4274348393"
+      "bytes": 83409,
+      "hash": "sha256:a8fd3834dd469d271d8d569335a6f47364e0e8c70aec06763fc50c17a16aeea4"
     },
     {
       "name": "kyb_jurisdiction_profiles_csv",
@@ -584,7 +584,7 @@
       "format": "sqlite",
       "mediatype": "application/vnd.sqlite3",
       "bytes": 331776,
-      "hash": "sha256:729cdf1c24d2c091afbec4716c909918f781d5b975b0533781b604489f76de21"
+      "hash": "sha256:8bf4bcb31c51281523c59907d0e9e3fe286287ae145e0960512a1b016a5b7167"
     },
     {
       "name": "coverage_matrix",
@@ -604,8 +604,8 @@
       "path": "dist/corporate_identifiers_full.json",
       "format": "json",
       "mediatype": "application/json",
-      "bytes": 622308,
-      "hash": "sha256:97833c437ab4cfdca51e81e4cd0aff4293e9a847ca799b17d065b5ff7442db09"
+      "bytes": 625764,
+      "hash": "sha256:46d5240181ab80421adff31a75bf4d934270b1370c51074eaca8e033acabeddf"
     },
     {
       "name": "sha256sums",
@@ -615,7 +615,7 @@
       "format": "text",
       "mediatype": "text/plain",
       "bytes": 642,
-      "hash": "sha256:828513fba979fbc61281f141f824c35e3a0472a97f2505399e20c87c13a5d916"
+      "hash": "sha256:bf618de0b6aded7b4eaa1fd9ac0f38277c52320e0e633692a99ff40b36790734"
     },
     {
       "name": "identifiers_ae",
@@ -626,8 +626,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 1,
-      "bytes": 1688,
-      "hash": "sha256:8f3133898fabda9b0a267ceaa95f41e63f8d0785afc2868b6405204ca67c97fd"
+      "bytes": 1748,
+      "hash": "sha256:600124cc4d4adf7e384256ddc5fa300116f29eb4eb336c823f590a8fa5a4a1ff"
     },
     {
       "name": "identifiers_ae_adgm",
@@ -638,8 +638,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 2,
-      "bytes": 2970,
-      "hash": "sha256:a2e0089427c1ddcdb6cbc136aa468581c168ac9dbc03cc8d1ab641aa01fb4b52"
+      "bytes": 3030,
+      "hash": "sha256:964a8652e64da0f88dfc69217ed76cb5f4f805941a43d3eefcdd890f0d7964db"
     },
     {
       "name": "identifiers_ae_difc",
@@ -650,8 +650,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 2,
-      "bytes": 3079,
-      "hash": "sha256:948bd7e7f4acc420f34ee86a51e946706937b02b766d7592b840e5768c77d0f2"
+      "bytes": 3139,
+      "hash": "sha256:8a35a8e79ab3b1bea497e60e50ca0c9e72d38ac132136fcf3f168419a5e88d22"
     },
     {
       "name": "identifiers_ai",
@@ -662,8 +662,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 2,
-      "bytes": 2901,
-      "hash": "sha256:10e296164057ff532c3f8a68c0a8a373c7f0cab1778de7b859813c57abcaf2b2"
+      "bytes": 2975,
+      "hash": "sha256:cf3d7c399b396d10e6476d68cac67b572b393be20c4c37573132482f133df1eb"
     },
     {
       "name": "identifiers_ar",
@@ -746,8 +746,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 1,
-      "bytes": 1657,
-      "hash": "sha256:e8ead9ca65da6487c4690dc721c3c63061658a722079a0fe34ec0dafcb76f500"
+      "bytes": 1721,
+      "hash": "sha256:f5a6748b6a58edffb575e3851a4d6606f2c90ce816d0f02c0a9da740c39a9a6f"
     },
     {
       "name": "identifiers_bm",
@@ -938,8 +938,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 2,
-      "bytes": 2850,
-      "hash": "sha256:8c6c287a498428e111b50519017e0246b8bf2d12e6ea43f00ab0470638d7e655"
+      "bytes": 2915,
+      "hash": "sha256:d6d0464455fa5f162cb41fb91280cb1634d2d9b8fce1502cd5a159abea1ee821"
     },
     {
       "name": "identifiers_ee",
@@ -1106,8 +1106,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 1,
-      "bytes": 1646,
-      "hash": "sha256:06b29618f3832b5c6d62aced4abea5280513909a92cd011dc10487b402b42a32"
+      "bytes": 1711,
+      "hash": "sha256:2d57dc70539408bdc31b1ebbfda454934e0b65e9731393dd6efc5d517334f08c"
     },
     {
       "name": "identifiers_ie",
@@ -1118,8 +1118,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 3,
-      "bytes": 4489,
-      "hash": "sha256:e41d4f0a979e5f69345583ea7053b29d4a7ae58a61f91ea2d49f34bac7679a72"
+      "bytes": 4545,
+      "hash": "sha256:5a6f0fe306a1287bce16ef4ea4ccec6e007913c17099222ad35f7b075117d80d"
     },
     {
       "name": "identifiers_il",
@@ -1154,8 +1154,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 3,
-      "bytes": 5014,
-      "hash": "sha256:26765b3e8505b43562f7762d77d761c236f3e2cf044bd8fca5207c42d7d5a3ef"
+      "bytes": 5078,
+      "hash": "sha256:b5380600aa5be98c249477a72009f659dcfe84d0822440388fbdd413b557be50"
     },
     {
       "name": "identifiers_is",
@@ -1166,8 +1166,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 1,
-      "bytes": 1570,
-      "hash": "sha256:6c2802498cacd679b7957499aa0370bf6297853476c737f4181626c6dfc4aa8f"
+      "bytes": 1637,
+      "hash": "sha256:2a3fdffa558eb98e7c20a0b6381c0685d9a738429da1d3b050a5b90a5bdba9db"
     },
     {
       "name": "identifiers_it",
@@ -1250,8 +1250,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 1,
-      "bytes": 1477,
-      "hash": "sha256:5122afaec37b1dffec084609b37d3596510fac8ad5b7645bd08bfffed488be61"
+      "bytes": 1541,
+      "hash": "sha256:a430c5cc74a3d16ef2c168e9474a6fe5453ede3431893a544583d75927d13ca8"
     },
     {
       "name": "identifiers_ky",
@@ -1310,8 +1310,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 2,
-      "bytes": 2759,
-      "hash": "sha256:787aa429c6d73a5f0067973da9ad520fc69841ed21d5ac10f8ba9db0d433c489"
+      "bytes": 2831,
+      "hash": "sha256:7706342cb5f274fd108f3c14ab822d21c0e6dd175641e7e29452c244cb123415"
     },
     {
       "name": "identifiers_lu",
@@ -1394,8 +1394,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 3,
-      "bytes": 4314,
-      "hash": "sha256:40358dd6b050d0b7c83cd51d8bf363b30b1b0499f0c580bc803e3c89d4f6e566"
+      "bytes": 4375,
+      "hash": "sha256:02020287bb8fa0fb9e14a707342ac8148a1b573fb5dde3576140f867ec21eed4"
     },
     {
       "name": "identifiers_mu",
@@ -1430,8 +1430,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 2,
-      "bytes": 3168,
-      "hash": "sha256:57b5e000b68e3488b667a2e63661195b7fae32c7b6bdc930054921b2e9ad5c87"
+      "bytes": 3301,
+      "hash": "sha256:4755fd3be305ba85aa96f50253b005ea2b2215d6e01b6f2ef80175e896e608f2"
     },
     {
       "name": "identifiers_ng",
@@ -1538,8 +1538,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 3,
-      "bytes": 4242,
-      "hash": "sha256:95131e71971d8ecfde164b6827401d6f59104056c27f675eaf31221cba704746"
+      "bytes": 4394,
+      "hash": "sha256:e466789320a80b092f6a4fd595351f6dfbfa1961a12a173f16e3a6a901a14563"
     },
     {
       "name": "identifiers_pt",
@@ -1550,8 +1550,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 2,
-      "bytes": 2914,
-      "hash": "sha256:bcb29667f32c78de99b9c2cd0c7f9cf55d0980345ae48456dd2418e32e3c313a"
+      "bytes": 2986,
+      "hash": "sha256:ce0b39a38970a5c5083690a376c88ba458ad8be5d844c4e7b4be1cd5257a412e"
     },
     {
       "name": "identifiers_qa",
@@ -1586,8 +1586,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 1,
-      "bytes": 1583,
-      "hash": "sha256:e8945ef3b72bcd74de054ebbb12f23bf662073256c6c4e6eb7457e534d6eff6c"
+      "bytes": 1647,
+      "hash": "sha256:c4301ab8206d3f5cb967f0b4961f7af89f185afd769d05c3b1704281eea0ac82"
     },
     {
       "name": "identifiers_sa",
@@ -1598,8 +1598,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 2,
-      "bytes": 2989,
-      "hash": "sha256:cc67f1f5fabe1b77db016fa6ec462817fc0b146fcd90b1269af18effe9612561"
+      "bytes": 3048,
+      "hash": "sha256:955f672f08d04ae3e4e4468fa5f964bcd19fb5634dd66e977616b7632d590b2a"
     },
     {
       "name": "identifiers_sc",
@@ -1622,8 +1622,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 2,
-      "bytes": 3086,
-      "hash": "sha256:819052b005dc80fe6f0d7d5024a134e17f4654cb7664e409d0d1ef96a2795db1"
+      "bytes": 3155,
+      "hash": "sha256:333b8cc8bca62d85354414a3845f252f670c306f4195da0a1d9d2db3a3983bd0"
     },
     {
       "name": "identifiers_sg",
@@ -1658,8 +1658,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 3,
-      "bytes": 4182,
-      "hash": "sha256:7da4e9e4ddd7e0d0630633b5ae4c8981adf91221dce936188c17ebd557a9ab9c"
+      "bytes": 4252,
+      "hash": "sha256:09378a77055c87942014520be894b25f99a55b87b7feebddac919f007242e5ec"
     },
     {
       "name": "identifiers_th",
@@ -1694,8 +1694,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 1,
-      "bytes": 1888,
-      "hash": "sha256:e1e33e1def5109f017fd0210cc53fd248ccef96fdaf24e660df51dc2b7e68767"
+      "bytes": 1956,
+      "hash": "sha256:eb235bebf9b49020f734bb08d9c8af4d42e6d4246d27cdedca7deb4c50f4913d"
     },
     {
       "name": "identifiers_ua",
@@ -1754,8 +1754,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 1,
-      "bytes": 1572,
-      "hash": "sha256:d5e6c500c50c00d4cb6a9d07327ff781eedf830a978c626c370c8376be3131a8"
+      "bytes": 1651,
+      "hash": "sha256:a5e3ec0f2dda7e71eb297e34e73114dfce731aa4beb19f6acd457f9b00191f5d"
     },
     {
       "name": "identifiers_us_wy",
@@ -1766,8 +1766,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 1,
-      "bytes": 1628,
-      "hash": "sha256:6a153e32073e9e427d4ed39daff7a18679fa1de9b16af3b39263996e5cab5b14"
+      "bytes": 1718,
+      "hash": "sha256:53aaabdec8407a423602e793da425d8ba2ea2343340514765d37c2bfa2654f97"
     },
     {
       "name": "identifiers_uy",
@@ -1790,8 +1790,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/corporate_identifiers.schema.json",
       "rowCount": 2,
-      "bytes": 3113,
-      "hash": "sha256:7092349dd18da3ec7e42979576807321125cf93ff6ca29dc1be5a0513abc94a0"
+      "bytes": 3176,
+      "hash": "sha256:774d42387e9a9c4c17f9a05659f9885c89478a2b351798154b02c10b03a1d1b3"
     },
     {
       "name": "identifiers_vn",
@@ -1826,8 +1826,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 2,
-      "bytes": 2997,
-      "hash": "sha256:d4e7d0a3af6c7e2b4b276b21551b28d5abb4fd9f84f2d9bafa5f3731c19de1da"
+      "bytes": 3057,
+      "hash": "sha256:bc56df39ebe74d1fc9916e1cc87105614c964d980c05020ffb23fc8cafba854a"
     },
     {
       "name": "registries_ae_adgm",
@@ -1862,8 +1862,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1320,
-      "hash": "sha256:30d5fbfa7ddcd60acaf5647d7a1955fa61806dd26bfca922936b6627b0f8119f"
+      "bytes": 1394,
+      "hash": "sha256:ea52b4d81695f7bee582ff37feeb50c6673f1d3e8d82a4683bdeebe55eba7328"
     },
     {
       "name": "registries_ar",
@@ -2090,8 +2090,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1382,
-      "hash": "sha256:a968b60a8cde91aab0fdc362e1b213b3c7ff868e6ee90043c35b1c7ef9ee2c1d"
+      "bytes": 1454,
+      "hash": "sha256:99efe7e367cff1b17fc6adeab364b07a76e0360271cf229f123c768ad10e70f1"
     },
     {
       "name": "registries_cy",
@@ -2138,8 +2138,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1661,
-      "hash": "sha256:9db1ee826e9af5e494f3d315d586947b41c90951fb8d136a26200d322c38e806"
+      "bytes": 1726,
+      "hash": "sha256:8af3521101d4cf76444d0366f013a09151c314cb218d28ea8e640b003055cf97"
     },
     {
       "name": "registries_ee",
@@ -2162,8 +2162,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1431,
-      "hash": "sha256:66eebe6ab3fef8e8d8ffaca8c6eacd51ee02047ddbc612e2f7fd67bdfac24861"
+      "bytes": 1500,
+      "hash": "sha256:61906e324dd9f04475973e978c52f01bb97181d991260a2c69e5e6530f747ccb"
     },
     {
       "name": "registries_es",
@@ -2318,8 +2318,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1545,
-      "hash": "sha256:0b024ab14d69c575216848078adbd3a6639d25ab6addca45b83554d813ecf8f9"
+      "bytes": 1601,
+      "hash": "sha256:63e7d2f3fe245452b90d4948daa21419fd79584ce960a05bd5bf2aef90ef7cd8"
     },
     {
       "name": "registries_il",
@@ -2354,8 +2354,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 2,
-      "bytes": 3144,
-      "hash": "sha256:c73c4d32aef971c3782cbca70677d4f30cbcea7963210cae039e4ef4b2be2cfd"
+      "bytes": 3208,
+      "hash": "sha256:24e34ad38aa720725430db6edb615ab3fce1fa1b55fd166a534be50a865b9515"
     },
     {
       "name": "registries_is",
@@ -2366,8 +2366,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1447,
-      "hash": "sha256:683dbdbc2b3e6c8df4b7996d373ecbcb121d89face7123aac653ec4b11f2132b"
+      "bytes": 1514,
+      "hash": "sha256:62c33b225ea02cf4e4b0c811d2954067e87963fb0c320721f5a328bcda354f7d"
     },
     {
       "name": "registries_it",
@@ -2414,8 +2414,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 2,
-      "bytes": 2943,
-      "hash": "sha256:78e5dc584ade51f4febdca55f472504a4aa257c2f9d02ff3b6b0798f82d73b25"
+      "bytes": 3011,
+      "hash": "sha256:e447e5a9a1ccd3edc02855283392fc1f321c4cf1cd08a2e8f0a1e26fcde7de58"
     },
     {
       "name": "registries_kh",
@@ -2450,8 +2450,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1371,
-      "hash": "sha256:994a131361013ac7e5ceec368d0635d76cf2fa1fb309b13e353ee4d96b42e899"
+      "bytes": 1436,
+      "hash": "sha256:18ac309a716cdf76e2085bf87f012ea787fe3129f13be6e33f7915851aa28dcc"
     },
     {
       "name": "registries_ky",
@@ -2510,8 +2510,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1408,
-      "hash": "sha256:5f8437eecb657f64be4a24b5f9899807996265295dccfbaa8e46bb382d7a8275"
+      "bytes": 1480,
+      "hash": "sha256:cae1ef57656ea67c0aa3f1c8198417c64b215355ee6141619b1dbc6a1bd49929"
     },
     {
       "name": "registries_lu",
@@ -2630,8 +2630,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1398,
-      "hash": "sha256:e1342c8de9d589968c83159e4072526b9ea128fc0ff09325460a8c6023061e6c"
+      "bytes": 1462,
+      "hash": "sha256:58c68ca6277ccb627e30b82b3d192c070c1a480c858f89fd58bd451c4e6274db"
     },
     {
       "name": "registries_ng",
@@ -2690,8 +2690,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1428,
-      "hash": "sha256:a50639b895c881def1338020b3b7c6a9dd9ccd83a04e54b33da2b98497e71bcf"
+      "bytes": 1497,
+      "hash": "sha256:e356049b4157e782706869e1d75461abecdef3367133aa68e1fe4be941736f98"
     },
     {
       "name": "registries_pa",
@@ -2726,8 +2726,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1422,
-      "hash": "sha256:629728d6e578389c323c9362e2b3f8bb308da9735e418ca658eda0a6826ee63e"
+      "bytes": 1486,
+      "hash": "sha256:6a034a05ff8ec85b4eab2ce68ee2b809a95930544aa2ee727c5d986135b67bf6"
     },
     {
       "name": "registries_pl",
@@ -2738,8 +2738,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 2,
-      "bytes": 3246,
-      "hash": "sha256:1c4df10e61fe69099b75e6905c5577fb2816669ab875403ecae70bf35cc73d4d"
+      "bytes": 3322,
+      "hash": "sha256:59b8121991985fb19f66bed6a6a58f6732816f97a2b1649b1c4a0cb430e1f4b0"
     },
     {
       "name": "registries_pt",
@@ -2750,8 +2750,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1415,
-      "hash": "sha256:fb5161b86b4242da19ae366802b911ca29bae978de9fd32d304948e9574313a6"
+      "bytes": 1487,
+      "hash": "sha256:8d49c85de7029bdc78346e9041468ad82e3cf76b7394857249452d86e623ede4"
     },
     {
       "name": "registries_qa",
@@ -2762,8 +2762,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1371,
-      "hash": "sha256:4b8a17f2c049acbb6b80ee7f436f02b23252c731f95fb2aac941209ceaf1123a"
+      "bytes": 1436,
+      "hash": "sha256:59bb07353487d144cab29f14655a5c3f518a7d2f3f4daedede9cd3d5a6968cb6"
     },
     {
       "name": "registries_ro",
@@ -2786,8 +2786,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1399,
-      "hash": "sha256:6c754a8c4835e031727a197bd8af50f049f7856fdd994a05301577b1b5b9cc9a"
+      "bytes": 1463,
+      "hash": "sha256:825d7909bb25356fe6d352ededdf1fe5973717024213a183180b2d3d242f11e7"
     },
     {
       "name": "registries_sa",
@@ -2798,8 +2798,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 2,
-      "bytes": 2898,
-      "hash": "sha256:6979052415280627f6ffb66ca563e46198bac0b6a9bcda0cd46c9718b6e3d30b"
+      "bytes": 2957,
+      "hash": "sha256:803b8f3c8388ccb28a407c6851abe66022465252d86e5af4c9b334215f6b091a"
     },
     {
       "name": "registries_sc",
@@ -2822,8 +2822,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1417,
-      "hash": "sha256:2d7a6a2786ceb03c2d5c22d95a38e7c2a4a01db753f1673821fa5c43fa1e50ed"
+      "bytes": 1486,
+      "hash": "sha256:7da297411a58681972cd51388a4d8d221fb2d270be541cdb4bdec2d9fee3fdff"
     },
     {
       "name": "registries_sg",
@@ -2882,8 +2882,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1354,
-      "hash": "sha256:55977cfd590d2636a68ba250430d3bbd992380e4b80d6c210ac0708a08c9c716"
+      "bytes": 1425,
+      "hash": "sha256:c989093dc228c0bb11e3576477bd3b240d9785b13b5e5486ede2a36145e497cd"
     },
     {
       "name": "registries_tw",
@@ -2894,8 +2894,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1708,
-      "hash": "sha256:6518b932d318362c01d58a88e86298a167718be3a1c58b0e2d4ec999071a0e1d"
+      "bytes": 1776,
+      "hash": "sha256:4119b5e5bbd2ce4fe1877a99ebaed70193110e71a091107d4c743d3175405396"
     },
     {
       "name": "registries_ua",
@@ -2954,8 +2954,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1685,
-      "hash": "sha256:79e608f8af27c14ba7860189448d2cef42982c270513e35bad6673c6e0d878b3"
+      "bytes": 1764,
+      "hash": "sha256:c3321b188c2997dcfa49a85bdca4197578eeaa43318a4fb23163a9fb975930ae"
     },
     {
       "name": "registries_us_wy",
@@ -2966,8 +2966,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1648,
-      "hash": "sha256:43a25035f9a35fbf247071a3842f1ea434fabebb1dadd0d899198f243bdcbcfa"
+      "bytes": 1738,
+      "hash": "sha256:dcf854abc487f2506d904249a025461a4c73cbbae93f1b6c32549ce18336b3d7"
     },
     {
       "name": "registries_uy",
@@ -2990,8 +2990,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/official_registries.schema.json",
       "rowCount": 1,
-      "bytes": 1476,
-      "hash": "sha256:0faa9abcedc32ad20a68089ff010dbb38d55d14f2ca5f979ef1736874bcf6945"
+      "bytes": 1539,
+      "hash": "sha256:bdda241bf5daeb2f7f65498b0a5328c3137c79702cd40298c7a4a1845c764e7e"
     },
     {
       "name": "registries_vn",

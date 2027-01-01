@@ -34,7 +34,7 @@ WAYBACK_API = "https://archive.org/wayback/available?url="
 HEADERS = {
     "User-Agent": "global-corporate-identifiers/1.0 (+https://github.com/86hc-compliance/global-corporate-identifiers)"
 }
-FRAGILE_CATEGORIES = {"TLS_ERROR", "TIMEOUT_OR_CONN", "WAF_OR_RATE_LIMIT"}
+FRAGILE_CATEGORIES = {"TLS_ERROR", "TIMEOUT_OR_CONN", "WAF_OR_RATE_LIMIT", "SERVER_5XX_TRANSIENT"}
 
 
 def _ssl_ctx() -> ssl.SSLContext:
@@ -149,7 +149,7 @@ def main() -> int:
         "--urls-from-audit",
         type=Path,
         default=None,
-        help="Optional path to url_audit_report.json; restrict queries to TLS_ERROR/TIMEOUT_OR_CONN/WAF_OR_RATE_LIMIT URLs.",
+        help="Optional path to url_audit_report.json; restrict queries to TLS_ERROR/TIMEOUT_OR_CONN/WAF_OR_RATE_LIMIT/SERVER_5XX_TRANSIENT URLs.",
     )
     parser.add_argument(
         "--all",
