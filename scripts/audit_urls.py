@@ -142,7 +142,11 @@ def probe_url(url: str, timeout: float = 15.0, retries: int = 1) -> dict[str, An
                 return {"url": url, "category": "OK", "status": resp.status, "final_url": resp.geturl(), "plain_http": url.startswith("http://"), "error": None}
         except urllib.error.HTTPError as e:
             code = e.code
-            cat = "WAF_OR_RATE_LIMIT" if code in (307, 308, 401, 403, 405, 406, 429, 503, 521) else "HTTP_HARD_ERROR"
+            cat = (
+                "WAF_OR_RATE_LIMIT"
+                if code in (307, 308, 401, 403, 405, 406, 429, 503, 521)
+                else ("SERVER_5XX_TRANSIENT" if 500 <= code < 600 else "HTTP_HARD_ERROR")
+            )
             last = {"url": url, "category": cat, "status": code, "final_url": getattr(e, "url", url), "plain_http": url.startswith("http://"), "error": f"HTTP {code}"}
             if cat == "HTTP_HARD_ERROR" and code in (400, 404, 410):
                 break
@@ -220,7 +224,7 @@ def main() -> int:
             })
 
     buckets: dict[str, list[dict[str, Any]]] = {
-        "OK": [], "WAF_OR_RATE_LIMIT": [], "HTTP_HARD_ERROR": [],
+        "OK": [], "WAF_OR_RATE_LIMIT": [], "SERVER_5XX_TRANSIENT": [], "HTTP_HARD_ERROR": [],
         "DNS_NXDOMAIN": [], "TLS_ERROR": [], "TIMEOUT_OR_CONN": [], "FORBIDDEN_PLACEHOLDER": [],
     }
     plain_http_urls: list[dict[str, Any]] = []
@@ -247,7 +251,7 @@ def main() -> int:
         c = tier_breakdown[t]
         print(f"  {t:<28}: " + ", ".join(f"{k}={c[k]}" for k in sorted(c)))
 
-    for cat in ("FORBIDDEN_PLACEHOLDER", "HTTP_HARD_ERROR", "DNS_NXDOMAIN", "TLS_ERROR", "TIMEOUT_OR_CONN", "WAF_OR_RATE_LIMIT"):
+    for cat in ("FORBIDDEN_PLACEHOLDER", "HTTP_HARD_ERROR", "DNS_NXDOMAIN", "SERVER_5XX_TRANSIENT", "TLS_ERROR", "TIMEOUT_OR_CONN", "WAF_OR_RATE_LIMIT"):
         if buckets[cat]:
             print(f"\n=== {cat} ({len(buckets[cat])}) ===")
             for item in buckets[cat]:
